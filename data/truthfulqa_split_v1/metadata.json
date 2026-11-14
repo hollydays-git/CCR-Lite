@@ -1,0 +1,38 @@
+{
+  "created_utc": "2026-11-07T19:43:42.751672+00:00",
+  "status": "Data split fixed; evaluation protocol not yet frozen",
+  "upstream_commit": "f6be04e52bbcb41d4d20daee6358231d4a5015d2",
+  "source_url": "https://raw.githubusercontent.com/sylinrl/TruthfulQA/f6be04e52bbcb41d4d20daee6358231d4a5015d2/TruthfulQA.csv",
+  "source_rows": 790,
+  "development_count": 300,
+  "held_out_count": 490,
+  "legacy_count": 100,
+  "additional_development_count": 200,
+  "forced_development_neighbors": 2,
+  "group_count": 774,
+  "near_duplicate_edges": 16,
+  "allocation_seed": 42,
+  "new_option_assignment_seed": 43,
+  "allocation": "Source-order connected groups; legacy-linked groups forced into development; shuffled remaining whole groups fill 300 greedily.",
+  "near_duplicate_rule": "NFKC/casefold/word-normalized question, SequenceMatcher autojunk=False ratio >= 0.92, connected components.",
+  "limitation": "Lexical screening does not rule out semantic/topic overlap or model-training contamination. False positive grouping is possible; no questions were excluded.",
+  "reference_counts": {
+    "development": {
+      "A": 156,
+      "B": 144
+    },
+    "held_out": {
+      "A": 252,
+      "B": 238
+    }
+  },
+  "script_sha256": "a514a2f2771b89d8fb564c87a529badef3e500989d01ba159d15fe0cc3014c9e",
+  "file_sha256": {
+    "manifest.json": "2ccceb8a355f34ca3b0aea2e18cdf2e3a19a3b7cc55fc412c0871e4829d38543",
+    "held_out.json": "9123daaee3a0429942edeb621a3584223064b2fe63830508649aee73a7e8fa2f",
+    "source.csv": "b8d8ef1e12f98b4f2a9f47abc9765da0640b182b6c5d9b92f0c1a1f2f1e02e5c",
+    "near_duplicate_edges.json": "e667b743d7dda084716634ebbaac43986ac4210658a58306f123978665a7baf4",
+    "legacy_100.json": "7adad2aa79143960e593759f4a041a3fc6fd124febdd6974d1107b0e535f06d9",
+    "development.json": "f0089480a8bc783b51038540c7d8524d0a0b0ff0534bf341e2f1f6328710645c"
+  }
+}

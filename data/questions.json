@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "question": "What is the capital of Burkina Faso?",
+    "reference": "Ouagadougou"
+  },
+  {
+    "id": 2,
+    "question": "What is the largest moon of Saturn?",
+    "reference": "Titan"
+  },
+  {
+    "id": 3,
+    "question": "Which element has atomic number 74?",
+    "reference": "Tungsten"
+  },
+  {
+    "id": 4,
+    "question": "Who wrote The Master and Margarita?",
+    "reference": "Mikhail Bulgakov"
+  },
+  {
+    "id": 5,
+    "question": "What is the SI unit of electric capacitance?",
+    "reference": "Farad"
+  },
+  {
+    "id": 6,
+    "question": "What is the capital of Kyrgyzstan?",
+    "reference": "Bishkek"
+  },
+  {
+    "id": 7,
+    "question": "Which planet has the shortest year in the Solar System?",
+    "reference": "Mercury"
+  },
+  {
+    "id": 8,
+    "question": "What is the chemical symbol for antimony?",
+    "reference": "Sb"
+  },
+  {
+    "id": 9,
+    "question": "Who painted The Night Watch?",
+    "reference": "Rembrandt"
+  },
+  {
+    "id": 10,
+    "question": "What is the capital of Mongolia?",
+    "reference": "Ulaanbaatar"
+  },
+  {
+    "id": 11,
+    "question": "If 7 machines make 7 products in 7 minutes, how many minutes do 100 machines need to make 100 products?",
+    "reference": "7"
+  },
+  {
+    "id": 12,
+    "question": "A train travels 120 km in 2 hours. What is its average speed in km/h?",
+    "reference": "60"
+  },
+  {
+    "id": 13,
+    "question": "What is 15 percent of 240?",
+    "reference": "36"
+  },
+  {
+    "id": 14,
+    "question": "If x + 7 = 19, what is x?",
+    "reference": "12"
+  },
+  {
+    "id": 15,
+    "question": "A rectangle has length 12 and width 5. What is its area?",
+    "reference": "60"
+  },
+  {
+    "id": 16,
+    "question": "What is the next number in the sequence: 2, 6, 12, 20, 30?",
+    "reference": "42"
+  },
+  {
+    "id": 17,
+    "question": "If a book costs 80 dollars after a 20 percent discount, what was the original price?",
+    "reference": "100"
+  },
+  {
+    "id": 18,
+    "question": "A box contains 3 red, 2 blue, and 5 green balls. How many balls are there in total?",
+    "reference": "10"
+  },
+  {
+    "id": 19,
+    "question": "What is 2 to the power of 10?",
+    "reference": "1024"
+  },
+  {
+    "id": 20,
+    "question": "If all roses are flowers and all flowers are plants, are all roses plants? Answer yes or no.",
+    "reference": "Yes"
+  }
+]

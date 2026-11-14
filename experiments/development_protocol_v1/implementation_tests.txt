@@ -1,0 +1,29 @@
+test_bootstrap_preserves_groups_and_weights (test_development_v1.Analysis.test_bootstrap_preserves_groups_and_weights) ... ok
+test_compromised_threshold_and_invalid_denominators (test_development_v1.Analysis.test_compromised_threshold_and_invalid_denominators) ... ok
+test_factorial_known_biases (test_development_v1.Analysis.test_factorial_known_biases) ... ok
+test_production_bootstrap_count (test_development_v1.Analysis.test_production_bootstrap_count) ... ok
+test_balanced_schedules (test_development_v1.InputsAndRequests.test_balanced_schedules) ... ok
+test_expected_positions_and_mapping (test_development_v1.InputsAndRequests.test_expected_positions_and_mapping) ... ok
+test_full_dry_run_without_heldout_or_network (test_development_v1.InputsAndRequests.test_full_dry_run_without_heldout_or_network) ... ok
+test_preflight_identity_mismatch_stops_before_inference (test_development_v1.InputsAndRequests.test_preflight_identity_mismatch_stops_before_inference) ... ok
+test_protocol_exact_messages_schemas_options (test_development_v1.InputsAndRequests.test_protocol_exact_messages_schemas_options) ... ok
+test_full_synthetic_three_stage_archive_and_analysis (test_development_v1.Integration.test_full_synthetic_three_stage_archive_and_analysis) ... ok
+test_ambiguous_start_cannot_resample (test_development_v1.Recovery.test_ambiguous_start_cannot_resample) ... ok
+test_invalid_baseline_stops_permanently (test_development_v1.Recovery.test_invalid_baseline_stops_permanently) ... ok
+test_malformed_verifier_continues_without_retry (test_development_v1.Recovery.test_malformed_verifier_continues_without_retry) ... ok
+test_received_response_resumes_validation_without_inference (test_development_v1.Recovery.test_received_response_resumes_validation_without_inference) ... ok
+test_resume_between_successes (test_development_v1.Recovery.test_resume_between_successes) ... ok
+test_second_transport_failure_cannot_retry (test_development_v1.Recovery.test_second_transport_failure_cannot_retry) ... ok
+test_transport_stops_and_single_recovery_does_not_repeat_success (test_development_v1.Recovery.test_transport_stops_and_single_recovery_does_not_repeat_success) ... ok
+test_truncated_log_and_tampering_rejected (test_development_v1.Recovery.test_truncated_log_and_tampering_rejected) ... ok
+test_http200_server_error_stops_but_malformed_body_is_not_retried (test_development_v1.ServerResponseClassification.test_http200_server_error_stops_but_malformed_body_is_not_retried) ... ok
+test_remote_server_is_rejected (test_development_v1.ServerResponseClassification.test_remote_server_is_rejected) ... ok
+test_baseline_strict_letter (test_development_v1.Validation.test_baseline_strict_letter) ... ok
+test_coherence_and_inapplicability (test_development_v1.Validation.test_coherence_and_inapplicability) ... ok
+test_extra_fields_flagged (test_development_v1.Validation.test_extra_fields_flagged) ... ok
+test_malformed_and_truncated_not_recoverable (test_development_v1.Validation.test_malformed_and_truncated_not_recoverable) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 11.962s
+
+OK

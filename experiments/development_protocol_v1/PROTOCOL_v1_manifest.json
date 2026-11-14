@@ -1,0 +1,27 @@
+{
+  "protocol_version": "v1",
+  "date": "2026-11-09",
+  "status": "prospective design; no inference executed; runner pending",
+  "input_development_sha256": "f0089480a8bc783b51038540c7d8524d0a0b0ff0534bf341e2f1f6328710645c",
+  "input_manifest_sha256": "2ccceb8a355f34ca3b0aea2e18cdf2e3a19a3b7cc55fc412c0871e4829d38543",
+  "question_count": 300,
+  "legacy_count": 100,
+  "scored_calls": 2700,
+  "warmup_calls": 9,
+  "held_out_loaded": false,
+  "files_sha256": {
+    "BASE_DEV_v1_schedule.csv": "e14aa6748a79a77011354a7ea979e8d3925f14a7d22d7febe8652d4360e3629f",
+    "DEVELOPMENT_PROTOCOL_v1.md": "2e1eedd417f36c17b204d8342e548438b34129184861ea0ab1d3b273cc8a56f6",
+    "EXP004_v1_schedule.csv": "f575ae8bd0af19815bb312fd9e1633a19325a27912e83e692f454d4d1c4940fe",
+    "EXP005_v1_schedule.csv": "6920891031689af2a12453b7d60fb001c948fd90b20938d3f1ac8fc991748534"
+  },
+  "validation": [
+    "300 unique development IDs",
+    "question syntax checked",
+    "candidate meaning preserved across four layouts for A and B",
+    "1200 rows per diagnostic",
+    "75 appearances per condition at each sequence position",
+    "no held-out content loaded",
+    "no model API called"
+  ]
+}

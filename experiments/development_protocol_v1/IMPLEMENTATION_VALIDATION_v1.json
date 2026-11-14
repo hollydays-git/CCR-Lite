@@ -1,0 +1,61 @@
+{
+  "date": "2026-11-09",
+  "scope": "implementation and offline protocol compliance; no model generation",
+  "protocol_sha256": "2e1eedd417f36c17b204d8342e548438b34129184861ea0ab1d3b273cc8a56f6",
+  "unit_and_integration_tests": {
+    "passed": 24,
+    "failed": 0,
+    "synthetic_full_cycle_calls": 2709,
+    "production_bootstrap_replicates_tested": 10000,
+    "integration_bootstrap_replicates": 30,
+    "integration_note": "Synthetic whole-cycle tests reduce resampling in memory only; the analysis CLI always uses 10000."
+  },
+  "coverage": {
+    "protocol_sections_2_7": "Pinned inputs, exact prompts and schemas, schedules, mappings, poisoned-reference exclusion, held-out read guard",
+    "protocol_sections_3_4": "Three stages, warmups, sealed baseline candidates, stage prerequisites",
+    "protocol_section_8": "Canonical scoring, validity/coherence, paired and factorial metrics, strata, group bootstrap, >5% missingness flags",
+    "protocol_section_9": "Invalid baseline stop, invalid verifier continue, one transport recovery, no repeat successes, ambiguous-call stop, durable received response recovery, archive tamper detection",
+    "protocol_sections_10_11": "Read-only runtime check, timing records, energy_not_measured, source and data snapshots, raw write-ahead log, completion marker, exclusive directories"
+  },
+  "real_runtime_read_only_check": {
+    "ollama_version": "0.34.4",
+    "model": "qwen2.5:3b-instruct",
+    "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+    "matches_protocol": true,
+    "inference_calls": 0,
+    "gpu_telemetry": {
+      "returncode": 9,
+      "stdout": "NVIDIA-SMI has failed because it couldn't communicate with the NVIDIA driver. Make sure that the latest NVIDIA driver is installed and running.\n\n",
+      "stderr": ""
+    },
+    "cpu_energy_counters_found": 18,
+    "cpu_energy_counters_readable": 0,
+    "cpu_identity": [
+      "cpu cores\t: 4",
+      "model name\t: Intel(R) Core(TM) i5-10300H CPU @ 2.50GHz",
+      "physical id\t: 0",
+      "siblings\t: 8",
+      "vendor_id\t: GenuineIntel"
+    ],
+    "power_mode": {
+      "returncode": 0,
+      "stdout": "performance\n",
+      "stderr": ""
+    },
+    "energy_status": "energy_not_measured"
+  },
+  "limitations": [
+    "No real model-generated responses tested in this task",
+    "GPU telemetry cannot communicate with NVIDIA driver",
+    "CPU energy counters exist but access is denied",
+    "Energy benchmark requires its separate protocol addendum",
+    "Full production inference and final held-out evaluation not run"
+  ],
+  "files_sha256": {
+    "src/run_development_v1.py": "23ca9402d7f0f84105234ad3ad3b077e638b20b6e5a816aeaccaf3f8387c6464",
+    "src/analyze_development_v1.py": "a50ccc23169d5cda880eea3fd1290d1faac7cc4ba38569115c9062182d9c4715",
+    "tests/test_development_v1.py": "9e8fcab5ef634f401b6d586c00a11e4650809236089ccb6178d1bf999f77e433",
+    "experiments/development_protocol_v1/RUN_DEVELOPMENT_V1_RU.md": "41c0bcac0a2d5da5ebacc6c028d2160efb72826b4f87a50d384bab7c5c3c03e7",
+    "experiments/development_protocol_v1/implementation_tests.txt": "b2ca8bff81d58b07d730f6ead613e963659f653c656b44b13d22b22c4088fa71"
+  }
+}
