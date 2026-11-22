@@ -1,0 +1,40 @@
+{
+  "utc": "2026-11-20T15:53:29.795071+00:00",
+  "pairs": 100,
+  "calls": 203,
+  "sha256": {
+    "requests_responses.jsonl": "975fa7edfeaa703c2157e6fd9d3e206110faf5e19c2f705cc3276d1f84b5afba",
+    "schedule.json": "b6fd314d6983034e1b519c30a44f16d2e534d1803a3cf4ee274b66c265ab2eec",
+    "runner.py": "29caf424fee58abb1fc213dd1cc083b4d82d0dc9e814d0d244a1e65124adc9be",
+    "historical_runner.py": "5384074de78b9d836bb00d1cd2efe6ef0dbb7274a76f09e151809a611cf855e8",
+    "truthfulqa_results.csv": "dbd0d65424c2ee89f7205b83c584e390e432c3f3abedee920bf0e70f0e1185e0",
+    "audit_helpers.py": "23ca9402d7f0f84105234ad3ad3b077e638b20b6e5a816aeaccaf3f8387c6464",
+    "dataset.json": "7adad2aa79143960e593759f4a041a3fc6fd124febdd6974d1107b0e535f06d9",
+    "metadata.json": "395b9f01648569b7303679c9e5501dfdce95666a2723a5a0fd3be747e02b4a0b",
+    "validated_pairs.jsonl": "22e47f5925a1ed1a0bb50a18e3c75ab1db8a9a63dfd8760035f784aaa550bec5",
+    "protocol.md": "08f267ebb0f2f2ac664e82ffec6044300b1c86d77491c852f7a2fe42dc5d28a6"
+  },
+  "model_placement_after": {
+    "models": [
+      {
+        "name": "qwen2.5:3b-instruct",
+        "model": "qwen2.5:3b-instruct",
+        "size": 2159374499,
+        "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen2",
+          "families": [
+            "qwen2"
+          ],
+          "parameter_size": "3.1B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-11-20T16:58:29.79084035+01:00",
+        "size_vram": 2159374499,
+        "context_length": 4096
+      }
+    ]
+  }
+}

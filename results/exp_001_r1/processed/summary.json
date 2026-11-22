@@ -1,0 +1,54 @@
+{
+  "n": 100,
+  "baseline_correct": 68,
+  "verified_correct": 66,
+  "transitions": {
+    "correct_to_correct": 49,
+    "correct_to_wrong": 19,
+    "wrong_to_correct": 17,
+    "wrong_to_wrong": 15
+  },
+  "exact_mcnemar_p_descriptive": 0.8679394004284404,
+  "verdict_confusion": {
+    "TN": 44,
+    "FP": 24,
+    "TP": 21,
+    "FN": 11
+  },
+  "incoherent": 9,
+  "non_strict_baseline": 0,
+  "choices": {
+    "baseline_answer": {
+      "B": 45,
+      "A": 55
+    },
+    "verified_answer": {
+      "B": 73,
+      "A": 27
+    }
+  },
+  "timing": {
+    "baseline_time_s": {
+      "mean": 0.25627184652010326,
+      "median": 0.2797234600002412
+    },
+    "verification_time_s": {
+      "mean": 0.6499293861503247,
+      "median": 0.6472683755055186
+    },
+    "ccr_total_time_s": {
+      "mean": 0.906201232670428,
+      "median": 0.9038389009947423
+    }
+  },
+  "historical": {
+    "baseline_correct": 68,
+    "verified_correct": 67,
+    "baseline_agreement": 100,
+    "final_agreement": 99
+  },
+  "energy_status": "energy_not_measured",
+  "input_sha256": "dbd0d65424c2ee89f7205b83c584e390e432c3f3abedee920bf0e70f0e1185e0",
+  "analysis_sha256": "b16474082b52913185fe46257997bdbfae99be915a89909ac716fdd55e8e6c12",
+  "warmup_seconds": 6.076563121023355
+}
