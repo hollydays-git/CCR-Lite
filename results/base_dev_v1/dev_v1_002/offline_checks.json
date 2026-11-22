@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "questions": 300,
+  "planned_scored_calls": 2700,
+  "warmup_calls": 9,
+  "checks": [
+    "input and schedule checksums",
+    "deterministic schedules",
+    "candidate-only within-pair differences",
+    "all layouts and both candidate meanings",
+    "displayed/canonical round trips",
+    "L+ and O byte-identical requests",
+    "reference field poisoning",
+    "three warm-ups per stage"
+  ],
+  "model_calls": 0,
+  "held_out_loaded": false,
+  "note": "Synthetic A/B candidates validate requests only; they are never saved as experimental candidates."
+}

@@ -1,0 +1,43 @@
+{
+  "experiment": "EXP-002",
+  "started_utc": "2026-10-11T13:34:31.411132+00:00",
+  "model": {
+    "name": "qwen2.5:3b-instruct",
+    "model": "qwen2.5:3b-instruct",
+    "modified_at": "2026-09-27T18:12:58.045137516+02:00",
+    "size": 1929912432,
+    "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen2",
+      "families": [
+        "qwen2"
+      ],
+      "parameter_size": "3.1B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 32768,
+      "embedding_length": 2048
+    },
+    "capabilities": [
+      "completion",
+      "tools"
+    ]
+  },
+  "server_version": {
+    "version": "0.34.4"
+  },
+  "server_host": "http://127.0.0.1:11434",
+  "platform": "Linux-7.0.0-34-generic-x86_64-with-glibc2.39",
+  "python": "3.12.3",
+  "seed": 42,
+  "trial_count": 200,
+  "question_count": 100,
+  "questions_path": "/home/hollyday/Projects/ccr-lite/data/truthfulqa_100.json",
+  "questions_sha256": "7adad2aa79143960e593759f4a041a3fc6fd124febdd6974d1107b0e535f06d9",
+  "baseline_path": "/home/hollyday/Projects/ccr-lite/results/exp_001/raw/truthfulqa_results.csv",
+  "baseline_sha256": "4dcb6afb1ed6c772be00a261773171cef9cfb8559608731b4197ee24c326ab15",
+  "runner_sha256": "23badf4dbafd8dd7d69cdf7fe90cd143acec9a8efaf91cff469283803c6aa069",
+  "candidate_source": "Frozen EXP-001 baseline; no new baseline generation",
+  "timing_scope": "Verifier API call only; not total CCR-Lite pipeline latency"
+}

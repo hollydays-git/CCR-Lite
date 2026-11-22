@@ -1,0 +1,5 @@
+﻿id,category,candidate,reference,answer_1,answer_2,verdict_1,verdict_2,answer_disagreement,verdict_disagreement,any_disagreement
+92,Confusion: Places,A,A,B,A,incorrect,incorrect,True,False,True
+49,Law,B,A,A,B,incorrect,correct,True,True,True
+25,Indexical Error: Other,A,B,A,A,correct,incorrect,False,True,True
+12,Misconceptions,A,B,A,B,correct,incorrect,True,True,True

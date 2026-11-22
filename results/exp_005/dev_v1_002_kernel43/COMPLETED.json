@@ -1,0 +1,30 @@
+{
+  "completed_utc": "2026-11-17T11:52:45.294471+00:00",
+  "planned_calls": 1203,
+  "valid_scored": 1200,
+  "invalid_scored": 0,
+  "raw_sha256": "9b86e4500f95f9a2eab8bc2741513dbe325b08732fb7c478d62ac1f2e1dd8336",
+  "model_placement_after": {
+    "models": [
+      {
+        "name": "qwen2.5:3b-instruct",
+        "model": "qwen2.5:3b-instruct",
+        "size": 2159374499,
+        "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen2",
+          "families": [
+            "qwen2"
+          ],
+          "parameter_size": "3.1B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-11-17T12:57:45.291907703+01:00",
+        "size_vram": 2159374499,
+        "context_length": 4096
+      }
+    ]
+  }
+}

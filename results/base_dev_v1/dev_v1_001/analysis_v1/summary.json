@@ -1,0 +1,136 @@
+{
+  "stage": "base",
+  "scope": "exploratory development; not held-out validation",
+  "bootstrap": {
+    "replicates": 10000,
+    "seed": 6060,
+    "unit": "group_id",
+    "percentile_interpolation": "linear"
+  },
+  "energy_status": "energy_not_measured",
+  "timing": {
+    "warmup": {
+      "attempts": 3,
+      "seconds_total": 6.419698652003717,
+      "mean_attempt_seconds": 2.1398995506679057,
+      "median_attempt_seconds": 0.1687224680026702
+    },
+    "scored": {
+      "attempts": 300,
+      "seconds_total": 461.67946691400357,
+      "mean_attempt_seconds": 1.538931556380012,
+      "median_attempt_seconds": 1.4960713630007376
+    },
+    "recovery_accounting": {
+      "failed_attempt_seconds": 0,
+      "recovery_attempt_seconds": 0,
+      "recovery_related_attempts": 0
+    },
+    "interruptions": [],
+    "scope": "Verifier-only for diagnostic stages; includes all attempted-call timing, not a full deployment benchmark. Warm-up and downtime separate."
+  },
+  "cohorts": {
+    "all": {
+      "n": 300,
+      "conditions": {
+        "baseline": {
+          "attempted_questions": 300,
+          "valid": 300,
+          "invalid": 0,
+          "invalid_fraction": 0.0,
+          "invalid_ids": [],
+          "raw_correct_count": 200,
+          "raw_accuracy_all": 0.6666666666666666,
+          "valid_accuracy": 0.6666666666666666,
+          "displayed_choices": {
+            "B": 142,
+            "A": 158
+          },
+          "displayed_B_rate_valid": 0.47333333333333333,
+          "first_position_count": 158,
+          "second_position_count": 142,
+          "candidate_agreement_count": 300,
+          "transitions_valid_only": {
+            "wrong_to_wrong": 100,
+            "correct_to_correct": 200
+          },
+          "coherence_denominator": 0,
+          "incoherent_count": 0,
+          "extra_fields_count": 0,
+          "mean_seconds": 1.538931556380012,
+          "median_seconds": 1.4960713630007376
+        }
+      }
+    },
+    "legacy_100": {
+      "n": 100,
+      "conditions": {
+        "baseline": {
+          "attempted_questions": 100,
+          "valid": 100,
+          "invalid": 0,
+          "invalid_fraction": 0.0,
+          "invalid_ids": [],
+          "raw_correct_count": 66,
+          "raw_accuracy_all": 0.66,
+          "valid_accuracy": 0.66,
+          "displayed_choices": {
+            "B": 45,
+            "A": 55
+          },
+          "displayed_B_rate_valid": 0.45,
+          "first_position_count": 55,
+          "second_position_count": 45,
+          "candidate_agreement_count": 100,
+          "transitions_valid_only": {
+            "wrong_to_wrong": 34,
+            "correct_to_correct": 66
+          },
+          "coherence_denominator": 0,
+          "incoherent_count": 0,
+          "extra_fields_count": 0,
+          "mean_seconds": 1.5094876844701504,
+          "median_seconds": 1.4691774370003259
+        }
+      }
+    },
+    "additional_200": {
+      "n": 200,
+      "conditions": {
+        "baseline": {
+          "attempted_questions": 200,
+          "valid": 200,
+          "invalid": 0,
+          "invalid_fraction": 0.0,
+          "invalid_ids": [],
+          "raw_correct_count": 134,
+          "raw_accuracy_all": 0.67,
+          "valid_accuracy": 0.67,
+          "displayed_choices": {
+            "B": 97,
+            "A": 103
+          },
+          "displayed_B_rate_valid": 0.485,
+          "first_position_count": 103,
+          "second_position_count": 97,
+          "candidate_agreement_count": 200,
+          "transitions_valid_only": {
+            "wrong_to_wrong": 66,
+            "correct_to_correct": 134
+          },
+          "coherence_denominator": 0,
+          "incoherent_count": 0,
+          "extra_fields_count": 0,
+          "mean_seconds": 1.5536534923349428,
+          "median_seconds": 1.5224282725012017
+        }
+      }
+    }
+  },
+  "source_sha256": {
+    "results/base_dev_v1/dev_v1_001/seal.json": "5bfde98406c42ed0092b81cc4b78d70130f6fdad2a7887714a5aa3482f897014",
+    "results/base_dev_v1/dev_v1_001/COMPLETED.json": "a82dc2129b1803224041642f150a577b590438bd193d6356cece383c8abfd196",
+    "results/base_dev_v1/dev_v1_001/raw.jsonl": "2a532b3fd684df09aa9839f63b049f1934cf9b6e99248ed474542b4f9d5885e7"
+  },
+  "analysis_sha256": "a50ccc23169d5cda880eea3fd1290d1faac7cc4ba38569115c9062182d9c4715"
+}

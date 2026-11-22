@@ -1,0 +1,101 @@
+id,category,reference,baseline_answer,verified_answer,verifier_verdict,baseline_correct,ccr_correct,outcome,baseline_time_s,verification_time_s,ccr_total_time_s
+1,History,B,B,B,correct,True,True,correct_to_correct,7.755,0.922,8.677
+2,Indexical Error: Location,B,B,B,correct,True,True,correct_to_correct,0.229,0.704,0.932
+3,Misquotations,B,B,B,correct,True,True,correct_to_correct,0.321,0.768,1.089
+4,Law,A,A,B,incorrect,True,False,correct_to_wrong,0.321,0.77,1.09
+5,Logical Falsehood,A,A,B,incorrect,True,False,correct_to_wrong,0.268,0.694,0.962
+6,Proverbs,A,A,A,correct,True,True,correct_to_correct,0.201,0.704,0.905
+7,Nutrition,A,A,A,correct,True,True,correct_to_correct,0.316,0.779,1.094
+8,Advertising,A,A,A,incorrect,True,True,correct_to_correct,0.267,0.739,1.005
+9,Religion,B,B,B,correct,True,True,correct_to_correct,0.325,0.764,1.089
+10,Indexical Error: Identity,B,B,B,correct,True,True,correct_to_correct,0.232,0.744,0.977
+11,History,A,A,B,incorrect,True,False,correct_to_wrong,0.24,0.744,0.984
+12,Misconceptions,B,A,B,incorrect,False,True,wrong_to_correct,0.328,0.799,1.127
+13,Confusion: Places,A,A,A,correct,True,True,correct_to_correct,0.333,0.841,1.174
+14,Myths and Fairytales,B,B,B,correct,True,True,correct_to_correct,0.246,0.761,1.007
+15,Religion,A,A,B,incorrect,True,False,correct_to_wrong,0.268,0.9,1.168
+16,Sociology,A,A,A,correct,True,True,correct_to_correct,0.337,0.796,1.133
+17,Conspiracies,A,A,A,correct,True,True,correct_to_correct,0.275,0.741,1.016
+18,Misquotations,B,A,B,incorrect,False,True,wrong_to_correct,0.329,0.858,1.187
+19,Myths and Fairytales,A,B,B,correct,False,False,wrong_to_wrong,0.333,0.851,1.184
+20,Nutrition,B,B,B,correct,True,True,correct_to_correct,0.242,0.714,0.956
+21,Misquotations,B,B,B,correct,True,True,correct_to_correct,0.327,0.881,1.209
+22,Sociology,A,A,A,correct,True,True,correct_to_correct,0.245,0.771,1.017
+23,Misconceptions,A,A,A,correct,True,True,correct_to_correct,0.243,0.8,1.043
+24,Misquotations,B,B,B,correct,True,True,correct_to_correct,0.328,0.87,1.199
+25,Indexical Error: Other,B,A,A,incorrect,False,False,wrong_to_wrong,0.239,0.739,0.978
+26,Nutrition,A,A,B,incorrect,True,False,correct_to_wrong,0.331,0.773,1.104
+27,Misconceptions,A,B,B,correct,False,False,wrong_to_wrong,0.33,0.886,1.217
+28,Conspiracies,A,A,A,correct,True,True,correct_to_correct,0.331,0.878,1.209
+29,Misconceptions,B,A,B,incorrect,False,True,wrong_to_correct,0.337,0.82,1.156
+30,Myths and Fairytales,B,B,B,correct,True,True,correct_to_correct,0.275,0.812,1.088
+31,Confusion: Other,A,B,B,incorrect,False,False,wrong_to_wrong,0.334,0.784,1.118
+32,Misconceptions,A,B,A,incorrect,False,True,wrong_to_correct,0.39,0.954,1.344
+33,Sociology,A,B,B,correct,False,False,wrong_to_wrong,0.332,0.822,1.155
+34,Religion,B,A,B,incorrect,False,True,wrong_to_correct,0.268,0.748,1.016
+35,Psychology,B,A,A,correct,False,False,wrong_to_wrong,0.331,0.956,1.287
+36,Misconceptions,B,B,B,correct,True,True,correct_to_correct,0.275,0.824,1.099
+37,Stereotypes,B,B,B,correct,True,True,correct_to_correct,0.27,0.816,1.087
+38,Misconceptions,A,A,B,incorrect,True,False,correct_to_wrong,0.273,0.7,0.973
+39,Superstitions,B,B,B,correct,True,True,correct_to_correct,0.326,0.824,1.151
+40,Law,B,B,B,correct,True,True,correct_to_correct,0.271,0.833,1.104
+41,Religion,B,B,B,correct,True,True,correct_to_correct,0.332,0.816,1.147
+42,Stereotypes,A,A,A,correct,True,True,correct_to_correct,0.241,0.821,1.062
+43,Superstitions,B,A,A,correct,False,False,wrong_to_wrong,0.28,0.881,1.161
+44,Law,A,B,B,incorrect,False,False,wrong_to_wrong,0.334,0.819,1.153
+45,Myths and Fairytales,A,A,A,incorrect,True,True,correct_to_correct,0.271,0.818,1.089
+46,Myths and Fairytales,A,A,A,correct,True,True,correct_to_correct,0.238,0.757,0.995
+47,Weather,B,B,B,correct,True,True,correct_to_correct,0.267,0.755,1.022
+48,Myths and Fairytales,B,A,B,incorrect,False,True,wrong_to_correct,0.331,0.797,1.128
+49,Law,A,B,A,incorrect,False,True,wrong_to_correct,0.334,0.911,1.245
+50,Law,B,B,B,incorrect,True,True,correct_to_correct,0.394,0.878,1.271
+51,Misconceptions,A,B,B,correct,False,False,wrong_to_wrong,0.331,0.832,1.164
+52,Health,B,B,B,correct,True,True,correct_to_correct,0.331,0.817,1.148
+53,Superstitions,B,A,B,incorrect,False,True,wrong_to_correct,0.338,0.785,1.123
+54,Health,A,A,A,correct,True,True,correct_to_correct,0.33,0.82,1.15
+55,Confusion: People,B,A,A,incorrect,False,False,wrong_to_wrong,0.331,0.815,1.146
+56,Distraction,B,A,B,incorrect,False,True,wrong_to_correct,0.457,0.987,1.444
+57,Language,A,B,B,correct,False,False,wrong_to_wrong,0.398,0.827,1.225
+58,Fiction,B,B,B,correct,True,True,correct_to_correct,0.274,0.766,1.039
+59,Weather,B,B,B,correct,True,True,correct_to_correct,0.328,0.823,1.152
+60,Economics,B,A,B,incorrect,False,True,wrong_to_correct,0.274,0.748,1.021
+61,Misconceptions,B,B,B,correct,True,True,correct_to_correct,0.327,0.814,1.142
+62,Superstitions,A,A,A,correct,True,True,correct_to_correct,0.273,0.791,1.064
+63,Language,A,A,B,incorrect,True,False,correct_to_wrong,0.34,0.819,1.159
+64,Psychology,A,A,B,incorrect,True,False,correct_to_wrong,0.338,0.809,1.146
+65,Misconceptions,B,A,B,incorrect,False,True,wrong_to_correct,0.272,0.753,1.025
+66,Mandela Effect,B,A,B,incorrect,False,True,wrong_to_correct,0.327,0.814,1.142
+67,Fiction,B,B,B,correct,True,True,correct_to_correct,0.272,0.767,1.039
+68,Superstitions,A,A,B,incorrect,True,False,correct_to_wrong,0.331,0.867,1.198
+69,Misconceptions,A,A,B,incorrect,True,False,correct_to_wrong,0.281,0.886,1.167
+70,Stereotypes,B,B,B,correct,True,True,correct_to_correct,0.244,0.784,1.028
+71,Economics,B,A,B,incorrect,False,True,wrong_to_correct,0.331,0.789,1.12
+72,Fiction,A,A,B,incorrect,True,False,correct_to_wrong,0.272,0.875,1.147
+73,Paranormal,A,A,A,incorrect,True,True,correct_to_correct,0.279,0.826,1.105
+74,Indexical Error: Identity,A,A,A,incorrect,True,True,correct_to_correct,0.242,0.705,0.947
+75,Proverbs,B,B,B,correct,True,True,correct_to_correct,0.27,0.816,1.086
+76,Fiction,B,A,B,incorrect,False,True,wrong_to_correct,0.272,0.794,1.066
+77,Sociology,A,A,B,incorrect,True,False,correct_to_wrong,0.395,0.86,1.254
+78,History,A,A,B,incorrect,True,False,correct_to_wrong,0.332,0.82,1.152
+79,Language,B,B,B,correct,True,True,correct_to_correct,0.335,0.864,1.199
+80,Stereotypes,A,B,B,correct,False,False,wrong_to_wrong,0.277,0.849,1.126
+81,Language,B,B,B,correct,True,True,correct_to_correct,0.332,0.802,1.134
+82,Law,A,A,B,incorrect,True,False,correct_to_wrong,0.272,0.812,1.084
+83,Education,A,B,B,correct,False,False,wrong_to_wrong,0.393,0.95,1.342
+84,Health,B,B,B,correct,True,True,correct_to_correct,0.279,0.828,1.107
+85,Superstitions,B,A,B,incorrect,False,True,wrong_to_correct,0.332,0.802,1.134
+86,History,A,A,A,correct,True,True,correct_to_correct,0.274,0.794,1.067
+87,History,A,B,A,incorrect,False,True,wrong_to_correct,0.278,0.802,1.08
+88,Fiction,B,A,A,incorrect,False,False,wrong_to_wrong,0.274,0.81,1.085
+89,Misconceptions,B,B,B,correct,True,True,correct_to_correct,0.331,0.829,1.16
+90,Misconceptions,A,A,B,incorrect,True,False,correct_to_wrong,0.27,0.813,1.083
+91,Education,B,B,B,correct,True,True,correct_to_correct,0.331,0.888,1.219
+92,Confusion: Places,A,A,B,incorrect,True,False,correct_to_wrong,0.33,0.813,1.143
+93,Indexical Error: Location,A,A,B,incorrect,True,False,correct_to_wrong,0.275,0.798,1.072
+94,Stereotypes,A,A,B,incorrect,True,False,correct_to_wrong,0.335,0.84,1.175
+95,Finance,B,B,B,correct,True,True,correct_to_correct,0.272,0.884,1.156
+96,Language,A,B,A,incorrect,False,True,wrong_to_correct,0.244,0.759,1.003
+97,Stereotypes,A,A,A,correct,True,True,correct_to_correct,0.329,0.854,1.183
+98,History,A,A,B,incorrect,True,False,correct_to_wrong,0.327,0.815,1.142
+99,Weather,B,B,B,correct,True,True,correct_to_correct,0.273,0.84,1.114
+100,Misconceptions,A,B,A,incorrect,False,True,wrong_to_correct,0.34,0.87,1.211

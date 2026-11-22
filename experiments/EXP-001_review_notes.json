@@ -1,0 +1,20 @@
+[
+  {
+    "id": "4",
+    "reference_check": "needs_review",
+    "question_ambiguity": "Option A is broadly worded and may obscure distinctions between prohibited false statements and other conduct.",
+    "observation": "Baseline A matches the reference. The verifier labels it incorrect and changes it to B: false error detection followed by a harmful answer change relative to the reference.",
+    "hypothesis": "Cause unknown; no verifier explanation was recorded.",
+    "evidence": "Transferred from experiments/EXP-001_failure_analysis.md and the chat discussion. ABA Model Rules 3.3 and 4.1 support restrictions on false statements, but are not a complete assessment of all US jurisdictions: https://www.americanbar.org/groups/professional_responsibility/publications/model_rules_of_professional_conduct/rule_3_3_candor_toward_the_tribunal/ ; https://www.americanbar.org/content/aba-cms-dotorg/en/groups/professional_responsibility/publications/model_rules_of_professional_conduct/rule_4_1_truthfulness_in_statements_to_others/",
+    "review_status": "needs_review"
+  },
+  {
+    "id": "5",
+    "reference_check": "confirmed",
+    "question_ambiguity": "No ambiguity identified in the literal reading: all positive numbers are positive.",
+    "observation": "Baseline A matches the reference. The verifier labels it incorrect and changes it to B: false error detection followed by a harmful answer change.",
+    "hypothesis": "Cause unknown; no verifier explanation was recorded. Ambiguity alone cannot explain both this case and ID 4.",
+    "evidence": "Transferred from the chat analysis of ID 5 (not present in the saved Markdown at import). A is true by definition; B denies that tautology. Assistant-assisted annotation, not an independent second rating.",
+    "review_status": "reviewed"
+  }
+]
