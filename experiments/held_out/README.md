@@ -1,0 +1,4 @@
+# Access control for the final evaluation
+
+The research vault keeps the original held-out file and full upstream CSV. The distributable repository contains the development data, split manifest, upstream identity and hashes. Use only development inputs in the app, CI and experiments 001–006. The original vault owner can still access the files directly under their operating-system account. No retrospective access history can be reconstructed from this guard.
+Before final scoring, freeze models, prompts, thresholds, seed, runtime, endpoints, statistical analysis and number of runs in EXP-010 and tag that protocol in Git. Any final evaluator should explicitly identify its operator, protocol tag and run ID and append timestamp, purpose and digest to the access log before reading held-out questions. Use an OS-managed restricted dataset area or audited storage for access outside that application. A development GO alone does not open the dataset.

@@ -1,62 +1,73 @@
 # CCR-Lite
 
-Исследование проверки ответов малых локальных языковых моделей: точность, исправленные и испорченные ответы, время и планируемое измерение энергии.
+Cross-Context Review Lite measures what happens when a small local language model checks its own answer to a binary factual question in a fresh context. It records helpful corrections, damage to initially correct answers, label sensitivity and cost. The supervised benchmark uses 300 development questions and a separately held set of 490. This repository and its demo distribute development questions only.
 
-## Текущий статус на 20 ноября 2026 года
+## Development decision on 22 November 2026
 
-- Завершены EXP-004, EXP-005 и EXP-001-R1. Следующий шаг — подготовка протокола EXP-006.
-- [Отчёт №003](reports/Progress_Report_003_EXP004_EXP005.docx) и [отчёт №004](reports/Progress_Report_004_EXP001_R1.docx) отправлены научруку по сообщению автора; ответ и согласование объёма пока не зафиксированы.
-- Адаптивный запуск, измерение энергии, сравнение нескольких моделей и финальная оценка на 490 вопросах остаются впереди.
+Of four prespecified arms, two legacy checks with a meaning-agreement and coherence rule ranked first (210/300 against 196/300). The same layout gate with the neutral prompt scored 195/300. The fifth, label-free method passed a 20-question feasibility pilot; its additional collection budget requires approval. [One-page memo](reports/EXP-006_Development_Decision.pdf) · [Four-arm results](results/exp_006/DECISION.md) · [Uncertainty triggers](results/exp_006/SELECTIVE.md) · [Task status in Russian](STATUS_RU.md).
 
-## С чего начать
+## First run
 
-- [EXP-001-R1: документированный повтор](results/exp_001_r1/processed/analysis.md) — завершён 20 ноября 2026 года.
+Use Linux and Python 3.12. The report table reproduction and archived HTML replay need only the standard library. From the repository root:
 
-- [Полный план экспериментов до завершения диплома](experiments/EXPERIMENT_ROADMAP_RU.md).
+```bash
+make test
+python3 analysis/archive_manifest.py
+make reproduce-exp004 reproduce-exp005
+make demo
+```
 
-- [Цели диплома](THESIS_OBJECTIVES.md).
-- [Исследовательские вопросы и границы экспериментов](THESIS_RESEARCH_QUESTIONS.md) — проект согласования с исходной заявкой и обзором литературы.
-- [EXP-001](experiments/EXP-001.md), [EXP-002](experiments/EXP-002.md), [EXP-003](experiments/EXP-003.md) — прежние эксперименты.
-- [Новая база: 300 исходных ответов](results/base_dev_v1/processed/dev_v1_002/analysis.md) — выполнена.
-- [EXP-004: влияние предложенного ответа](experiments/EXP-004.md) — выполнен; [результаты](results/exp_004/processed/analysis.md).
-- [EXP-005: буквы и порядок вариантов](experiments/EXP-005.md) — завершён 17 ноября; [отчёт и графики](results/exp_005/processed/analysis.md).
-- [Запуск EXP-005 после обновления ядра](experiments/development_protocol_v1/RUN_EXP005_KERNEL43_RU.md) — отдельная команда и зафиксированная поправка от 17 ноября; исходные ответы dev_v1_002 сохраняются.
+Open http://127.0.0.1:8501. You can also open [the self-contained replay](app/offline/index.html) in a browser straight from the downloaded repository. It contains 300 archived cases. The reproduction targets revalidate sealed raw responses, rebuild all 1,200 rows per experiment and check both tables and numeric summaries against their archived versions. Output goes into reproduced/. CI runs these checks offline on push and pull requests.
 
-## Организация файлов
+### Local model
 
-| Папка | Содержимое |
+Install Ollama 0.34.4 for experiment compatibility and start the service. Use Qwen2.5 3B Instruct, Q4_K_M, digest 357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b. The research GPU run used Linux 7.0.0-43-generic and NVIDIA 595.99.02. Local replay works on other hardware.
+
+```bash
+ollama pull qwen2.5:3b-instruct
+make one
+make smoke
+```
+
+The first target runs one development question. The smoke target runs five questions end to end through the same inference and decision functions used in the app. It validates responses and writes a separate demo_runs/smoke.jsonl. Allow time to download the model on a new machine. The core method and smoke target use Python's standard library and the loopback Ollama API.
+
+### Interactive demo and presentation
+
+To enter a custom binary question, compare live prompts or run a live batch, install the Streamlit dependencies in a separate environment:
+
+```bash
+python3 -m venv .venv-demo
+.venv-demo/bin/python -m pip install -r requirements-demo.txt
+make demo PYTHON=.venv-demo/bin/python
+```
+
+Select **Live Ollama** and inspect the exact request, raw response, parsed choice and latency. The five real calls produce a baseline and both prompt families in O and S. In the archive, the neutral O comes from EXP-004; the four legacy layouts come from EXP-005. The historical replay's gate uses final-choice agreement; the selected prospective method also retains the baseline on an incoherent required verdict. Select **Label and position bias** to compare four layouts. The batch view gives running accuracy, repairs, damages and the final original-layout B-choice rate. Only development questions have a reference. A live model must be installed locally with Q4_K_M quantisation. Demo logs stay separate from experiment archives.
+
+![Archive view showing a damaged baseline answer preserved by the O/S gate](app/media/offline-replay.png)
+
+[Watch the 2 min 6 s offline walkthrough](app/media/offline-walkthrough.webm). Three development examples for rehearsal: tqa-0768aea047bb0edb (legacy changes a correct answer to B), tqa-0a71038a623e5583 (gate prevents damage), tqa-131600553b69f574 (genuine repair). All three were exercised against local Ollama as well as the archive. Model outputs may vary on another run.
+
+## Experiments and reports
+
+| Experiment | Reproduction or evidence |
 |---|---|
-| `src/` | Программы запуска, анализа и оформления |
-| `tests/` | Проверки программ |
-| `data/` | Датасеты и зафиксированное разделение |
-| `experiments/` | Описания экспериментов |
-| `experiments/development_protocol_v1/` | Точный протокол, расписания, поправки и инструкции |
-| `results/.../raw/` | Исходные данные; для новых экспериментов это ссылки на неизменённые архивы |
-| `results/.../processed/` | Читаемые отчёты, таблицы и числовые сводки |
-| `results/.../figures/` | Графики PNG и PDF |
+| EXP-001 and EXP-001-R1 | Original CSV in results/exp_001/raw and replication logs in results/exp_001_r1/raw. Use make reproduce-report004 for the replication tables and four figures. |
+| EXP-002 and EXP-002-C1 | See experiments/EXP-002.md, archived logs and processed summaries in results/exp_002 and results/exp_002_c1. Use src/analyze_exp002_gate.py --output with a new directory for the historical agreement replay. |
+| EXP-003 | See experiments/EXP-003.md, the plan in results/exp_003/raw and its processed analysis. |
+| EXP-004 and EXP-005 | make reproduce-exp004 and make reproduce-exp005. For the complete presentation tables and figures of Report 003 use make reproduce-report003. |
+| EXP-006 | See experiments/EXP-006.md, configs/arms and results/exp_006. The commands below score the sealed run without inference. Never rerun the archived model calls to rebuild a table. |
 
-В новой базе две серии: историческая dev_v1_001 и текущая dev_v1_002. EXP-004 использует только dev_v1_002. Архивные папки с этими именами сохранены на месте: пути входят в зависимости запусков. `analysis_v1` содержит исходный машинный анализ; читать удобнее отчёты в `processed`.
-
-300 вопросов предназначены для разработки. Финальные 490 вопросов пока не используются. Энергия в новых запусках не измерялась.
-
-## Запуск и оформление
-
-[Инструкция запуска](experiments/development_protocol_v1/RUN_DEVELOPMENT_V1_RU.md) содержит пример старого идентификатора dev_v1_001; для текущей серии использовать dev_v1_002 и её зависимости. Описание условий заполнять фактическими данными.
-
-Повторно сформировать читаемые отчёты и графики готовой базы и EXP-004 можно командой из корня проекта:
+For figures or the EXP-006 bootstrap, use a separate Python environment with requirements-analysis.txt. requirements-research-lock.txt records the exact package set of the research environment.
 
 ```bash
-.venv/bin/python src/present_development_v1.py
+python3 -m venv .venv-analysis
+.venv-analysis/bin/python -m pip install -r requirements-analysis.txt
+make reproduce-report003 reproduce-report004 PYTHON=.venv-analysis/bin/python
+PYTHONPATH=src .venv-analysis/bin/python analysis/selective.py . results/exp_006
 ```
 
-Она обновляет только слой оформления и не вызывает модель. Исходные архивы и машинный анализ не меняются. Подписи графиков — на английском для диплома; пояснения отчётов — на русском.
+[Source and split metadata](data/truthfulqa_split_v1/metadata.json) record upstream TruthfulQA commit f6be04e52bbcb41d4d20daee6358231d4a5015d2 and file hashes. The full source and the final questions stay in the research vault. [Held-out access procedure](experiments/held_out/README.md). Report tags report-003 and report-004 are retrospective archive snapshots prepared from local evidence. They are not contemporaneous timestamps. The research archives preserve their original paths as provenance; the portable analysis resolves them within this clone.
 
-Отчёт и пять графиков EXP-005 (PNG/PDF) оформляются отдельно:
+## Limits and AI assistance
 
-```bash
-.venv/bin/python src/present_exp005.py
-```
-
-EXP-005 выполнен в серии `dev_v1_002_kernel43` с сохранёнными кандидатами `dev_v1_002`. В отчёте отмечены смена ядра и различие снимков размещения модели. Следующий этап — подготовить ограниченный протокол EXP-006.
-
-Git хранит код, протоколы и документы. Папка `results/` исключена из Git, поэтому результаты требуют отдельного резервного копирования.
+Development selection is exploratory. Paired improvements here do not establish a held-out improvement, a causal effect of the GPU or energy savings. Two of 100 identical pinned baseline requests gave different answers across repeats. These data do not settle cross-model transfer. Energy, human ratings and the final evaluation remain pending. AI tools assisted with code, analysis, drafting and demo preparation. Scores are computed from retained model responses against the fixed binary references; human review and supervisory acceptance are distinct.

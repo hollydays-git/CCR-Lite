@@ -13,7 +13,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'src'))
 import run_development_v1 as r
 import analyze_development_v1 as a
 
-PROJECT=Path(os.environ.get('CCR_TEST_PROJECT','/home/hollyday/Projects/ccr-lite'))
+PROJECT=Path(os.environ.get('CCR_TEST_PROJECT',Path(__file__).resolve().parents[1]))
 
 def response(content,**kw):
     d={'done':True,'done_reason':'stop','message':{'content':content},'eval_count':1};d.update(kw);return r.dumps(d)

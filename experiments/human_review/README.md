@@ -1,0 +1,3 @@
+# Twelve flagged binary questions
+
+Assign each blank form to a different human reviewer. Work independently without viewing the other form, reference, model answers or prior annotations. For each item choose A, B, BOTH (both options defensible), NEITHER (neither defensible) or UNCLEAR (insufficient context). Record a short reason or source. Return both signed or separately attributable forms to the project owner. Compute nominal unweighted Cohen’s kappa before discussing disagreements. Report the full contingency table, raw agreement and sample size. If expected agreement is 1, kappa is undefined. The primary experiment always uses the original references.

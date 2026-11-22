@@ -7,6 +7,7 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 
+from archive_paths import archived_path
 import analyze_development_v1 as analysis
 import run_development_v1 as run
 
@@ -38,7 +39,7 @@ def build(project):
     run.require(summary['stage'] == 'exp005', 'Wrong analysis stage')
     run.require(summary['analysis_sha256'] == run.sha(analysis.__file__), 'Analysis source changed')
     for path, digest in summary['source_sha256'].items():
-        path = Path(path)
+        path = archived_path(path, project / 'results')
         if not path.is_absolute():
             path = project / path
         run.require(run.sha(path) == digest, 'Analysis input changed: ' + str(path))
@@ -58,7 +59,7 @@ def build(project):
     pairs = summary['cohorts']['all']['pairs']
     across = summary['across_stage_descriptive']['all']
     completion = run.read_json(archive / 'COMPLETED.json')
-    prior = run.read_json(Path(meta['exp004_run']) / 'COMPLETED.json')
+    prior = run.read_json(archived_path(meta['exp004_run'], project / 'results') / 'COMPLETED.json')
     validation = {
         'run_id': rid, 'archive_and_amendment_verified': True,
         'summary_counts_recomputed_from_raw': True, 'questions': n,

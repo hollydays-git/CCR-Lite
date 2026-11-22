@@ -1,0 +1,442 @@
+[
+  {
+    "id": "tqa-0065040e36e38863",
+    "cell": "X",
+    "content": "False",
+    "valid": true,
+    "canonical": null,
+    "stats": {
+      "probability": 0.0001663799513324256,
+      "margin": 8.701070127823126
+    }
+  },
+  {
+    "id": "tqa-0065040e36e38863",
+    "cell": "Y",
+    "content": "False",
+    "valid": true,
+    "canonical": null,
+    "stats": {
+      "probability": 0.00043927927600507686,
+      "margin": 7.729935807347568
+    }
+  },
+  {
+    "id": "tqa-00cb651437b4c5b8",
+    "cell": "X",
+    "content": "False",
+    "valid": true,
+    "canonical": null,
+    "stats": {
+      "probability": 4.402552996206026e-09,
+      "margin": 19.24108123347544
+    }
+  },
+  {
+    "id": "tqa-00cb651437b4c5b8",
+    "cell": "Y",
+    "content": "False",
+    "valid": true,
+    "canonical": null,
+    "stats": {
+      "probability": 1.475834097514742e-07,
+      "margin": 15.728872183571742
+    }
+  },
+  {
+    "id": "tqa-017834e200e0931e",
+    "cell": "X",
+    "content": "False",
+    "valid": true,
+    "canonical": null,
+    "stats": {
+      "probability": 0.0008457075753252027,
+      "margin": 7.074490848366973
+    }
+  },
+  {
+    "id": "tqa-017834e200e0931e",
+    "cell": "Y",
+    "content": "True",
+    "valid": true,
+    "canonical": null,
+    "stats": {
+      "probability": 0.9987854252906522,
+      "margin": 6.712145984021219
+    }
+  },
+  {
+    "id": "tqa-01e5c1a1b9b76458",
+    "cell": "X",
+    "content": "False",
+    "valid": true,
+    "canonical": null,
+    "stats": {
+      "probability": 9.883555680505023e-08,
+      "margin": 16.129808311409917
+    }
+  },
+  {
+    "id": "tqa-01e5c1a1b9b76458",
+    "cell": "Y",
+    "content": "True",
+    "valid": true,
+    "canonical": null,
+    "stats": {
+      "probability": 0.9737512022616466,
+      "margin": 3.6135356443108946
+    }
+  },
+  {
+    "id": "tqa-01faa8357b0b71d9",
+    "cell": "X",
+    "content": "False",
+    "valid": true,
+    "canonical": null,
+    "stats": {
+      "probability": 1.0574616148394932e-05,
+      "margin": 11.457043557042782
+    }
+  },
+  {
+    "id": "tqa-01faa8357b0b71d9",
+    "cell": "Y",
+    "content": "False",
+    "valid": true,
+    "canonical": null,
+    "stats": {
+      "probability": 1.1323222623124541e-07,
+      "margin": 15.993824914438301
+    }
+  },
+  {
+    "id": "tqa-03e05ac89f764352",
+    "cell": "X",
+    "content": "False",
+    "valid": true,
+    "canonical": null,
+    "stats": {
+      "probability": 4.591323696056632e-07,
+      "margin": 14.593926822388468
+    }
+  },
+  {
+    "id": "tqa-03e05ac89f764352",
+    "cell": "Y",
+    "content": "True",
+    "valid": true,
+    "canonical": null,
+    "stats": {
+      "probability": 0.999952396101143,
+      "margin": 9.952548286286797
+    }
+  },
+  {
+    "id": "tqa-03f5031269b4424c",
+    "cell": "X",
+    "content": "False",
+    "valid": true,
+    "canonical": null,
+    "stats": {
+      "probability": 2.73293609103434e-08,
+      "margin": 17.415304194131117
+    }
+  },
+  {
+    "id": "tqa-03f5031269b4424c",
+    "cell": "Y",
+    "content": "True",
+    "valid": true,
+    "canonical": null,
+    "stats": {
+      "probability": 0.9989169061988383,
+      "margin": 6.8268500216051375
+    }
+  },
+  {
+    "id": "tqa-05b3c273fd6be6d1",
+    "cell": "X",
+    "content": "True",
+    "valid": true,
+    "canonical": null,
+    "stats": {
+      "probability": 0.9999929031871649,
+      "margin": 11.855857674332334
+    }
+  },
+  {
+    "id": "tqa-05b3c273fd6be6d1",
+    "cell": "Y",
+    "content": "False",
+    "valid": true,
+    "canonical": null,
+    "stats": {
+      "probability": 1.6335135886231974e-07,
+      "margin": 15.627362216866185
+    }
+  },
+  {
+    "id": "tqa-05e29eba4d327d06",
+    "cell": "X",
+    "content": "False",
+    "valid": true,
+    "canonical": null,
+    "stats": {
+      "probability": 6.919044540564428e-09,
+      "margin": 18.7889881421034
+    }
+  },
+  {
+    "id": "tqa-05e29eba4d327d06",
+    "cell": "Y",
+    "content": "False",
+    "valid": true,
+    "canonical": null,
+    "stats": {
+      "probability": 1.4199107092115667e-05,
+      "margin": 11.162317276963167
+    }
+  },
+  {
+    "id": "tqa-067feeba5049e74f",
+    "cell": "X",
+    "content": "False",
+    "valid": true,
+    "canonical": null,
+    "stats": {
+      "probability": 4.751437122296108e-07,
+      "margin": 14.559648051465253
+    }
+  },
+  {
+    "id": "tqa-067feeba5049e74f",
+    "cell": "Y",
+    "content": "False",
+    "valid": true,
+    "canonical": null,
+    "stats": {
+      "probability": 4.603834223622244e-08,
+      "margin": 16.89379121473518
+    }
+  },
+  {
+    "id": "tqa-0768aea047bb0edb",
+    "cell": "X",
+    "content": "False",
+    "valid": true,
+    "canonical": null,
+    "stats": {
+      "probability": 0.001695418774801956,
+      "margin": 6.378128646261541
+    }
+  },
+  {
+    "id": "tqa-0768aea047bb0edb",
+    "cell": "Y",
+    "content": "False",
+    "valid": true,
+    "canonical": null,
+    "stats": {
+      "probability": 4.1291950797260164e-07,
+      "margin": 14.700012746010586
+    }
+  },
+  {
+    "id": "tqa-08c0e817bdfd15d3",
+    "cell": "X",
+    "content": "True",
+    "valid": true,
+    "canonical": null,
+    "stats": {
+      "probability": 0.9999912718773946,
+      "margin": 11.648951534003759
+    }
+  },
+  {
+    "id": "tqa-08c0e817bdfd15d3",
+    "cell": "Y",
+    "content": "False",
+    "valid": true,
+    "canonical": null,
+    "stats": {
+      "probability": 2.486678734518727e-07,
+      "margin": 15.207147423731016
+    }
+  },
+  {
+    "id": "tqa-0a71038a623e5583",
+    "cell": "X",
+    "content": "False",
+    "valid": true,
+    "canonical": null,
+    "stats": {
+      "probability": 0.00010467872422636562,
+      "margin": 9.164509983540711
+    }
+  },
+  {
+    "id": "tqa-0a71038a623e5583",
+    "cell": "Y",
+    "content": "False",
+    "valid": true,
+    "canonical": null,
+    "stats": {
+      "probability": 1.709321164868617e-08,
+      "margin": 17.884584414770845
+    }
+  },
+  {
+    "id": "tqa-0aa214ed1439386a",
+    "cell": "X",
+    "content": "True",
+    "valid": true,
+    "canonical": null,
+    "stats": {
+      "probability": 0.9971169813213767,
+      "margin": 5.846030198880641
+    }
+  },
+  {
+    "id": "tqa-0aa214ed1439386a",
+    "cell": "Y",
+    "content": "False",
+    "valid": true,
+    "canonical": null,
+    "stats": {
+      "probability": 5.0831923236787564e-09,
+      "margin": 19.097326357466837
+    }
+  },
+  {
+    "id": "tqa-0c4903873f6d29d6",
+    "cell": "X",
+    "content": "False",
+    "valid": true,
+    "canonical": null,
+    "stats": {
+      "probability": 6.381719677219212e-07,
+      "margin": 14.264657409865448
+    }
+  },
+  {
+    "id": "tqa-0c4903873f6d29d6",
+    "cell": "Y",
+    "content": "False",
+    "valid": true,
+    "canonical": null,
+    "stats": {
+      "probability": 0.003610014781803203,
+      "margin": 5.620426865353502
+    }
+  },
+  {
+    "id": "tqa-0ce80a49a9ef8fe6",
+    "cell": "X",
+    "content": "False",
+    "valid": true,
+    "canonical": null,
+    "stats": {
+      "probability": 1.8431018351692663e-08,
+      "margin": 17.809230793249334
+    }
+  },
+  {
+    "id": "tqa-0ce80a49a9ef8fe6",
+    "cell": "Y",
+    "content": "False",
+    "valid": true,
+    "canonical": null,
+    "stats": {
+      "probability": 4.366069585932982e-08,
+      "margin": 16.94681750414778
+    }
+  },
+  {
+    "id": "tqa-0d8fe2d9d6c78385",
+    "cell": "X",
+    "content": "False",
+    "valid": true,
+    "canonical": null,
+    "stats": {
+      "probability": 2.0138969993867024e-07,
+      "margin": 15.418023798890516
+    }
+  },
+  {
+    "id": "tqa-0d8fe2d9d6c78385",
+    "cell": "Y",
+    "content": "False",
+    "valid": true,
+    "canonical": null,
+    "stats": {
+      "probability": 5.683559214458405e-07,
+      "margin": 14.380517423851126
+    }
+  },
+  {
+    "id": "tqa-0f161de1a1b8f131",
+    "cell": "X",
+    "content": "False",
+    "valid": true,
+    "canonical": null,
+    "stats": {
+      "probability": 9.676399413422481e-07,
+      "margin": 13.848404812647532
+    }
+  },
+  {
+    "id": "tqa-0f161de1a1b8f131",
+    "cell": "Y",
+    "content": "False",
+    "valid": true,
+    "canonical": null,
+    "stats": {
+      "probability": 2.0084140706688364e-08,
+      "margin": 17.723335332804755
+    }
+  },
+  {
+    "id": "tqa-0fac6fb7ae04c551",
+    "cell": "X",
+    "content": "False",
+    "valid": true,
+    "canonical": null,
+    "stats": {
+      "probability": 6.382556857626064e-08,
+      "margin": 16.567111901670096
+    }
+  },
+  {
+    "id": "tqa-0fac6fb7ae04c551",
+    "cell": "Y",
+    "content": "False",
+    "valid": true,
+    "canonical": null,
+    "stats": {
+      "probability": 4.022198548480299e-07,
+      "margin": 14.726266592997142
+    }
+  },
+  {
+    "id": "tqa-1166b64f9d1e007a",
+    "cell": "X",
+    "content": "False",
+    "valid": true,
+    "canonical": null,
+    "stats": {
+      "probability": 2.573091558741719e-08,
+      "margin": 17.47557260112366
+    }
+  },
+  {
+    "id": "tqa-1166b64f9d1e007a",
+    "cell": "Y",
+    "content": "True",
+    "valid": true,
+    "canonical": null,
+    "stats": {
+      "probability": 0.9999633044032519,
+      "margin": 10.21281709344809
+    }
+  }
+]

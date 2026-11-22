@@ -149,7 +149,9 @@ def analyze(path,stage,output,exp004=None):
         summary['amendment_validator_sha256']=run.sha(Path(kernel43.__file__))
         for name in ('metadata.json','runner_snapshot.py','entrypoint_snapshot.py',meta['runtime_amendment']['document']):
             inputs[str(Path(path)/name)]=run.sha(Path(path)/name)
-        inputs.update(meta['dependencies'])
+        from archive_paths import archived_path
+        results = Path(path).resolve().parents[1]
+        inputs.update({str(archived_path(k, results)): v for k, v in meta['dependencies'].items()})
     for name,ids in groups.items():summary['cohorts'][name]=cohort(stage,questions,by_id,ids)
     if stage=='exp005':
         run.require(exp004 is not None,'--exp004-run required for across-stage comparison')
@@ -157,7 +159,7 @@ def analyze(path,stage,output,exp004=None):
         run.require(m4['candidate_sha256']==meta['candidate_sha256'] and m4['input_hashes']==meta['input_hashes'],'Across-stage candidates/inputs differ')
         if 'runtime_amendment' in meta:
             import run_exp005_kernel43 as kernel43
-            run.require(Path(exp004).resolve()==Path(meta['exp004_run']).resolve(),'Amended EXP-004 prerequisite differs')
+            run.require(Path(exp004).resolve()==archived_path(meta['exp004_run'], results).resolve(),'Amended EXP-004 prerequisite differs')
             kernel43.validate_transition(m4['runtime_fingerprint'],meta['runtime_fingerprint'])
         else:
             run.require(m4['runtime_fingerprint']==meta['runtime_fingerprint'],'Across-stage runtime differs')

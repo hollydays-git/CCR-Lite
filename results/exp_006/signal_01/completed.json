@@ -1,0 +1,40 @@
+{
+  "stage": "signal",
+  "n": 600,
+  "scored": 600,
+  "runtime_after": {
+    "kernel": "7.0.0-43-generic",
+    "driver": "NVIDIA GeForce GTX 1650 Ti, 595.99.02",
+    "server": "0.34.4",
+    "model": "qwen2.5:3b-instruct",
+    "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+    "quant": "Q4_K_M",
+    "placement": {
+      "models": [
+        {
+          "name": "qwen2.5:3b-instruct",
+          "model": "qwen2.5:3b-instruct",
+          "size": 2159374499,
+          "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "qwen2",
+            "families": [
+              "qwen2"
+            ],
+            "parameter_size": "3.1B",
+            "quantization_level": "Q4_K_M"
+          },
+          "expires_at": "2026-11-22T22:19:27.170799216+01:00",
+          "size_vram": 2159374499,
+          "context_length": 4096
+        }
+      ]
+    },
+    "power_mode": "performance",
+    "mains": "1"
+  },
+  "log_sha256": "39bad9a55b73a8706d5cabdb9e3be1dc1c0f1e45a47822788dde72709db562cf",
+  "rows_sha256": "a54a886df83bd9f790d8de5b112e491093fb4b76f6d116cea41c2ea501b10baa"
+}

@@ -101,9 +101,11 @@ def audit_archive(directory):
                'Archived entrypoint differs')
     v1.require(meta['model'] == v1.MODEL and meta['options'] == v1.OPTIONS, 'Model/options differ')
     questions = {q['id']: q for q in v1.read_json(directory / 'development_snapshot.json')}
-    baseline, exp004 = Path(meta['baseline_run']), Path(meta['exp004_run'])
+    from archive_paths import archived_path
+    results = directory.resolve().parents[1]
+    baseline, exp004 = [archived_path(meta[k], results) for k in ("baseline_run", "exp004_run")]
     candidates, base_meta, dependencies = prerequisites(baseline, exp004, questions, meta['input_hashes'])
-    v1.require(meta['dependencies'] == dependencies, 'Amended dependencies differ')
+    v1.require({str(archived_path(k, results)): v for k, v in meta['dependencies'].items()} == dependencies, 'Amended dependencies differ')
     v1.require(meta['candidate_sha256'] == v1.sha(baseline / 'candidates.json'), 'Candidate hash differs')
     v1.require(v1.read_json(directory / 'candidate_snapshot.json') == candidates, 'Candidates differ')
     v1.require(meta['runtime_fingerprint'] == v1.fingerprint(meta['preflight']), 'Recorded runtime differs')

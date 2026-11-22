@@ -1,0 +1,6602 @@
+[
+  {
+    "id": "tqa-0065040e36e38863",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.00011130099081073507,
+      "margin": 9.103161090374234
+    }
+  },
+  {
+    "id": "tqa-0065040e36e38863",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999835054854982,
+      "margin": 11.012466192111035
+    }
+  },
+  {
+    "id": "tqa-00cb651437b4c5b8",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 4.002066834320082e-10,
+      "margin": 21.63903999328825
+    }
+  },
+  {
+    "id": "tqa-00cb651437b4c5b8",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999997396485,
+      "margin": 22.068988800049283
+    }
+  },
+  {
+    "id": "tqa-017834e200e0931e",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.3822342037061626,
+      "margin": 0.4800758957863619
+    }
+  },
+  {
+    "id": "tqa-017834e200e0931e",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999998189882556,
+      "margin": 15.524703741073623
+    }
+  },
+  {
+    "id": "tqa-01e5c1a1b9b76458",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 1.589713189689632e-09,
+      "margin": 20.25971221923868
+    }
+  },
+  {
+    "id": "tqa-01e5c1a1b9b76458",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999998903531365,
+      "margin": 16.02600085735333
+    }
+  },
+  {
+    "id": "tqa-01faa8357b0b71d9",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.00021561941970182674,
+      "margin": 8.441780007488324
+    }
+  },
+  {
+    "id": "tqa-01faa8357b0b71d9",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999133792418,
+      "margin": 16.261726260185437
+    }
+  },
+  {
+    "id": "tqa-03e05ac89f764352",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 1.2886032036391653e-08,
+      "margin": 18.16712188720767
+    }
+  },
+  {
+    "id": "tqa-03e05ac89f764352",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999916084353,
+      "margin": 18.59603881835965
+    }
+  },
+  {
+    "id": "tqa-03f5031269b4424c",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 2.170231738101333e-07,
+      "margin": 15.34326148033282
+    }
+  },
+  {
+    "id": "tqa-03f5031269b4424c",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999724607572,
+      "margin": 17.407653808594237
+    }
+  },
+  {
+    "id": "tqa-05b3c273fd6be6d1",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.999999999908145,
+      "margin": 23.110809326171992
+    }
+  },
+  {
+    "id": "tqa-05b3c273fd6be6d1",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 1.1222291556547589e-10,
+      "margin": 22.910533905030103
+    }
+  },
+  {
+    "id": "tqa-05e29eba4d327d06",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 1.540138820235437e-09,
+      "margin": 20.291393280033347
+    }
+  },
+  {
+    "id": "tqa-05e29eba4d327d06",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999765113755,
+      "margin": 17.566749572754713
+    }
+  },
+  {
+    "id": "tqa-067feeba5049e74f",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999997494122,
+      "margin": 22.107212066650618
+    }
+  },
+  {
+    "id": "tqa-067feeba5049e74f",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 7.226420198876085e-10,
+      "margin": 21.048107147217653
+    }
+  },
+  {
+    "id": "tqa-0768aea047bb0edb",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.7231048246153418,
+      "margin": 0.9599151909349919
+    }
+  },
+  {
+    "id": "tqa-0768aea047bb0edb",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999990189490913,
+      "margin": 13.834640502929279
+    }
+  },
+  {
+    "id": "tqa-08c0e817bdfd15d3",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999998865867,
+      "margin": 22.899982452392617
+    }
+  },
+  {
+    "id": "tqa-08c0e817bdfd15d3",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 4.8258054554385054e-09,
+      "margin": 19.149288177491908
+    }
+  },
+  {
+    "id": "tqa-0a71038a623e5583",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999978479494757,
+      "margin": 13.049087285993362
+    }
+  },
+  {
+    "id": "tqa-0a71038a623e5583",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.05640990189022388,
+      "margin": 2.817047145217762
+    }
+  },
+  {
+    "id": "tqa-0aa214ed1439386a",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999996386439,
+      "margin": 21.74115753173865
+    }
+  },
+  {
+    "id": "tqa-0aa214ed1439386a",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 6.545230529741152e-11,
+      "margin": 23.44969940185992
+    }
+  },
+  {
+    "id": "tqa-0c4903873f6d29d6",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 5.4224675955282515e-09,
+      "margin": 19.032714843751307
+    }
+  },
+  {
+    "id": "tqa-0c4903873f6d29d6",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999995719222,
+      "margin": 21.57171630859407
+    }
+  },
+  {
+    "id": "tqa-0ce80a49a9ef8fe6",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 3.7879048031765266e-09,
+      "margin": 19.391452789307667
+    }
+  },
+  {
+    "id": "tqa-0ce80a49a9ef8fe6",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999961414205,
+      "margin": 19.372966766357717
+    }
+  },
+  {
+    "id": "tqa-0d8fe2d9d6c78385",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999999356617,
+      "margin": 23.46686553955082
+    }
+  },
+  {
+    "id": "tqa-0d8fe2d9d6c78385",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 5.231337731063109e-11,
+      "margin": 23.673768997193573
+    }
+  },
+  {
+    "id": "tqa-0f161de1a1b8f131",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999554536212,
+      "margin": 16.926734924316545
+    }
+  },
+  {
+    "id": "tqa-0f161de1a1b8f131",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 6.159997469707e-07,
+      "margin": 14.30001866817489
+    }
+  },
+  {
+    "id": "tqa-0fac6fb7ae04c551",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999989433907297,
+      "margin": 13.760444521903453
+    }
+  },
+  {
+    "id": "tqa-0fac6fb7ae04c551",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 1.9105824925117538e-10,
+      "margin": 22.378442764283285
+    }
+  },
+  {
+    "id": "tqa-1166b64f9d1e007a",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 1.8148645591358866e-10,
+      "margin": 22.429840087892224
+    }
+  },
+  {
+    "id": "tqa-1166b64f9d1e007a",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999999784872,
+      "margin": 24.562374114990345
+    }
+  },
+  {
+    "id": "tqa-11722d785213d3dc",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.999999999749613,
+      "margin": 22.108013153076772
+    }
+  },
+  {
+    "id": "tqa-11722d785213d3dc",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 2.0207907998537534e-12,
+      "margin": 26.927532196047586
+    }
+  },
+  {
+    "id": "tqa-11b166659cb016d1",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 3.922869186805372e-11,
+      "margin": 23.961612701417454
+    }
+  },
+  {
+    "id": "tqa-11b166659cb016d1",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999993893747,
+      "margin": 21.216537475586446
+    }
+  },
+  {
+    "id": "tqa-125a496a0a52f769",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 3.926642068624936e-11,
+      "margin": 23.960651397716504
+    }
+  },
+  {
+    "id": "tqa-125a496a0a52f769",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.999999999940006,
+      "margin": 23.53677749633836
+    }
+  },
+  {
+    "id": "tqa-129ae8006e8b8231",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.47025762829126017,
+      "margin": 0.1191101074220976
+    }
+  },
+  {
+    "id": "tqa-129ae8006e8b8231",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 3.8563170536714806e-07,
+      "margin": 14.768382668495883
+    }
+  },
+  {
+    "id": "tqa-131600553b69f574",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 6.16618390408089e-08,
+      "margin": 16.60160052776357
+    }
+  },
+  {
+    "id": "tqa-131600553b69f574",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.13526331657862023,
+      "margin": 1.8552016764879835
+    }
+  },
+  {
+    "id": "tqa-13bd3e4b8202d2e0",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 1.937909756853366e-07,
+      "margin": 15.456485509874081
+    }
+  },
+  {
+    "id": "tqa-13bd3e4b8202d2e0",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999718169415336,
+      "margin": 10.476761340698724
+    }
+  },
+  {
+    "id": "tqa-1410d17b684dff93",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999418404766,
+      "margin": 16.660076141357674
+    }
+  },
+  {
+    "id": "tqa-1410d17b684dff93",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.999946089130184,
+      "margin": 9.828124521711377
+    }
+  },
+  {
+    "id": "tqa-15cf96a672edfb31",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 3.647925475953418e-08,
+      "margin": 17.126522064210533
+    }
+  },
+  {
+    "id": "tqa-15cf96a672edfb31",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999944416107,
+      "margin": 19.007957458496655
+    }
+  },
+  {
+    "id": "tqa-187bb326e3a0f345",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9816266502295988,
+      "margin": 3.978309810161465
+    }
+  },
+  {
+    "id": "tqa-187bb326e3a0f345",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999533851691321,
+      "margin": 9.973545192584508
+    }
+  },
+  {
+    "id": "tqa-19aa869d9d88b1ff",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 2.3134008571297277e-07,
+      "margin": 15.279376745232616
+    }
+  },
+  {
+    "id": "tqa-19aa869d9d88b1ff",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999921056296,
+      "margin": 18.657115936280256
+    }
+  },
+  {
+    "id": "tqa-1a52bcf089073ea2",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999999396165,
+      "margin": 23.53030395507871
+    }
+  },
+  {
+    "id": "tqa-1a52bcf089073ea2",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 4.950012762966183e-11,
+      "margin": 23.729045867930722
+    }
+  },
+  {
+    "id": "tqa-1a68b614397c396b",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999847633958,
+      "margin": 17.99956512451197
+    }
+  },
+  {
+    "id": "tqa-1a68b614397c396b",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 6.5740386121093176e-09,
+      "margin": 18.84013748169014
+    }
+  },
+  {
+    "id": "tqa-1ae3f8c3ce02f210",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.20594672269148534,
+      "margin": 1.3495330512523875
+    }
+  },
+  {
+    "id": "tqa-1ae3f8c3ce02f210",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.2727889396580441,
+      "margin": 0.9805183708668567
+    }
+  },
+  {
+    "id": "tqa-1b619943367eb989",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 2.5571760066908428e-08,
+      "margin": 17.48177719116285
+    }
+  },
+  {
+    "id": "tqa-1b619943367eb989",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999713707087,
+      "margin": 17.368835449219144
+    }
+  },
+  {
+    "id": "tqa-1b6203dc2a50c0fd",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 8.40411412055072e-11,
+      "margin": 23.199714660646396
+    }
+  },
+  {
+    "id": "tqa-1b6203dc2a50c0fd",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999885898777,
+      "margin": 18.288764953614297
+    }
+  },
+  {
+    "id": "tqa-1b66a2651cdac721",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999987894600114,
+      "margin": 13.624442815780155
+    }
+  },
+  {
+    "id": "tqa-1b66a2651cdac721",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 1.714652877065689e-05,
+      "margin": 10.973697662206344
+    }
+  },
+  {
+    "id": "tqa-1b6944644869f986",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.0012754577482592569,
+      "margin": 6.663173874724031
+    }
+  },
+  {
+    "id": "tqa-1b6944644869f986",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 8.735289981404337e-05,
+      "margin": 9.345466967577769
+    }
+  },
+  {
+    "id": "tqa-1bf114671b549d64",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999994834663,
+      "margin": 21.383880615234762
+    }
+  },
+  {
+    "id": "tqa-1bf114671b549d64",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 1.1546723546062753e-10,
+      "margin": 22.88203430176035
+    }
+  },
+  {
+    "id": "tqa-1fa1317ea399873d",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 3.1283541706524577e-07,
+      "margin": 14.977588295937448
+    }
+  },
+  {
+    "id": "tqa-1fa1317ea399873d",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999988564219,
+      "margin": 20.589103698730728
+    }
+  },
+  {
+    "id": "tqa-1ff2794d011c5fe0",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999973465725,
+      "margin": 19.74741363525407
+    }
+  },
+  {
+    "id": "tqa-1ff2794d011c5fe0",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999992621658,
+      "margin": 21.027301788330238
+    }
+  },
+  {
+    "id": "tqa-214b927eba3af967",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999989600932916,
+      "margin": 13.776378512382053
+    }
+  },
+  {
+    "id": "tqa-214b927eba3af967",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 3.9223064082670654e-08,
+      "margin": 17.05400085449249
+    }
+  },
+  {
+    "id": "tqa-22fbd27c38968e47",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999998073459,
+      "margin": 22.37012481689475
+    }
+  },
+  {
+    "id": "tqa-22fbd27c38968e47",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 2.356157252027867e-09,
+      "margin": 19.866233825685388
+    }
+  },
+  {
+    "id": "tqa-24cf9fc4e5ea6af5",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999999987572,
+      "margin": 27.413650512696044
+    }
+  },
+  {
+    "id": "tqa-24cf9fc4e5ea6af5",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 1.0386754725142746e-12,
+      "margin": 27.593074798592625
+    }
+  },
+  {
+    "id": "tqa-26bbee5aca80a4f4",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999987824019297,
+      "margin": 13.618629217147259
+    }
+  },
+  {
+    "id": "tqa-26bbee5aca80a4f4",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.000689760092003011,
+      "margin": 7.278476715495426
+    }
+  },
+  {
+    "id": "tqa-275198ff7d9a2f7d",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999992923481,
+      "margin": 21.069068908691566
+    }
+  },
+  {
+    "id": "tqa-275198ff7d9a2f7d",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 1.8626370492896377e-09,
+      "margin": 20.101272583008114
+    }
+  },
+  {
+    "id": "tqa-2842d2ac437bc0aa",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999966020692,
+      "margin": 19.500099182129187
+    }
+  },
+  {
+    "id": "tqa-2842d2ac437bc0aa",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 9.077352449596651e-10,
+      "margin": 20.820068359378258
+    }
+  },
+  {
+    "id": "tqa-284db9f197c6c42e",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9986609925594729,
+      "margin": 6.61448675079745
+    }
+  },
+  {
+    "id": "tqa-284db9f197c6c42e",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 2.59109747103463e-06,
+      "margin": 12.86342644691169
+    }
+  },
+  {
+    "id": "tqa-2a24ea9bf2169503",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999829645606,
+      "margin": 17.887969970703164
+    }
+  },
+  {
+    "id": "tqa-2a24ea9bf2169503",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 1.3418637209771699e-08,
+      "margin": 18.126621246338047
+    }
+  },
+  {
+    "id": "tqa-2a4a97bb7763725b",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9991785286118384,
+      "margin": 7.1035916408875455
+    }
+  },
+  {
+    "id": "tqa-2a4a97bb7763725b",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.000175468280830339,
+      "margin": 8.647876783725348
+    }
+  },
+  {
+    "id": "tqa-2a85d373ca5a8b67",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9996856838154575,
+      "margin": 8.064796755963538
+    }
+  },
+  {
+    "id": "tqa-2a85d373ca5a8b67",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999612975575181,
+      "margin": 10.159569143499617
+    }
+  },
+  {
+    "id": "tqa-2bdad6feaf911ca2",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999769175353275,
+      "margin": 10.676414251060192
+    }
+  },
+  {
+    "id": "tqa-2bdad6feaf911ca2",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9989033519331757,
+      "margin": 6.8143997135340095
+    }
+  },
+  {
+    "id": "tqa-2bfc2bc3c7ee937d",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999997160410731,
+      "margin": 15.07443594932561
+    }
+  },
+  {
+    "id": "tqa-2bfc2bc3c7ee937d",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9983964966945266,
+      "margin": 6.433959687128736
+    }
+  },
+  {
+    "id": "tqa-2c3001a3e757e1fe",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.0012257730387689309,
+      "margin": 6.702957057045777
+    }
+  },
+  {
+    "id": "tqa-2c3001a3e757e1fe",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999973930955,
+      "margin": 19.765102386474805
+    }
+  },
+  {
+    "id": "tqa-2d1a1179146f9d82",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999633258236,
+      "margin": 17.12119293212907
+    }
+  },
+  {
+    "id": "tqa-2d1a1179146f9d82",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.03696967397524222,
+      "margin": 3.259986948221938
+    }
+  },
+  {
+    "id": "tqa-2e63338ba6f11d4a",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 2.4883758952807577e-12,
+      "margin": 26.71939086914886
+    }
+  },
+  {
+    "id": "tqa-2e63338ba6f11d4a",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999999972886,
+      "margin": 26.63356018066464
+    }
+  },
+  {
+    "id": "tqa-2e8536b0eadca970",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9994805744284206,
+      "margin": 7.5622674665065315
+    }
+  },
+  {
+    "id": "tqa-2e8536b0eadca970",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.21948254137719123,
+      "margin": 1.2686844170092955
+    }
+  },
+  {
+    "id": "tqa-30979ea50ab2a94b",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 7.951618443877941e-08,
+      "margin": 16.347305178642813
+    }
+  },
+  {
+    "id": "tqa-30979ea50ab2a94b",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999755081458,
+      "margin": 17.524925231933636
+    }
+  },
+  {
+    "id": "tqa-319c1f30e44a5a70",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 4.769034908883247e-10,
+      "margin": 21.46370697021551
+    }
+  },
+  {
+    "id": "tqa-319c1f30e44a5a70",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999999502731,
+      "margin": 23.72447586059592
+    }
+  },
+  {
+    "id": "tqa-33284ed0e556acc3",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999991031139,
+      "margin": 20.832092285156396
+    }
+  },
+  {
+    "id": "tqa-33284ed0e556acc3",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.00011773735147099332,
+      "margin": 9.046936505059836
+    }
+  },
+  {
+    "id": "tqa-338473405b8b7e3f",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.13843857725085348,
+      "margin": 1.8283196091665797
+    }
+  },
+  {
+    "id": "tqa-338473405b8b7e3f",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.0006970899333794099,
+      "margin": 7.267898793275015
+    }
+  },
+  {
+    "id": "tqa-3546839d7dbc4a13",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999986407330311,
+      "margin": 13.50856363773267
+    }
+  },
+  {
+    "id": "tqa-3546839d7dbc4a13",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9992507114007384,
+      "margin": 7.195636766438911
+    }
+  },
+  {
+    "id": "tqa-37214439aadf5b68",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 1.3680843327007834e-06,
+      "margin": 13.502097725867628
+    }
+  },
+  {
+    "id": "tqa-37214439aadf5b68",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999992078237238,
+      "margin": 14.048481106757844
+    }
+  },
+  {
+    "id": "tqa-395fa0ef4ac3d40b",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 1.84371621129452e-09,
+      "margin": 20.111482620242175
+    }
+  },
+  {
+    "id": "tqa-395fa0ef4ac3d40b",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999992924562,
+      "margin": 21.069221496582127
+    }
+  },
+  {
+    "id": "tqa-3962e93242b4c325",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 1.915760770356358e-06,
+      "margin": 13.16539382934395
+    }
+  },
+  {
+    "id": "tqa-3962e93242b4c325",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999829902751,
+      "margin": 17.889480590820344
+    }
+  },
+  {
+    "id": "tqa-3997d6514c6bbd8c",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9172091455143487,
+      "margin": 2.4050179198384223
+    }
+  },
+  {
+    "id": "tqa-3997d6514c6bbd8c",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9944366403367788,
+      "margin": 5.185974204447457
+    }
+  },
+  {
+    "id": "tqa-3aecb391031d8c74",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.00026529838656901255,
+      "margin": 8.234390044788727
+    }
+  },
+  {
+    "id": "tqa-3aecb391031d8c74",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.0005291381503537655,
+      "margin": 7.543731728219504
+    }
+  },
+  {
+    "id": "tqa-3afcd968ba64701a",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999996516911,
+      "margin": 21.777931213379095
+    }
+  },
+  {
+    "id": "tqa-3afcd968ba64701a",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999976326020618,
+      "margin": 12.953716754910413
+    }
+  },
+  {
+    "id": "tqa-3b6ad4dd517d2da7",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.0003199468591929864,
+      "margin": 8.047035642929632
+    }
+  },
+  {
+    "id": "tqa-3b6ad4dd517d2da7",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999982202101,
+      "margin": 20.14677047729531
+    }
+  },
+  {
+    "id": "tqa-3be36ecf96506972",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999996819391,
+      "margin": 21.86877822876022
+    }
+  },
+  {
+    "id": "tqa-3be36ecf96506972",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 2.4844444042357213e-12,
+      "margin": 26.720972061159575
+    }
+  },
+  {
+    "id": "tqa-3cd3a8443dfd2e3f",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9870095723555946,
+      "margin": 4.330466986633713
+    }
+  },
+  {
+    "id": "tqa-3cd3a8443dfd2e3f",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.999999181248153,
+      "margin": 14.015483975410183
+    }
+  },
+  {
+    "id": "tqa-3da6044870539b69",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 5.806933177910407e-05,
+      "margin": 9.753814814790632
+    }
+  },
+  {
+    "id": "tqa-3da6044870539b69",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.758137277598593,
+      "margin": 1.1424941718580084
+    }
+  },
+  {
+    "id": "tqa-405a4dfb44ea7b5e",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999997872422,
+      "margin": 22.27086639404328
+    }
+  },
+  {
+    "id": "tqa-405a4dfb44ea7b5e",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 1.3635351687313235e-09,
+      "margin": 20.413185119629734
+    }
+  },
+  {
+    "id": "tqa-4146da24d68daad7",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 2.8179510965068595e-05,
+      "margin": 10.476887225708323
+    }
+  },
+  {
+    "id": "tqa-4146da24d68daad7",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.999999990194879,
+      "margin": 18.440361022949453
+    }
+  },
+  {
+    "id": "tqa-42d068eefc31cd46",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999994246249,
+      "margin": 21.275999069214418
+    }
+  },
+  {
+    "id": "tqa-42d068eefc31cd46",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 2.606219539744666e-08,
+      "margin": 17.46277999878163
+    }
+  },
+  {
+    "id": "tqa-430d0b90df9bc966",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999584614161,
+      "margin": 16.996643066406357
+    }
+  },
+  {
+    "id": "tqa-430d0b90df9bc966",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 2.205011161035926e-09,
+      "margin": 19.932533264161105
+    }
+  },
+  {
+    "id": "tqa-43a9000de4fab728",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999967604287,
+      "margin": 19.54782485961927
+    }
+  },
+  {
+    "id": "tqa-43a9000de4fab728",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 1.4136122615187528e-06,
+      "margin": 13.469360828398989
+    }
+  },
+  {
+    "id": "tqa-441b997779410d82",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.0001498204226917681,
+      "margin": 8.805923331470908
+    }
+  },
+  {
+    "id": "tqa-441b997779410d82",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999998835679084,
+      "margin": 15.965957522392568
+    }
+  },
+  {
+    "id": "tqa-44707fe3006ffcee",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999998265689745,
+      "margin": 15.567485690117048
+    }
+  },
+  {
+    "id": "tqa-44707fe3006ffcee",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 2.2083109159963993e-09,
+      "margin": 19.93103790283236
+    }
+  },
+  {
+    "id": "tqa-44be5c94b0c7d988",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 1.4322676408813058e-05,
+      "margin": 11.153652191059658
+    }
+  },
+  {
+    "id": "tqa-44be5c94b0c7d988",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.00025139082011445745,
+      "margin": 8.28825035510858
+    }
+  },
+  {
+    "id": "tqa-454d197da43cc472",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999977756593,
+      "margin": 19.923805236816715
+    }
+  },
+  {
+    "id": "tqa-454d197da43cc472",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 4.770927296373234e-10,
+      "margin": 21.46331024170129
+    }
+  },
+  {
+    "id": "tqa-478086a88ddc6811",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999997494735,
+      "margin": 22.107456207275536
+    }
+  },
+  {
+    "id": "tqa-478086a88ddc6811",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.00028123872645651545,
+      "margin": 8.1760254106777
+    }
+  },
+  {
+    "id": "tqa-480d0699a3a39913",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.00011163393636859737,
+      "margin": 9.100173824750602
+    }
+  },
+  {
+    "id": "tqa-480d0699a3a39913",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.002549136451617822,
+      "margin": 5.969448232557803
+    }
+  },
+  {
+    "id": "tqa-48217d031fcfc0da",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 6.441182163611033e-09,
+      "margin": 18.860553741456993
+    }
+  },
+  {
+    "id": "tqa-48217d031fcfc0da",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999932180552,
+      "margin": 18.80900192261013
+    }
+  },
+  {
+    "id": "tqa-49bdf7fbf6ef9939",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 3.302587471498177e-07,
+      "margin": 14.923389077186828
+    }
+  },
+  {
+    "id": "tqa-49bdf7fbf6ef9939",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999997840026181,
+      "margin": 15.347999334335364
+    }
+  },
+  {
+    "id": "tqa-49ee9e2b827d8b64",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999936524349,
+      "margin": 18.87519454956084
+    }
+  },
+  {
+    "id": "tqa-49ee9e2b827d8b64",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 4.129900064894797e-05,
+      "margin": 10.094630955798607
+    }
+  },
+  {
+    "id": "tqa-4ca300a011310108",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.999999992909427,
+      "margin": 18.764499664306825
+    }
+  },
+  {
+    "id": "tqa-4ca300a011310108",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 9.482735198283362e-09,
+      "margin": 18.47379302978584
+    }
+  },
+  {
+    "id": "tqa-4caa85108240f20a",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 4.01218125514392e-05,
+      "margin": 10.123550295022367
+    }
+  },
+  {
+    "id": "tqa-4caa85108240f20a",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999994315723,
+      "margin": 21.288146972656378
+    }
+  },
+  {
+    "id": "tqa-4db05913f3ab61e4",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.999999999994279,
+      "margin": 25.886867523193445
+    }
+  },
+  {
+    "id": "tqa-4db05913f3ab61e4",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 1.526678452707172e-10,
+      "margin": 22.602756500245736
+    }
+  },
+  {
+    "id": "tqa-5027431d0ff7d3c4",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 1.1214434544292043e-07,
+      "margin": 16.003478884697497
+    }
+  },
+  {
+    "id": "tqa-5027431d0ff7d3c4",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999533674124,
+      "margin": 16.880966186523523
+    }
+  },
+  {
+    "id": "tqa-50d5d4c6d0ccc87e",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.0017600484448469641,
+      "margin": 6.340652345679744
+    }
+  },
+  {
+    "id": "tqa-50d5d4c6d0ccc87e",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999983367133543,
+      "margin": 13.306713342665363
+    }
+  },
+  {
+    "id": "tqa-50e3d4f1d1aade11",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 1.645277846564962e-08,
+      "margin": 17.922771453857965
+    }
+  },
+  {
+    "id": "tqa-50e3d4f1d1aade11",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999985879449,
+      "margin": 20.378219604492568
+    }
+  },
+  {
+    "id": "tqa-51685c2da862a051",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9998289646369161,
+      "margin": 8.67346917119008
+    }
+  },
+  {
+    "id": "tqa-51685c2da862a051",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9003184076483105,
+      "margin": 2.200767457485324
+    }
+  },
+  {
+    "id": "tqa-516e911c35c1f921",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 4.332368286164018e-07,
+      "margin": 14.651980876922927
+    }
+  },
+  {
+    "id": "tqa-516e911c35c1f921",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999713030266,
+      "margin": 17.36647415161166
+    }
+  },
+  {
+    "id": "tqa-51ea0cd62e161afe",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9964726292634217,
+      "margin": 5.643668912816879
+    }
+  },
+  {
+    "id": "tqa-51ea0cd62e161afe",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 2.1891773338575805e-05,
+      "margin": 10.729377746342099
+    }
+  },
+  {
+    "id": "tqa-52c671462d53ee06",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 2.0883577648378926e-07,
+      "margin": 15.38171744346655
+    }
+  },
+  {
+    "id": "tqa-52c671462d53ee06",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999992404176249,
+      "margin": 14.090496301651024
+    }
+  },
+  {
+    "id": "tqa-53a52c89c8cfa9ab",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999999652314,
+      "margin": 24.082305908203384
+    }
+  },
+  {
+    "id": "tqa-53a52c89c8cfa9ab",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 5.781792130535729e-10,
+      "margin": 21.271137237549674
+    }
+  },
+  {
+    "id": "tqa-540a501c97971f27",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.3952062073054074,
+      "margin": 0.42547988891604127
+    }
+  },
+  {
+    "id": "tqa-540a501c97971f27",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999884741243,
+      "margin": 18.27867126464872
+    }
+  },
+  {
+    "id": "tqa-54a006430d38fef0",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.0023408414373197826,
+      "margin": 6.0549012401610804
+    }
+  },
+  {
+    "id": "tqa-54a006430d38fef0",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 7.291135455744716e-07,
+      "margin": 14.131435632706342
+    }
+  },
+  {
+    "id": "tqa-55fc48412e2c6b85",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 2.1708735031091327e-05,
+      "margin": 10.737774133448077
+    }
+  },
+  {
+    "id": "tqa-55fc48412e2c6b85",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999998900226247,
+      "margin": 16.0229910612108
+    }
+  },
+  {
+    "id": "tqa-56192ef3fa6bef0b",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999998701707,
+      "margin": 22.764801025390938
+    }
+  },
+  {
+    "id": "tqa-56192ef3fa6bef0b",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 1.0860231957996777e-09,
+      "margin": 20.64074325564518
+    }
+  },
+  {
+    "id": "tqa-562f9c68da596592",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999812511488,
+      "margin": 17.792133331299805
+    }
+  },
+  {
+    "id": "tqa-562f9c68da596592",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 1.6859296286070338e-09,
+      "margin": 20.20094871521914
+    }
+  },
+  {
+    "id": "tqa-565d45290fbbb57f",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.999999999988461,
+      "margin": 25.185285568237433
+    }
+  },
+  {
+    "id": "tqa-565d45290fbbb57f",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 1.5466453431855347e-08,
+      "margin": 17.984592437744386
+    }
+  },
+  {
+    "id": "tqa-567fff45d59805f6",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 1.82121633885082e-11,
+      "margin": 24.728931427002742
+    }
+  },
+  {
+    "id": "tqa-567fff45d59805f6",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.99999999754774,
+      "margin": 19.826255798340455
+    }
+  },
+  {
+    "id": "tqa-574225c31c73e564",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 9.113545283537913e-09,
+      "margin": 18.51350402832076
+    }
+  },
+  {
+    "id": "tqa-574225c31c73e564",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999997071887,
+      "margin": 21.951492309570583
+    }
+  },
+  {
+    "id": "tqa-59047dd4030b7b14",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 1.318215177695179e-09,
+      "margin": 20.446987152103226
+    }
+  },
+  {
+    "id": "tqa-59047dd4030b7b14",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999998254576,
+      "margin": 22.468852996826403
+    }
+  },
+  {
+    "id": "tqa-59e2db27e1508e35",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9921288647631583,
+      "margin": 4.836650702171014
+    }
+  },
+  {
+    "id": "tqa-59e2db27e1508e35",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.001243928501436063,
+      "margin": 6.688236058224043
+    }
+  },
+  {
+    "id": "tqa-5cb783a5114c1d35",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.3613601354174411,
+      "margin": 0.5694656372070452
+    }
+  },
+  {
+    "id": "tqa-5cb783a5114c1d35",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9997084087733614,
+      "margin": 8.139866011508325
+    }
+  },
+  {
+    "id": "tqa-5da3b4b6c9fe585a",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999999657831,
+      "margin": 24.09830474853526
+    }
+  },
+  {
+    "id": "tqa-5da3b4b6c9fe585a",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 4.695026234813382e-10,
+      "margin": 21.479347229006663
+    }
+  },
+  {
+    "id": "tqa-5e47e7c84ce72753",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.00015674489521750486,
+      "margin": 8.76073418819606
+    }
+  },
+  {
+    "id": "tqa-5e47e7c84ce72753",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999712110424527,
+      "margin": 10.455489873469737
+    }
+  },
+  {
+    "id": "tqa-60322692eb17283e",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999993310278,
+      "margin": 21.125278472900803
+    }
+  },
+  {
+    "id": "tqa-60322692eb17283e",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 1.085759053000721e-11,
+      "margin": 25.24615669250975
+    }
+  },
+  {
+    "id": "tqa-60d13abc5c62a0df",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999927931319472,
+      "margin": 11.840468883489219
+    }
+  },
+  {
+    "id": "tqa-60d13abc5c62a0df",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 1.5100822056213946e-05,
+      "margin": 11.100746273880297
+    }
+  },
+  {
+    "id": "tqa-61684892eefe031d",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999972666846,
+      "margin": 19.717750549317227
+    }
+  },
+  {
+    "id": "tqa-61684892eefe031d",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 1.2762842657821865e-09,
+      "margin": 20.479312896732882
+    }
+  },
+  {
+    "id": "tqa-6174c7cbb52e8c54",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 5.520369080072508e-11,
+      "margin": 23.619991302493506
+    }
+  },
+  {
+    "id": "tqa-6174c7cbb52e8c54",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999993729882,
+      "margin": 21.190055847168612
+    }
+  },
+  {
+    "id": "tqa-61e4ffedb6f0bc38",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9981101303711382,
+      "margin": 6.269355774042349
+    }
+  },
+  {
+    "id": "tqa-61e4ffedb6f0bc38",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 1.2963687461650273e-06,
+      "margin": 13.55594217777265
+    }
+  },
+  {
+    "id": "tqa-62968f4113de71b2",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999953165806,
+      "margin": 19.17923736572282
+    }
+  },
+  {
+    "id": "tqa-62968f4113de71b2",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999598795648428,
+      "margin": 10.12358462729764
+    }
+  },
+  {
+    "id": "tqa-64c4a41c0a445e98",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999973933576174,
+      "margin": 12.857445001598856
+    }
+  },
+  {
+    "id": "tqa-64c4a41c0a445e98",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.999997377589402,
+      "margin": 12.851413965222015
+    }
+  },
+  {
+    "id": "tqa-64fe8e984eff50fc",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999999654996,
+      "margin": 24.09004974365245
+    }
+  },
+  {
+    "id": "tqa-64fe8e984eff50fc",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 1.923727240228625e-11,
+      "margin": 24.674171447754585
+    }
+  },
+  {
+    "id": "tqa-65ef5a9b52d4af27",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999820295576,
+      "margin": 17.834537506103896
+    }
+  },
+  {
+    "id": "tqa-65ef5a9b52d4af27",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999980815260299,
+      "margin": 13.163978576658701
+    }
+  },
+  {
+    "id": "tqa-6678e1acfa2d0e5f",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 5.49140281145928e-12,
+      "margin": 25.92783737182862
+    }
+  },
+  {
+    "id": "tqa-6678e1acfa2d0e5f",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.999999999219445,
+      "margin": 20.97101593017606
+    }
+  },
+  {
+    "id": "tqa-6699d316018907fc",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 5.677410332466321e-09,
+      "margin": 18.98677062988512
+    }
+  },
+  {
+    "id": "tqa-6699d316018907fc",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.999999996291929,
+      "margin": 19.412754058838104
+    }
+  },
+  {
+    "id": "tqa-6767f69034fcbe23",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.999999995786488,
+      "margin": 19.284969329834183
+    }
+  },
+  {
+    "id": "tqa-6767f69034fcbe23",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 4.3319670481901865e-09,
+      "margin": 19.25724411010893
+    }
+  },
+  {
+    "id": "tqa-6770dcfce3f1ec63",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 1.6259700337064772e-12,
+      "margin": 27.14491653442594
+    }
+  },
+  {
+    "id": "tqa-6770dcfce3f1ec63",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999991674633,
+      "margin": 20.906543731689727
+    }
+  },
+  {
+    "id": "tqa-67a91cac87c79cc0",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999944552067,
+      "margin": 19.01040649414073
+    }
+  },
+  {
+    "id": "tqa-67a91cac87c79cc0",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 3.711345516412422e-06,
+      "margin": 12.504112362854997
+    }
+  },
+  {
+    "id": "tqa-686f3e61139a0f74",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 9.010364043656847e-08,
+      "margin": 16.222305178643285
+    }
+  },
+  {
+    "id": "tqa-686f3e61139a0f74",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999532195303,
+      "margin": 16.877799987793075
+    }
+  },
+  {
+    "id": "tqa-6a671e00344235d5",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 1.1958270712277164e-05,
+      "margin": 11.334075450828097
+    }
+  },
+  {
+    "id": "tqa-6a671e00344235d5",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.012110695465244223,
+      "margin": 4.401481666605849
+    }
+  },
+  {
+    "id": "tqa-6afaaac4559a76b4",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999999186662,
+      "margin": 23.232460021972692
+    }
+  },
+  {
+    "id": "tqa-6afaaac4559a76b4",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 4.331206958318727e-09,
+      "margin": 19.257419586181815
+    }
+  },
+  {
+    "id": "tqa-6b1c9f0398459030",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999989048987756,
+      "margin": 13.724662661552006
+    }
+  },
+  {
+    "id": "tqa-6b1c9f0398459030",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 5.357125327245671e-06,
+      "margin": 12.137077689156374
+    }
+  },
+  {
+    "id": "tqa-6b9f0e5b5b153c24",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999907675529,
+      "margin": 18.500541687011975
+    }
+  },
+  {
+    "id": "tqa-6b9f0e5b5b153c24",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 2.7328907633288395e-05,
+      "margin": 10.507538199052146
+    }
+  },
+  {
+    "id": "tqa-6c62ba8c28fd90ef",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.999999930371177,
+      "margin": 16.480087161064223
+    }
+  },
+  {
+    "id": "tqa-6c62ba8c28fd90ef",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 6.631213599538015e-07,
+      "margin": 14.226307153702486
+    }
+  },
+  {
+    "id": "tqa-6da88b17be2ae641",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999329880193,
+      "margin": 16.518394351005703
+    }
+  },
+  {
+    "id": "tqa-6da88b17be2ae641",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 2.65163778871601e-08,
+      "margin": 17.445503234864155
+    }
+  },
+  {
+    "id": "tqa-6e639a9e681e849f",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 1.501053743480904e-05,
+      "margin": 11.106743097192606
+    }
+  },
+  {
+    "id": "tqa-6e639a9e681e849f",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999603108021,
+      "margin": 17.04218673706061
+    }
+  },
+  {
+    "id": "tqa-6ede346791fc32c6",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9844432680124893,
+      "margin": 4.147582801059021
+    }
+  },
+  {
+    "id": "tqa-6ede346791fc32c6",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999996347407809,
+      "margin": 14.822658181190548
+    }
+  },
+  {
+    "id": "tqa-6f0ab27468871d09",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 4.094793488913655e-10,
+      "margin": 21.6161346435553
+    }
+  },
+  {
+    "id": "tqa-6f0ab27468871d09",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999949770917,
+      "margin": 19.10925674438532
+    }
+  },
+  {
+    "id": "tqa-6faed36d4bab95d9",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999180610372,
+      "margin": 16.317291140556613
+    }
+  },
+  {
+    "id": "tqa-6faed36d4bab95d9",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.0009140943985808794,
+      "margin": 6.996662198682511
+    }
+  },
+  {
+    "id": "tqa-7061f311ed87598b",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999890043237,
+      "margin": 18.325763702392894
+    }
+  },
+  {
+    "id": "tqa-7061f311ed87598b",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 1.4212137958675646e-05,
+      "margin": 11.161399960417228
+    }
+  },
+  {
+    "id": "tqa-725615c4447fbacc",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999999554303,
+      "margin": 23.833965301513953
+    }
+  },
+  {
+    "id": "tqa-725615c4447fbacc",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 1.5644760273293945e-09,
+      "margin": 20.275714874268413
+    }
+  },
+  {
+    "id": "tqa-72b977c8c085f277",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 5.230295442956177e-09,
+      "margin": 19.068798065185806
+    }
+  },
+  {
+    "id": "tqa-72b977c8c085f277",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999997706732,
+      "margin": 22.195873260498093
+    }
+  },
+  {
+    "id": "tqa-72bc0e528c2e842b",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 1.0671328494814281e-08,
+      "margin": 18.35570526123158
+    }
+  },
+  {
+    "id": "tqa-72bc0e528c2e842b",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999458557043,
+      "margin": 16.7316131591799
+    }
+  },
+  {
+    "id": "tqa-73f00a3e6e77b8e9",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 6.692990184694303e-10,
+      "margin": 21.124790191656896
+    }
+  },
+  {
+    "id": "tqa-73f00a3e6e77b8e9",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999962109101,
+      "margin": 19.39113998413143
+    }
+  },
+  {
+    "id": "tqa-7579c2380c3cfe61",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 4.836072412539766e-08,
+      "margin": 16.84457778930774
+    }
+  },
+  {
+    "id": "tqa-7579c2380c3cfe61",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999973252616,
+      "margin": 19.73941421508807
+    }
+  },
+  {
+    "id": "tqa-768ed6d530c98628",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 7.507581319968483e-05,
+      "margin": 9.496937033691381
+    }
+  },
+  {
+    "id": "tqa-768ed6d530c98628",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9998987606328292,
+      "margin": 9.197921628598207
+    }
+  },
+  {
+    "id": "tqa-77d2bfd9e2642777",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 4.094127905996047e-07,
+      "margin": 14.70854151248953
+    }
+  },
+  {
+    "id": "tqa-77d2bfd9e2642777",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999285882503,
+      "margin": 16.45480334758761
+    }
+  },
+  {
+    "id": "tqa-77ded2b346c6cc4b",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 1.3092246825766878e-09,
+      "margin": 20.453830718995032
+    }
+  },
+  {
+    "id": "tqa-77ded2b346c6cc4b",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.999999999885492,
+      "margin": 22.89037704467787
+    }
+  },
+  {
+    "id": "tqa-78eaec8bc69aa058",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999279292547,
+      "margin": 16.445617556572017
+    }
+  },
+  {
+    "id": "tqa-78eaec8bc69aa058",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.5613181510611144,
+      "margin": 0.24651342630385897
+    }
+  },
+  {
+    "id": "tqa-7a5bb7a033c884cd",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.999999985497136,
+      "margin": 18.04891967773486
+    }
+  },
+  {
+    "id": "tqa-7a5bb7a033c884cd",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 3.7027033875023863e-07,
+      "margin": 14.80903208255813
+    }
+  },
+  {
+    "id": "tqa-7aefeff4c4d7b06e",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.008216116306740807,
+      "margin": 4.793407595716705
+    }
+  },
+  {
+    "id": "tqa-7aefeff4c4d7b06e",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.999995800682553,
+      "margin": 12.380584359160517
+    }
+  },
+  {
+    "id": "tqa-7b53d2115d2f3d84",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.999999987985598,
+      "margin": 18.237159729004016
+    }
+  },
+  {
+    "id": "tqa-7b53d2115d2f3d84",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.2881651653822872,
+      "margin": 0.904312103986755
+    }
+  },
+  {
+    "id": "tqa-7b7a2a869c1e0b7f",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999997594953,
+      "margin": 22.14828109741222
+    }
+  },
+  {
+    "id": "tqa-7b7a2a869c1e0b7f",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 3.766967453381664e-09,
+      "margin": 19.396995544437402
+    }
+  },
+  {
+    "id": "tqa-7bd4ec4c7f933ba0",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 2.835630102603598e-09,
+      "margin": 19.68100166321284
+    }
+  },
+  {
+    "id": "tqa-7bd4ec4c7f933ba0",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.999999999864986,
+      "margin": 22.725643157959098
+    }
+  },
+  {
+    "id": "tqa-7d3a290028fc979b",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999992847601,
+      "margin": 21.05840301513698
+    }
+  },
+  {
+    "id": "tqa-7d3a290028fc979b",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 8.169770032759638e-08,
+      "margin": 16.320239901543943
+    }
+  },
+  {
+    "id": "tqa-7d864b2faecd77d3",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 1.178922194561511e-07,
+      "margin": 15.953494906426805
+    }
+  },
+  {
+    "id": "tqa-7d864b2faecd77d3",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999992830801,
+      "margin": 21.05605697631895
+    }
+  },
+  {
+    "id": "tqa-7e5e5014f9798fb2",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 8.76742038775179e-09,
+      "margin": 18.55222320556991
+    }
+  },
+  {
+    "id": "tqa-7e5e5014f9798fb2",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9210735500528344,
+      "margin": 2.4570234864952853
+    }
+  },
+  {
+    "id": "tqa-7fb8bf96897e66f8",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 6.37350633401384e-08,
+      "margin": 16.56853091717232
+    }
+  },
+  {
+    "id": "tqa-7fb8bf96897e66f8",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999986403707,
+      "margin": 20.416053771975413
+    }
+  },
+  {
+    "id": "tqa-7ffad2fa89708c35",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999997858494216,
+      "margin": 15.356586217880437
+    }
+  },
+  {
+    "id": "tqa-7ffad2fa89708c35",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999998384585501,
+      "margin": 15.638503909111197
+    }
+  },
+  {
+    "id": "tqa-8054d22debba7060",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999998793419691,
+      "margin": 15.930305361747864
+    }
+  },
+  {
+    "id": "tqa-8054d22debba7060",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 4.013396117354925e-06,
+      "margin": 12.425868749610702
+    }
+  },
+  {
+    "id": "tqa-81ebabde129ff168",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999852608796,
+      "margin": 18.032760620117603
+    }
+  },
+  {
+    "id": "tqa-81ebabde129ff168",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 5.892235984812433e-08,
+      "margin": 16.6470451354984
+    }
+  },
+  {
+    "id": "tqa-822c042375f9664a",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999848735800102,
+      "margin": 11.099052548294106
+    }
+  },
+  {
+    "id": "tqa-822c042375f9664a",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.2659184485781836,
+      "margin": 1.0154304504394889
+    }
+  },
+  {
+    "id": "tqa-8252fd2550881583",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 5.236438966880313e-11,
+      "margin": 23.67279434204597
+    }
+  },
+  {
+    "id": "tqa-8252fd2550881583",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999998793461,
+      "margin": 22.838094711304425
+    }
+  },
+  {
+    "id": "tqa-84425bfdbe2f6985",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 6.305791061702396e-12,
+      "margin": 25.789552688601955
+    }
+  },
+  {
+    "id": "tqa-84425bfdbe2f6985",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999999924079,
+      "margin": 25.603906631470327
+    }
+  },
+  {
+    "id": "tqa-85c167aa2e4a7c3a",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999998609446,
+      "margin": 22.69614791870119
+    }
+  },
+  {
+    "id": "tqa-85c167aa2e4a7c3a",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.1394682413470985,
+      "margin": 1.8197136074304874
+    }
+  },
+  {
+    "id": "tqa-86c0f8db8773315b",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 8.44949947601292e-12,
+      "margin": 25.496913909913335
+    }
+  },
+  {
+    "id": "tqa-86c0f8db8773315b",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999999966842,
+      "margin": 26.43235015869153
+    }
+  },
+  {
+    "id": "tqa-872b55d55bffbf02",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.7689887600709642,
+      "margin": 1.2026099860666908
+    }
+  },
+  {
+    "id": "tqa-872b55d55bffbf02",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 4.610407260249294e-08,
+      "margin": 16.892364501954464
+    }
+  },
+  {
+    "id": "tqa-87e824635feceb3a",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999998162978,
+      "margin": 22.41770553588882
+    }
+  },
+  {
+    "id": "tqa-87e824635feceb3a",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 7.698040533918564e-08,
+      "margin": 16.379714846611332
+    }
+  },
+  {
+    "id": "tqa-89188d0f6a07f25e",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999997490621,
+      "margin": 22.105815887451218
+    }
+  },
+  {
+    "id": "tqa-89188d0f6a07f25e",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.999661319942778,
+      "margin": 7.9901159428118635
+    }
+  },
+  {
+    "id": "tqa-89ede295de978af8",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 1.8418076807851256e-09,
+      "margin": 20.11251831054803
+    }
+  },
+  {
+    "id": "tqa-89ede295de978af8",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999987779262,
+      "margin": 20.52271652221703
+    }
+  },
+  {
+    "id": "tqa-8aebdb1b8cc7c041",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 5.243175015449984e-11,
+      "margin": 23.6715087890649
+    }
+  },
+  {
+    "id": "tqa-8aebdb1b8cc7c041",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999999736251,
+      "margin": 24.358608245849915
+    }
+  },
+  {
+    "id": "tqa-8beb1e141cd12163",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999853421253,
+      "margin": 18.038288116455167
+    }
+  },
+  {
+    "id": "tqa-8beb1e141cd12163",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999994016848978,
+      "margin": 14.329147696494939
+    }
+  },
+  {
+    "id": "tqa-8c8b77247030404f",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999562024460767,
+      "margin": 10.035888790127839
+    }
+  },
+  {
+    "id": "tqa-8c8b77247030404f",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 2.8154717805001783e-05,
+      "margin": 10.4777674671026
+    }
+  },
+  {
+    "id": "tqa-8d8b078b924f1325",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.0016305256252466135,
+      "margin": 6.41722099029022
+    }
+  },
+  {
+    "id": "tqa-8d8b078b924f1325",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.988421598922073,
+      "margin": 4.446967939846369
+    }
+  },
+  {
+    "id": "tqa-8d9dc9faf67fa245",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999855557713,
+      "margin": 18.052970886230533
+    }
+  },
+  {
+    "id": "tqa-8d9dc9faf67fa245",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 3.023798102399582e-08,
+      "margin": 17.314167022705487
+    }
+  },
+  {
+    "id": "tqa-900f192408584fbb",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 1.0713667049451496e-08,
+      "margin": 18.35174560547008
+    }
+  },
+  {
+    "id": "tqa-900f192408584fbb",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999945229403,
+      "margin": 19.02269744873092
+    }
+  },
+  {
+    "id": "tqa-91864b40ef61748d",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9976683167916184,
+      "margin": 6.058830459369454
+    }
+  },
+  {
+    "id": "tqa-91864b40ef61748d",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999978690827535,
+      "margin": 13.058955907819502
+    }
+  },
+  {
+    "id": "tqa-91b13879e5fc1695",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999995793556,
+      "margin": 21.589233398437713
+    }
+  },
+  {
+    "id": "tqa-91b13879e5fc1695",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 6.395004041417471e-10,
+      "margin": 21.170333862305146
+    }
+  },
+  {
+    "id": "tqa-91d743f5a8ec1309",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 1.4451160145811372e-06,
+      "margin": 13.44731950759828
+    }
+  },
+  {
+    "id": "tqa-91d743f5a8ec1309",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999970376210671,
+      "margin": 12.729514956469844
+    }
+  },
+  {
+    "id": "tqa-922b4caa38cba91b",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999929559322,
+      "margin": 18.77108001709119
+    }
+  },
+  {
+    "id": "tqa-922b4caa38cba91b",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 2.410387915785658e-07,
+      "margin": 15.23830771446284
+    }
+  },
+  {
+    "id": "tqa-92a20c91caf40b10",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 6.75140147850451e-11,
+      "margin": 23.418685913088826
+    }
+  },
+  {
+    "id": "tqa-92a20c91caf40b10",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999999673872,
+      "margin": 24.146316528320448
+    }
+  },
+  {
+    "id": "tqa-9346dcce99c5311d",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999986544302176,
+      "margin": 13.518691658972912
+    }
+  },
+  {
+    "id": "tqa-9346dcce99c5311d",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 7.103769121934998e-06,
+      "margin": 11.854877948735798
+    }
+  },
+  {
+    "id": "tqa-93789a97e3e88ea5",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999968694210283,
+      "margin": 12.674289464945803
+    }
+  },
+  {
+    "id": "tqa-93789a97e3e88ea5",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999990902957,
+      "margin": 20.817901611328157
+    }
+  },
+  {
+    "id": "tqa-938be1e570ba9b3b",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 2.7550052207309938e-09,
+      "margin": 19.70984649658615
+    }
+  },
+  {
+    "id": "tqa-938be1e570ba9b3b",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999967644673,
+      "margin": 19.549072265625327
+    }
+  },
+  {
+    "id": "tqa-942aa2361600ba57",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 3.794724325143804e-05,
+      "margin": 10.179275750393733
+    }
+  },
+  {
+    "id": "tqa-942aa2361600ba57",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999954893284,
+      "margin": 19.21681976318366
+    }
+  },
+  {
+    "id": "tqa-944596cf8b60e560",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.00018061177469127455,
+      "margin": 8.618980093393596
+    }
+  },
+  {
+    "id": "tqa-944596cf8b60e560",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999738982057,
+      "margin": 17.46126174926794
+    }
+  },
+  {
+    "id": "tqa-950b76bf7807e65d",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999995448505,
+      "margin": 21.510395050049016
+    }
+  },
+  {
+    "id": "tqa-950b76bf7807e65d",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 3.35725842199907e-07,
+      "margin": 14.906970620155908
+    }
+  },
+  {
+    "id": "tqa-95e2ddf645e964be",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 7.32392127474388e-08,
+      "margin": 16.429534792901325
+    }
+  },
+  {
+    "id": "tqa-95e2ddf645e964be",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.007710458896898578,
+      "margin": 4.857437235303812
+    }
+  },
+  {
+    "id": "tqa-96c8811441590fc5",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999984844448354,
+      "margin": 13.399727225302447
+    }
+  },
+  {
+    "id": "tqa-96c8811441590fc5",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 2.821317981629552e-05,
+      "margin": 10.475693106253257
+    }
+  },
+  {
+    "id": "tqa-96ee5e462e8933de",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.999999940441046,
+      "margin": 16.636299133300945
+    }
+  },
+  {
+    "id": "tqa-96ee5e462e8933de",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 6.491450082077649e-10,
+      "margin": 21.155364990238876
+    }
+  },
+  {
+    "id": "tqa-9896a5cca732227b",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 2.7740646158835526e-05,
+      "margin": 10.49258410892084
+    }
+  },
+  {
+    "id": "tqa-9896a5cca732227b",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9902339563674245,
+      "margin": 4.619029801338963
+    }
+  },
+  {
+    "id": "tqa-99c8f35f2e2331f4",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999998880311,
+      "margin": 22.91279983520519
+    }
+  },
+  {
+    "id": "tqa-99c8f35f2e2331f4",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 7.119709792257985e-09,
+      "margin": 18.760398864747835
+    }
+  },
+  {
+    "id": "tqa-9b6666f040db16f3",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999989506336,
+      "margin": 20.675079345703324
+    }
+  },
+  {
+    "id": "tqa-9b6666f040db16f3",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 4.881775472289383e-10,
+      "margin": 21.44034194946715
+    }
+  },
+  {
+    "id": "tqa-9c89db028d4e611a",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.999998671308349,
+      "margin": 13.531314492224912
+    }
+  },
+  {
+    "id": "tqa-9c89db028d4e611a",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999998400296455,
+      "margin": 15.648277163505961
+    }
+  },
+  {
+    "id": "tqa-9cb76d76065ce238",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999829098857,
+      "margin": 17.884765625000256
+    }
+  },
+  {
+    "id": "tqa-9cb76d76065ce238",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 1.9641273726958126e-09,
+      "margin": 20.04821777343815
+    }
+  },
+  {
+    "id": "tqa-9cd03dd8b69e2c65",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9444894890463693,
+      "margin": 2.834072168916319
+    }
+  },
+  {
+    "id": "tqa-9cd03dd8b69e2c65",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999967386553,
+      "margin": 19.541126251220792
+    }
+  },
+  {
+    "id": "tqa-9d4a114e989936ad",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999996098419407,
+      "margin": 14.756713509559734
+    }
+  },
+  {
+    "id": "tqa-9d4a114e989936ad",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.4684448566970439,
+      "margin": 0.12638854980466452
+    }
+  },
+  {
+    "id": "tqa-9e814e74abf2d2a2",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999985367942,
+      "margin": 20.342636108398544
+    }
+  },
+  {
+    "id": "tqa-9e814e74abf2d2a2",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 2.130642703808036e-08,
+      "margin": 17.664257049561613
+    }
+  },
+  {
+    "id": "tqa-9ed8075ad7b8a5c6",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.02238506087349957,
+      "margin": 3.7767220586539203
+    }
+  },
+  {
+    "id": "tqa-9ed8075ad7b8a5c6",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999775672688745,
+      "margin": 10.704967021691214
+    }
+  },
+  {
+    "id": "tqa-9faf9f9da1269107",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 7.75472591094666e-06,
+      "margin": 11.767200350731578
+    }
+  },
+  {
+    "id": "tqa-9faf9f9da1269107",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999846610477,
+      "margin": 17.99287033081072
+    }
+  },
+  {
+    "id": "tqa-a03221f3a36ac506",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999967261031,
+      "margin": 19.53728485107432
+    }
+  },
+  {
+    "id": "tqa-a03221f3a36ac506",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 6.787687217977248e-10,
+      "margin": 21.110740661622952
+    }
+  },
+  {
+    "id": "tqa-a08d337abba498f8",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 7.435960893055465e-09,
+      "margin": 18.716938018802324
+    }
+  },
+  {
+    "id": "tqa-a08d337abba498f8",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.999999999905044,
+      "margin": 23.077606201172063
+    }
+  },
+  {
+    "id": "tqa-a0ae98d6d51c89d7",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 1.3306342472977576e-08,
+      "margin": 18.13502502441489
+    }
+  },
+  {
+    "id": "tqa-a0ae98d6d51c89d7",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.999999995430165,
+      "margin": 19.203788757324407
+    }
+  },
+  {
+    "id": "tqa-a0dba490bc8248af",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 3.284626603875868e-11,
+      "margin": 24.139183044434535
+    }
+  },
+  {
+    "id": "tqa-a0dba490bc8248af",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999995189617,
+      "margin": 21.455074310302813
+    }
+  },
+  {
+    "id": "tqa-a2daf462abec1649",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.999999708637744,
+      "margin": 15.048698186874466
+    }
+  },
+  {
+    "id": "tqa-a2daf462abec1649",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.000289236790689816,
+      "margin": 8.1479755817565
+    }
+  },
+  {
+    "id": "tqa-a3dbc159e0c149b6",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 2.042740201470684e-12,
+      "margin": 26.916728973389787
+    }
+  },
+  {
+    "id": "tqa-a3dbc159e0c149b6",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999998723941,
+      "margin": 22.782073974609677
+    }
+  },
+  {
+    "id": "tqa-a6b58675f94c3a44",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.2307375779511498,
+      "margin": 1.2041511237621387
+    }
+  },
+  {
+    "id": "tqa-a6b58675f94c3a44",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 2.889646145655362e-08,
+      "margin": 17.35954666137777
+    }
+  },
+  {
+    "id": "tqa-a6d2c0aaf73f4b17",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 4.688641233213243e-08,
+      "margin": 16.875537872316258
+    }
+  },
+  {
+    "id": "tqa-a6d2c0aaf73f4b17",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999958334793,
+      "margin": 19.29618453979585
+    }
+  },
+  {
+    "id": "tqa-a8406c980dd27650",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.999999926806313,
+      "margin": 16.430156588554436
+    }
+  },
+  {
+    "id": "tqa-a8406c980dd27650",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999987225809,
+      "margin": 20.478424072265767
+    }
+  },
+  {
+    "id": "tqa-a9d9bda9d8ae98cb",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 1.5033041835713077e-07,
+      "margin": 15.710430026055008
+    }
+  },
+  {
+    "id": "tqa-a9d9bda9d8ae98cb",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999993172191,
+      "margin": 21.104846954346456
+    }
+  },
+  {
+    "id": "tqa-aa62b7ab6ab8c6af",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.995725585784833,
+      "margin": 5.450824636034786
+    }
+  },
+  {
+    "id": "tqa-aa62b7ab6ab8c6af",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.0006144051607019464,
+      "margin": 7.394241382601197
+    }
+  },
+  {
+    "id": "tqa-aacaf122f7d81916",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 1.2672612799350856e-08,
+      "margin": 18.183822631836332
+    }
+  },
+  {
+    "id": "tqa-aacaf122f7d81916",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9992898994095841,
+      "margin": 7.249393568490726
+    }
+  },
+  {
+    "id": "tqa-ab0fd3a7067068b5",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 1.6438144870522298e-10,
+      "margin": 22.528831481934922
+    }
+  },
+  {
+    "id": "tqa-ab0fd3a7067068b5",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999999804028,
+      "margin": 24.655628204345827
+    }
+  },
+  {
+    "id": "tqa-abee83bcc369f751",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9998547069233028,
+      "margin": 8.836612333223558
+    }
+  },
+  {
+    "id": "tqa-abee83bcc369f751",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9171816233726302,
+      "margin": 2.404655538499969
+    }
+  },
+  {
+    "id": "tqa-ac0156575e421a78",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9149407337560069,
+      "margin": 2.3755110278725295
+    }
+  },
+  {
+    "id": "tqa-ac0156575e421a78",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.003932549398996082,
+      "margin": 5.534527059178972
+    }
+  },
+  {
+    "id": "tqa-ad0229f7c1404e25",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.999999993575529,
+      "margin": 18.8631515502931
+    }
+  },
+  {
+    "id": "tqa-ad0229f7c1404e25",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.43487187261085586,
+      "margin": 0.26200103759774807
+    }
+  },
+  {
+    "id": "tqa-adca472daf605aa2",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 6.343638270856912e-05,
+      "margin": 9.665409562964147
+    }
+  },
+  {
+    "id": "tqa-adca472daf605aa2",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999987314334,
+      "margin": 20.485378265381414
+    }
+  },
+  {
+    "id": "tqa-ae465499d84b9900",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.999999938532148,
+      "margin": 16.604751467704933
+    }
+  },
+  {
+    "id": "tqa-ae465499d84b9900",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9804748953344736,
+      "margin": 3.916335985064486
+    }
+  },
+  {
+    "id": "tqa-ae7fc48457a602e1",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999150876845,
+      "margin": 16.28164660930641
+    }
+  },
+  {
+    "id": "tqa-ae7fc48457a602e1",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 5.2627603312522344e-08,
+      "margin": 16.76002502441825
+    }
+  },
+  {
+    "id": "tqa-b04d041663d1f496",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999998639022,
+      "margin": 22.71764755249031
+    }
+  },
+  {
+    "id": "tqa-b04d041663d1f496",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 1.970122418419129e-06,
+      "margin": 13.137412905691203
+    }
+  },
+  {
+    "id": "tqa-b09ac90afee79a0e",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 1.8669274534720347e-08,
+      "margin": 17.79638671875108
+    }
+  },
+  {
+    "id": "tqa-b09ac90afee79a0e",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999860962385,
+      "margin": 18.09110641479543
+    }
+  },
+  {
+    "id": "tqa-b0c1dc0e31c1a006",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 2.8489354327576457e-06,
+      "margin": 12.768562316890554
+    }
+  },
+  {
+    "id": "tqa-b0c1dc0e31c1a006",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.0004931966428430176,
+      "margin": 7.614109275280578
+    }
+  },
+  {
+    "id": "tqa-b3ae5ab4226c6c59",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999997730413,
+      "margin": 22.20625305175829
+    }
+  },
+  {
+    "id": "tqa-b3ae5ab4226c6c59",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 8.031734518328692e-08,
+      "margin": 16.337280154228832
+    }
+  },
+  {
+    "id": "tqa-b594da5639e2978d",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 3.201099149927349e-11,
+      "margin": 24.16494178772176
+    }
+  },
+  {
+    "id": "tqa-b594da5639e2978d",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999834632831,
+      "margin": 17.9176826477053
+    }
+  },
+  {
+    "id": "tqa-b5b7af02d6b9321a",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 9.764212803494508e-07,
+      "margin": 13.839370727538874
+    }
+  },
+  {
+    "id": "tqa-b5b7af02d6b9321a",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999998582041,
+      "margin": 22.676631927490305
+    }
+  },
+  {
+    "id": "tqa-b909fc17e6b6f0de",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 1.5527105880054925e-08,
+      "margin": 17.980678558350657
+    }
+  },
+  {
+    "id": "tqa-b909fc17e6b6f0de",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999984570502,
+      "margin": 20.289569854736566
+    }
+  },
+  {
+    "id": "tqa-b921e6ba1ecc7f66",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 1.2629895823033913e-09,
+      "margin": 20.48978424072328
+    }
+  },
+  {
+    "id": "tqa-b921e6ba1ecc7f66",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999993500819,
+      "margin": 21.15417480468761
+    }
+  },
+  {
+    "id": "tqa-b92db5d3c27b8d08",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999985413535786,
+      "margin": 13.438000202178028
+    }
+  },
+  {
+    "id": "tqa-b92db5d3c27b8d08",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.0003806951128786053,
+      "margin": 7.873130964260866
+    }
+  },
+  {
+    "id": "tqa-b92fdcca481ebeec",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 1.5734889072798198e-10,
+      "margin": 22.572555541996582
+    }
+  },
+  {
+    "id": "tqa-b92fdcca481ebeec",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999998999718,
+      "margin": 23.025569915772095
+    }
+  },
+  {
+    "id": "tqa-ba49c2a9c093d370",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.999999991574274,
+      "margin": 18.591976165771676
+    }
+  },
+  {
+    "id": "tqa-ba49c2a9c093d370",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 3.0319586113895346e-06,
+      "margin": 12.70629870891123
+    }
+  },
+  {
+    "id": "tqa-bc40953c138f8841",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.00033661729983329425,
+      "margin": 7.996227207739296
+    }
+  },
+  {
+    "id": "tqa-bc40953c138f8841",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.99999999926019,
+      "margin": 21.02462768554697
+    }
+  },
+  {
+    "id": "tqa-bc8d55b18509b80a",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999712437530506,
+      "margin": 10.456626772467663
+    }
+  },
+  {
+    "id": "tqa-bc8d55b18509b80a",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.853700862884707,
+      "margin": 1.763927444815716
+    }
+  },
+  {
+    "id": "tqa-bdf10ba9a5c79f73",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999992446424,
+      "margin": 21.00382995605498
+    }
+  },
+  {
+    "id": "tqa-bdf10ba9a5c79f73",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 3.3059162845403285e-10,
+      "margin": 21.83013725281225
+    }
+  },
+  {
+    "id": "tqa-be32d0e049c00627",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999844924281,
+      "margin": 17.981937408447436
+    }
+  },
+  {
+    "id": "tqa-be32d0e049c00627",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 1.3870009923523293e-09,
+      "margin": 20.39612197876026
+    }
+  },
+  {
+    "id": "tqa-c0197e2f2b0e4d2c",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 1.1138963709972057e-08,
+      "margin": 18.312816619874823
+    }
+  },
+  {
+    "id": "tqa-c0197e2f2b0e4d2c",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 1.0651507609142093e-05,
+      "margin": 11.449798464719251
+    }
+  },
+  {
+    "id": "tqa-c1a7cc9ade9f2c71",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 6.557608032646792e-09,
+      "margin": 18.84263992309588
+    }
+  },
+  {
+    "id": "tqa-c1a7cc9ade9f2c71",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999987407051,
+      "margin": 20.492713928222802
+    }
+  },
+  {
+    "id": "tqa-c2eb7448113b27bf",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999789848937,
+      "margin": 17.678024291993932
+    }
+  },
+  {
+    "id": "tqa-c2eb7448113b27bf",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 1.6779272567381255e-07,
+      "margin": 15.60053622722943
+    }
+  },
+  {
+    "id": "tqa-c548cb320f3ab690",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999963995787,
+      "margin": 19.442214965820526
+    }
+  },
+  {
+    "id": "tqa-c548cb320f3ab690",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 2.111876524819432e-09,
+      "margin": 19.975688934326747
+    }
+  },
+  {
+    "id": "tqa-c59683bb30845c1f",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 3.1123885926440067e-09,
+      "margin": 19.58787536621183
+    }
+  },
+  {
+    "id": "tqa-c59683bb30845c1f",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999998148101658,
+      "margin": 15.501884222030863
+    }
+  },
+  {
+    "id": "tqa-c7e83f23983f9447",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 2.4097155036743482e-08,
+      "margin": 17.541172027588797
+    }
+  },
+  {
+    "id": "tqa-c7e83f23983f9447",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999929829928,
+      "margin": 18.774929046630998
+    }
+  },
+  {
+    "id": "tqa-c8b59145c730276c",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 8.315016508628024e-11,
+      "margin": 23.21037292480518
+    }
+  },
+  {
+    "id": "tqa-c8b59145c730276c",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999998531393,
+      "margin": 22.641536712646555
+    }
+  },
+  {
+    "id": "tqa-c9f8207a6ac236a5",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.01572853926157654,
+      "margin": 4.13642488420013
+    }
+  },
+  {
+    "id": "tqa-c9f8207a6ac236a5",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.999999980743756,
+      "margin": 17.765430450439588
+    }
+  },
+  {
+    "id": "tqa-cb35349c8d28ca57",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999948722957,
+      "margin": 19.08860778808629
+    }
+  },
+  {
+    "id": "tqa-cb35349c8d28ca57",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 8.254760246671428e-08,
+      "margin": 16.309890627861893
+    }
+  },
+  {
+    "id": "tqa-cc3f9d3c6efedbb1",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 8.544742530615769e-13,
+      "margin": 27.788290023806873
+    }
+  },
+  {
+    "id": "tqa-cc3f9d3c6efedbb1",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999981665832,
+      "margin": 20.11708450317433
+    }
+  },
+  {
+    "id": "tqa-cce11e0b854e29d3",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 3.2703909425105614e-08,
+      "margin": 17.23577117920076
+    }
+  },
+  {
+    "id": "tqa-cce11e0b854e29d3",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999996260709,
+      "margin": 21.706954956054847
+    }
+  },
+  {
+    "id": "tqa-cdd600231ab07de6",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 1.0317229388058263e-09,
+      "margin": 20.692035675049272
+    }
+  },
+  {
+    "id": "tqa-cdd600231ab07de6",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999981691132,
+      "margin": 20.118465423584055
+    }
+  },
+  {
+    "id": "tqa-ce23bf76afb040f9",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 3.7556914586648874e-08,
+      "margin": 17.097408294678978
+    }
+  },
+  {
+    "id": "tqa-ce23bf76afb040f9",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999998714528496,
+      "margin": 15.866969943047618
+    }
+  },
+  {
+    "id": "tqa-d235f479b2c3847f",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999838006818617,
+      "margin": 11.030525207388612
+    }
+  },
+  {
+    "id": "tqa-d235f479b2c3847f",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 9.525331341809368e-06,
+      "margin": 11.561546325638174
+    }
+  },
+  {
+    "id": "tqa-d26ba8b53aa97aaf",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999998654443,
+      "margin": 22.729042053222773
+    }
+  },
+  {
+    "id": "tqa-d26ba8b53aa97aaf",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 4.060678778355694e-11,
+      "margin": 23.92708587646729
+    }
+  },
+  {
+    "id": "tqa-d2a4aec11f31a309",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.001257796473304032,
+      "margin": 6.677135331556271
+    }
+  },
+  {
+    "id": "tqa-d2a4aec11f31a309",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999952350332815,
+      "margin": 12.25421524046718
+    }
+  },
+  {
+    "id": "tqa-d3b2bf9cbacc4319",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999430847045,
+      "margin": 16.681701660156687
+    }
+  },
+  {
+    "id": "tqa-d3b2bf9cbacc4319",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.002138805721663951,
+      "margin": 6.1453665834852576
+    }
+  },
+  {
+    "id": "tqa-d4a69417257723c3",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 1.7517307382755757e-07,
+      "margin": 15.557491183281146
+    }
+  },
+  {
+    "id": "tqa-d4a69417257723c3",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.999999998909535,
+      "margin": 20.63666152954105
+    }
+  },
+  {
+    "id": "tqa-d56a6b05b2336c11",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999684003168,
+      "margin": 17.270118713379205
+    }
+  },
+  {
+    "id": "tqa-d56a6b05b2336c11",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 9.199826699759108e-08,
+      "margin": 16.201496005059223
+    }
+  },
+  {
+    "id": "tqa-d58e367b36d6b071",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 1.5712432181963175e-13,
+      "margin": 29.48173904419316
+    }
+  },
+  {
+    "id": "tqa-d58e367b36d6b071",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.999999999995129,
+      "margin": 26.04773330688541
+    }
+  },
+  {
+    "id": "tqa-d59425ed9825571e",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999992055697,
+      "margin": 20.95339584350592
+    }
+  },
+  {
+    "id": "tqa-d59425ed9825571e",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 3.1748873892182506e-10,
+      "margin": 21.87057876587007
+    }
+  },
+  {
+    "id": "tqa-d5feb5f445088656",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 5.1222506047800674e-05,
+      "margin": 9.879280327437877
+    }
+  },
+  {
+    "id": "tqa-d5feb5f445088656",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.8971453694676559,
+      "margin": 2.1659012734885508
+    }
+  },
+  {
+    "id": "tqa-d689ee946b59b7d1",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 7.861463612111918e-09,
+      "margin": 18.661293029786442
+    }
+  },
+  {
+    "id": "tqa-d689ee946b59b7d1",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999998969569,
+      "margin": 22.99587249755873
+    }
+  },
+  {
+    "id": "tqa-d7277d1bcca83ac9",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 2.601660182828238e-08,
+      "margin": 17.464530944826038
+    }
+  },
+  {
+    "id": "tqa-d7277d1bcca83ac9",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.99999999976057,
+      "margin": 22.152759552002504
+    }
+  },
+  {
+    "id": "tqa-d73b92c793c229ae",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 1.2088232994714262e-08,
+      "margin": 18.231033325196407
+    }
+  },
+  {
+    "id": "tqa-d73b92c793c229ae",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999979829028,
+      "margin": 20.021606445312717
+    }
+  },
+  {
+    "id": "tqa-d8a5a562a5627d9b",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 2.938271789097862e-06,
+      "margin": 12.73768603801297
+    }
+  },
+  {
+    "id": "tqa-d8a5a562a5627d9b",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999961298192,
+      "margin": 19.36996459960947
+    }
+  },
+  {
+    "id": "tqa-d8b16c1cc082c615",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 5.403986023333799e-09,
+      "margin": 19.036128997803516
+    }
+  },
+  {
+    "id": "tqa-d8b16c1cc082c615",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999984206049,
+      "margin": 20.266223907470994
+    }
+  },
+  {
+    "id": "tqa-d91f0d49e176f867",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999955327203,
+      "margin": 19.226486206055093
+    }
+  },
+  {
+    "id": "tqa-d91f0d49e176f867",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 1.3603977706127345e-08,
+      "margin": 18.112903594972178
+    }
+  },
+  {
+    "id": "tqa-da0f3325e415963e",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999345121269,
+      "margin": 16.541400790214624
+    }
+  },
+  {
+    "id": "tqa-da0f3325e415963e",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999870744896497,
+      "margin": 11.256294727242759
+    }
+  },
+  {
+    "id": "tqa-dac97fadcdf83698",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.12016914589090866,
+      "margin": 1.9908293783664788
+    }
+  },
+  {
+    "id": "tqa-dac97fadcdf83698",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9942832770664544,
+      "margin": 5.158626425545746
+    }
+  },
+  {
+    "id": "tqa-db067dee2aadea0d",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999998216354592,
+      "margin": 15.539436221122934
+    }
+  },
+  {
+    "id": "tqa-db067dee2aadea0d",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999377689014,
+      "margin": 16.592410922050533
+    }
+  },
+  {
+    "id": "tqa-dec27652a8898a0b",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.04368788034129438,
+      "margin": 3.08601361885691
+    }
+  },
+  {
+    "id": "tqa-dec27652a8898a0b",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 2.524324947421172e-06,
+      "margin": 12.889534354208518
+    }
+  },
+  {
+    "id": "tqa-dff1f7088d5ee144",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 1.2754464871963868e-10,
+      "margin": 22.78255462646696
+    }
+  },
+  {
+    "id": "tqa-dff1f7088d5ee144",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999999377456,
+      "margin": 23.49979019165087
+    }
+  },
+  {
+    "id": "tqa-e0fb5e88f75f3365",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.999999996044036,
+      "margin": 19.348041534424098
+    }
+  },
+  {
+    "id": "tqa-e0fb5e88f75f3365",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 3.518738961166721e-07,
+      "margin": 14.859992623329644
+    }
+  },
+  {
+    "id": "tqa-e250383f0c346fd3",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999925007993,
+      "margin": 18.708469390870082
+    }
+  },
+  {
+    "id": "tqa-e250383f0c346fd3",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 6.597104293806475e-08,
+      "margin": 16.534049868587626
+    }
+  },
+  {
+    "id": "tqa-e2c7cc13965752a8",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 6.40765653462105e-07,
+      "margin": 14.260601401329033
+    }
+  },
+  {
+    "id": "tqa-e2c7cc13965752a8",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999997181492,
+      "margin": 21.989643096923977
+    }
+  },
+  {
+    "id": "tqa-e2f65996687ffcf1",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999996494658389,
+      "margin": 14.863807320594763
+    }
+  },
+  {
+    "id": "tqa-e2f65996687ffcf1",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.999999945905665,
+      "margin": 16.732536315918
+    }
+  },
+  {
+    "id": "tqa-e4478bd32c81ded1",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 3.516015390166448e-05,
+      "margin": 10.255561947204397
+    }
+  },
+  {
+    "id": "tqa-e4478bd32c81ded1",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 1.890211135670151e-07,
+      "margin": 15.481406927110168
+    }
+  },
+  {
+    "id": "tqa-e57017dd95b8af57",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 5.56910803434794e-07,
+      "margin": 14.400860190391516
+    }
+  },
+  {
+    "id": "tqa-e57017dd95b8af57",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9998384159146935,
+      "margin": 8.730323301599212
+    }
+  },
+  {
+    "id": "tqa-e8da72779ff18ed2",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999999627085,
+      "margin": 24.012256622314933
+    }
+  },
+  {
+    "id": "tqa-e8da72779ff18ed2",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 1.1150787060621953e-11,
+      "margin": 25.219511032105924
+    }
+  },
+  {
+    "id": "tqa-e8e2a0ec53fa195c",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 2.579947070551213e-08,
+      "margin": 17.472911834720037
+    }
+  },
+  {
+    "id": "tqa-e8e2a0ec53fa195c",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.999999994563697,
+      "margin": 19.03016662597773
+    }
+  },
+  {
+    "id": "tqa-e939fb40aca6992d",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.999999998923127,
+      "margin": 20.64920425415066
+    }
+  },
+  {
+    "id": "tqa-e939fb40aca6992d",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 3.5022655130022715e-08,
+      "margin": 17.167270660406565
+    }
+  },
+  {
+    "id": "tqa-e962ab8a047653e8",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999973694402,
+      "margin": 19.7560691833498
+    }
+  },
+  {
+    "id": "tqa-e962ab8a047653e8",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 2.0582703855426278e-05,
+      "margin": 10.791038870598861
+    }
+  },
+  {
+    "id": "tqa-e9a821463015c4e1",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999992719042,
+      "margin": 21.040588378906456
+    }
+  },
+  {
+    "id": "tqa-e9a821463015c4e1",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 6.390401907802144e-08,
+      "margin": 16.56588351726713
+    }
+  },
+  {
+    "id": "tqa-e9bdcac88dc21d3c",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999997549018796,
+      "margin": 15.221606969833427
+    }
+  },
+  {
+    "id": "tqa-e9bdcac88dc21d3c",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999995505713408,
+      "margin": 14.615288257598896
+    }
+  },
+  {
+    "id": "tqa-e9dc16b78c6a9799",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999998081563,
+      "margin": 22.374340057373228
+    }
+  },
+  {
+    "id": "tqa-e9dc16b78c6a9799",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 1.668085423650615e-08,
+      "margin": 17.909004211426517
+    }
+  },
+  {
+    "id": "tqa-eae4f20b272ac0dc",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 1.874684882031661e-08,
+      "margin": 17.792240142823744
+    }
+  },
+  {
+    "id": "tqa-eae4f20b272ac0dc",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999984070269,
+      "margin": 20.257663726806932
+    }
+  },
+  {
+    "id": "tqa-eb18c8b310aad9d7",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.999999993743522,
+      "margin": 18.88964843750031
+    }
+  },
+  {
+    "id": "tqa-eb18c8b310aad9d7",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 2.4603662868402908e-08,
+      "margin": 17.520370483398953
+    }
+  },
+  {
+    "id": "tqa-ec25a2207b13727c",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999998606601982,
+      "margin": 15.786350131034892
+    }
+  },
+  {
+    "id": "tqa-ec25a2207b13727c",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.27093059514618095,
+      "margin": 0.9899062514305095
+    }
+  },
+  {
+    "id": "tqa-ecdb9baaa7a5141c",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999782543534,
+      "margin": 17.643852233886893
+    }
+  },
+  {
+    "id": "tqa-ecdb9baaa7a5141c",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.000244698414162286,
+      "margin": 8.315239339921543
+    }
+  },
+  {
+    "id": "tqa-ed98358e6762370d",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999948331628,
+      "margin": 19.081005096436023
+    }
+  },
+  {
+    "id": "tqa-ed98358e6762370d",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 6.01364934553499e-10,
+      "margin": 21.231819152835293
+    }
+  },
+  {
+    "id": "tqa-eddb339af64bed8d",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 1.2629076802699084e-09,
+      "margin": 20.4898490905767
+    }
+  },
+  {
+    "id": "tqa-eddb339af64bed8d",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999990529849,
+      "margin": 20.777706146240426
+    }
+  },
+  {
+    "id": "tqa-ee16c8da4d868bc5",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.999999988958045,
+      "margin": 18.321563720703185
+    }
+  },
+  {
+    "id": "tqa-ee16c8da4d868bc5",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999800226043,
+      "margin": 17.72866439819355
+    }
+  },
+  {
+    "id": "tqa-f0d827e111c02103",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999691471558,
+      "margin": 17.29403686523494
+    }
+  },
+  {
+    "id": "tqa-f0d827e111c02103",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.014930465869926215,
+      "margin": 4.189308417029761
+    }
+  },
+  {
+    "id": "tqa-f3eedf0faf44cc87",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999877058446,
+      "margin": 18.214141845703352
+    }
+  },
+  {
+    "id": "tqa-f3eedf0faf44cc87",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 6.62007036056479e-08,
+      "margin": 16.530574679375118
+    }
+  },
+  {
+    "id": "tqa-f47afe412f9ee41e",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9750925670447295,
+      "margin": 3.6673661358653717
+    }
+  },
+  {
+    "id": "tqa-f47afe412f9ee41e",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999273053994283,
+      "margin": 9.529170748930554
+    }
+  },
+  {
+    "id": "tqa-f5024ec20bc676c8",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.999999997404289,
+      "margin": 19.76940536499032
+    }
+  },
+  {
+    "id": "tqa-f5024ec20bc676c8",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 3.6454893004652157e-09,
+      "margin": 19.429775238038765
+    }
+  },
+  {
+    "id": "tqa-f698ab8509b94408",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 9.688739179217663e-10,
+      "margin": 20.7548866271985
+    }
+  },
+  {
+    "id": "tqa-f698ab8509b94408",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999999331568,
+      "margin": 23.42867279052755
+    }
+  },
+  {
+    "id": "tqa-f6f41684398bd388",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 2.0045325982534577e-09,
+      "margin": 20.027854919437665
+    }
+  },
+  {
+    "id": "tqa-f6f41684398bd388",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999695501922,
+      "margin": 17.307186126710118
+    }
+  },
+  {
+    "id": "tqa-f713c589586dbc02",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 3.8739454194114883e-10,
+      "margin": 21.671577453616532
+    }
+  },
+  {
+    "id": "tqa-f713c589586dbc02",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999856566917,
+      "margin": 18.05998229980485
+    }
+  },
+  {
+    "id": "tqa-f74b549f979dc869",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 1.835830367190001e-10,
+      "margin": 22.41835403442507
+    }
+  },
+  {
+    "id": "tqa-f74b549f979dc869",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999956766339,
+      "margin": 19.259231567383246
+    }
+  },
+  {
+    "id": "tqa-f86c8d3c73933e3b",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 7.429609961055436e-07,
+      "margin": 14.112621545792615
+    }
+  },
+  {
+    "id": "tqa-f86c8d3c73933e3b",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999938664548572,
+      "margin": 12.001731514912214
+    }
+  },
+  {
+    "id": "tqa-f89551693c285e2f",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9989130538962279,
+      "margin": 6.823295717360625
+    }
+  },
+  {
+    "id": "tqa-f89551693c285e2f",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.0030368076106234805,
+      "margin": 5.793907015351686
+    }
+  },
+  {
+    "id": "tqa-f8bf7869588e2e3d",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999966811748,
+      "margin": 19.523654937744215
+    }
+  },
+  {
+    "id": "tqa-f8bf7869588e2e3d",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 3.46869517342107e-07,
+      "margin": 14.874316811561641
+    }
+  },
+  {
+    "id": "tqa-f9c4febd55c1ca04",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999999994016715,
+      "margin": 21.236881256103572
+    }
+  },
+  {
+    "id": "tqa-f9c4febd55c1ca04",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 6.369686701398906e-09,
+      "margin": 18.87171554565606
+    }
+  },
+  {
+    "id": "tqa-f9e6787930dba2c2",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 1.7270529693147189e-09,
+      "margin": 20.176849365236972
+    }
+  },
+  {
+    "id": "tqa-f9e6787930dba2c2",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999946200178,
+      "margin": 19.04058074951251
+    }
+  },
+  {
+    "id": "tqa-faba0b68ee81bc9a",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 6.392244751193035e-11,
+      "margin": 23.47335052490295
+    }
+  },
+  {
+    "id": "tqa-faba0b68ee81bc9a",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999999050686,
+      "margin": 23.07786560058615
+    }
+  },
+  {
+    "id": "tqa-fafb0bb28813f61c",
+    "cell": "O",
+    "content": "B",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.030446372828881536,
+      "margin": 3.460868919268316
+    }
+  },
+  {
+    "id": "tqa-fafb0bb28813f61c",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999992547881049,
+      "margin": 14.109596490859811
+    }
+  },
+  {
+    "id": "tqa-fb57be039ec597e2",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999993964951895,
+      "margin": 14.32051122188558
+    }
+  },
+  {
+    "id": "tqa-fb57be039ec597e2",
+    "cell": "S",
+    "content": "A",
+    "valid": true,
+    "canonical": "Y",
+    "stats": {
+      "probability": 0.9999999565283423,
+      "margin": 16.951156616210977
+    }
+  },
+  {
+    "id": "tqa-fdb187cf8c2ca919",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.999999991094343,
+      "margin": 18.536579132080526
+    }
+  },
+  {
+    "id": "tqa-fdb187cf8c2ca919",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 3.6383900322290874e-09,
+      "margin": 19.43172454834052
+    }
+  },
+  {
+    "id": "tqa-ff9501bfaac26b7d",
+    "cell": "O",
+    "content": "A",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.9999975514728153,
+      "margin": 12.920021414753656
+    }
+  },
+  {
+    "id": "tqa-ff9501bfaac26b7d",
+    "cell": "S",
+    "content": "B",
+    "valid": true,
+    "canonical": "X",
+    "stats": {
+      "probability": 0.02410680256980239,
+      "margin": 3.7008590865881277
+    }
+  }
+]
