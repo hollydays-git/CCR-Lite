@@ -1,0 +1,27 @@
+{
+  "runtime": {
+    "kernel": "7.0.0-43-generic",
+    "driver": "NVIDIA GeForce GTX 1650 Ti, 595.99.02",
+    "server": "0.34.4",
+    "model": "qwen2.5:3b-instruct",
+    "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+    "quant": "Q4_K_M",
+    "placement": {
+      "models": []
+    },
+    "power_mode": "performance",
+    "mains": "1"
+  },
+  "protocol": "806b637281623cde223d52436a4fb4d9e202ee0a5e4ccfb807bdf6538d77479a",
+  "stage": "repeatability",
+  "code": {
+    "collect_exp006.py": "0e01d48eb57926e9198e8e404345cde584cf1729ff5c81ba02e9763d4bce96e4",
+    "method.py": "2ce3c730d1d22d450d6aa1868a6edd5f11ce2376f85233d2e53d7d9c521bf107",
+    "runtime.py": "2043d0f37b8ee20a6c18a5d0a0c6e1ce8a2aa289603ad6809e1e4a2ba8dd0d69"
+  },
+  "configs": {
+    "neutral.yaml": "4dac3934153449913233eda0f456b3375542283cb68ee4026c48ce6f5f52d646",
+    "baseline.yaml": "7efd8f71eefdd3b2befb1320484a74918202215313e6763f13ed63cd22c873b7",
+    "legacy.yaml": "2a5631d2d0c39bb472081be9d983bc73f983fcd555928ca4c13e003d299de6fa"
+  }
+}

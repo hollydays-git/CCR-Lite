@@ -34,6 +34,9 @@ def estimate(values, groups, replicates=10000):
 def load_run(path, stage):
     path=Path(path);plan,meta,records=run.completed_records(path,stage)
     run.require(meta['source_sha256']==run.sha(Path(run.__file__)), 'Analyze with the same runner version used to collect this archive')
+    if 'runtime_amendment' in meta:
+        import run_exp005_kernel43 as kernel43
+        kernel43.audit_archive(path)
     questions={q['id']:q for q in run.read_json(path/'development_snapshot.json')}
     run.require(len(questions)==300,'Expected 300 archived questions')
     candidates=run.read_json(path/('candidates.json' if stage=='base' else 'candidate_snapshot.json'))
@@ -140,12 +143,24 @@ def analyze(path,stage,output,exp004=None):
             'additional_200':sorted(q for q in questions if questions[q].get('legacy_id') is None)}
     summary={'stage':stage,'scope':'exploratory development; not held-out validation','bootstrap':{'replicates':10000,'seed':6060,'unit':'group_id','percentile_interpolation':'linear'},
              'energy_status':'energy_not_measured','timing':timing(path,plan),'cohorts':{},'source_sha256':inputs,'analysis_sha256':run.sha(Path(__file__))}
+    if 'runtime_amendment' in meta:
+        import run_exp005_kernel43 as kernel43
+        summary['runtime_amendment']=meta['runtime_amendment']
+        summary['amendment_validator_sha256']=run.sha(Path(kernel43.__file__))
+        for name in ('metadata.json','runner_snapshot.py','entrypoint_snapshot.py',meta['runtime_amendment']['document']):
+            inputs[str(Path(path)/name)]=run.sha(Path(path)/name)
+        inputs.update(meta['dependencies'])
     for name,ids in groups.items():summary['cohorts'][name]=cohort(stage,questions,by_id,ids)
     if stage=='exp005':
         run.require(exp004 is not None,'--exp004-run required for across-stage comparison')
         q4,b4,_,m4,p4,_=load_run(exp004,'exp004')
         run.require(m4['candidate_sha256']==meta['candidate_sha256'] and m4['input_hashes']==meta['input_hashes'],'Across-stage candidates/inputs differ')
-        run.require(m4['runtime_fingerprint']==meta['runtime_fingerprint'],'Across-stage runtime differs')
+        if 'runtime_amendment' in meta:
+            import run_exp005_kernel43 as kernel43
+            run.require(Path(exp004).resolve()==Path(meta['exp004_run']).resolve(),'Amended EXP-004 prerequisite differs')
+            kernel43.validate_transition(m4['runtime_fingerprint'],meta['runtime_fingerprint'])
+        else:
+            run.require(m4['runtime_fingerprint']==meta['runtime_fingerprint'],'Across-stage runtime differs')
         old={t['id']:t['request_json'] for t in p4 if t['condition']=='L+'}
         new={t['id']:t['request_json'] for t in plan if t['condition']=='O'}
         run.require(old==new,'Across-stage request bodies differ')
@@ -159,6 +174,9 @@ def analyze(path,stage,output,exp004=None):
         w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)
     lines=['# '+stage+' development analysis','', 'Exploratory results only. Intervals resample question groups; they do not establish a unique causal mechanism or held-out success.', '',
            '| Condition | Valid / attempted | Correct / attempted | B / valid | Incoherent / applicable valid |', '|---|---:|---:|---:|---:|']
+    if 'runtime_amendment' in meta:
+        lines[3:3]=['',meta['runtime_amendment']['interpretation'],'',
+                    'Recorded platform transition: '+meta['runtime_amendment']['platform_before']+' → '+meta['runtime_amendment']['platform_after']+'.']
     for c,d in summary['cohorts']['all']['conditions'].items():
         coh=f"{d['incoherent_count']}/{d['coherence_denominator']}" if d['coherence_denominator'] else 'not applicable'
         lines.append(f"| {c} | {d['valid']}/{d['attempted_questions']} | {d['raw_correct_count']}/{d['attempted_questions']} | {d['displayed_choices'].get('B',0)}/{d['valid']} | {coh} |")

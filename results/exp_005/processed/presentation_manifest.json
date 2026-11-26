@@ -1,0 +1,18 @@
+{
+  "source_sha256": "8455e46a024f9ec4f6d9dc97a4566d3ce2b57988f2ffab63356e8eaabb5d83a5",
+  "analysis_sha256": "429b93f55518b0d178dee6988dd784cb9792f875d46cfdef58e1e28d2e7463b7",
+  "outputs_sha256": {
+    "figures/accuracy_comparison.png": "3e54a0ff3852439e1cf546b6d76a04943ec18aaf1e0d018f38238f6b697c9369",
+    "figures/accuracy_comparison.pdf": "6f818f4601aa8f32a70c8ddb255f7fb3e0cf43d0a73ca2137ea86463e03c671b",
+    "figures/transition_counts.png": "818099e71c8820b43472681cb8d2f70f12ef771dbee98ea692ea880a20c66894",
+    "figures/transition_counts.pdf": "6598d2e8aaa17b86fffeaaa5c0cbf4aa5cf3e8afa87bcca0c72aa8dbec65fa61",
+    "figures/displayed_choices.png": "5230b1da2d7be11e9ca5200c39c0a501f14a3d5e2659d99680d02370b6f700d8",
+    "figures/displayed_choices.pdf": "6d87c7cf1df9640e74d9029dc7721ff7dd920de946b3aed33d3d7b3a8702b22b",
+    "figures/layout_contrasts.png": "224b244185aee7be6264459d3c202697646a20f8dfdd0adc12879c4b630b57df",
+    "figures/layout_contrasts.pdf": "6ad8d500e329a6b383d240b6c7e8477b7daa771ce65363a99529de1d723b5639",
+    "figures/semantic_disagreement.png": "bf64045c2be234fafd65c92890742a4dab092fc5fb0f620ad5eafabeeb835210",
+    "figures/semantic_disagreement.pdf": "7ea0aa3c2bb78be4d382fa67edaf32f774403ed09eebf1826dae67da9295dc78",
+    "processed/analysis.md": "c7f7399e6e0897e088aa835e99f7fe59ace86b6b43df301906700cc0587dde0e",
+    "processed/run_validation.json": "86eb950c53935736093dc0009c624c6ce78922cbb28a41063ff15a675a42e174"
+  }
+}

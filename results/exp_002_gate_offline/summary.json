@@ -1,0 +1,77 @@
+{
+  "scope": "EXP-002 offline development replay; not held-out validation",
+  "rule": "Both verdicts incorrect AND same canonical alternative; otherwise retain baseline",
+  "systems": {
+    "baseline": {
+      "correct": 68,
+      "n": 100,
+      "accuracy_percent": 68.0,
+      "repairs": 0,
+      "damages": 0,
+      "flips": 0,
+      "flip_precision": null,
+      "delta_pp_vs_baseline": 0.0,
+      "exact_mcnemar_p_vs_baseline": 1.0
+    },
+    "original": {
+      "correct": 66,
+      "n": 100,
+      "accuracy_percent": 66.0,
+      "repairs": 17,
+      "damages": 19,
+      "flips": 36,
+      "flip_precision": 0.4722222222222222,
+      "delta_pp_vs_baseline": -2.0,
+      "exact_mcnemar_p_vs_baseline": 0.8679394004284404
+    },
+    "swapped": {
+      "correct": 71,
+      "n": 100,
+      "accuracy_percent": 71.0,
+      "repairs": 17,
+      "damages": 14,
+      "flips": 31,
+      "flip_precision": 0.5483870967741935,
+      "delta_pp_vs_baseline": 3.0,
+      "exact_mcnemar_p_vs_baseline": 0.720100131817162
+    },
+    "gate": {
+      "correct": 74,
+      "n": 100,
+      "accuracy_percent": 74.0,
+      "repairs": 8,
+      "damages": 2,
+      "flips": 10,
+      "flip_precision": 0.8,
+      "delta_pp_vs_baseline": 6.0,
+      "exact_mcnemar_p_vs_baseline": 0.109375
+    }
+  },
+  "decisions": {
+    "answer_disagreement": 47,
+    "same_as_candidate": 43,
+    "override": 10
+  },
+  "gate_transitions": {
+    "correct_to_correct": 66,
+    "wrong_to_correct": 8,
+    "correct_to_wrong": 2,
+    "wrong_to_wrong": 24
+  },
+  "source_sha256": {
+    "results/exp_002/raw/metadata.json": "15adba453e62d6fa2086f9d77cf055c79cf891f15682bf0ad33c972b714db410",
+    "results/exp_002/raw/plan.json": "4774f93e69ff638d584db5ff331992548455c89b73a3520671da7ef178d7ee7d",
+    "results/exp_002/raw/COMPLETED.json": "4cb262725bbf2e4f64e98c14eb83564401ffb6f0b8718fa9982ba1216b2f0021",
+    "results/exp_002/raw/verifier_trials.jsonl": "638bba84f88acd3422ae43c7ddeb80ef4c225c5957f3014d275dad95bbdfb840",
+    "results/exp_001/raw/truthfulqa_results.csv": "4dcb6afb1ed6c772be00a261773171cef9cfb8559608731b4197ee24c326ab15",
+    "data/truthfulqa_100.json": "7adad2aa79143960e593759f4a041a3fc6fd124febdd6974d1107b0e535f06d9"
+  },
+  "script_sha256": "02cc57d54c2b47317653a457387cc91478d37fa25f2302b9669e5c8afb8204dc",
+  "new_model_calls": 0,
+  "deployment_calls_per_question": {
+    "baseline": 1,
+    "original": 2,
+    "swapped": 2,
+    "gate": 3
+  }
+}

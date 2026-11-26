@@ -1,0 +1,80 @@
+{
+  "run_id": "dev_v1_002_kernel43",
+  "archive_and_amendment_verified": true,
+  "summary_counts_recomputed_from_raw": true,
+  "questions": 300,
+  "scored_records": 1200,
+  "planned_calls": 1203,
+  "valid_scored": 1200,
+  "invalid_scored": 0,
+  "timing": {
+    "warmup": {
+      "attempts": 3,
+      "seconds_total": 6.270947626999998,
+      "mean_attempt_seconds": 2.090315875666666,
+      "median_attempt_seconds": 0.053453310999998394
+    },
+    "scored": {
+      "attempts": 1200,
+      "seconds_total": 783.0684602270007,
+      "mean_attempt_seconds": 0.6525570501891673,
+      "median_attempt_seconds": 0.6473445659999868
+    },
+    "recovery_accounting": {
+      "failed_attempt_seconds": 0,
+      "recovery_attempt_seconds": 0,
+      "recovery_related_attempts": 0
+    },
+    "interruptions": [],
+    "scope": "Verifier-only for diagnostic stages; includes all attempted-call timing, not a full deployment benchmark. Warm-up and downtime separate."
+  },
+  "placement_after_exp004": {
+    "models": [
+      {
+        "name": "qwen2.5:3b-instruct",
+        "model": "qwen2.5:3b-instruct",
+        "size": 2195391964,
+        "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen2",
+          "families": [
+            "qwen2"
+          ],
+          "parameter_size": "3.1B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-11-15T10:06:58.415719271+01:00",
+        "size_vram": 1967977921,
+        "context_length": 4096
+      }
+    ]
+  },
+  "placement_after_exp005": {
+    "models": [
+      {
+        "name": "qwen2.5:3b-instruct",
+        "model": "qwen2.5:3b-instruct",
+        "size": 2159374499,
+        "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen2",
+          "families": [
+            "qwen2"
+          ],
+          "parameter_size": "3.1B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-11-17T12:57:45.291907703+01:00",
+        "size_vram": 2159374499,
+        "context_length": 4096
+      }
+    ]
+  },
+  "placement_note": "Completion snapshots differ; not per-request placement telemetry. Do not attribute cross-run differences solely to the kernel or method.",
+  "presentation_source_sha256": "8455e46a024f9ec4f6d9dc97a4566d3ce2b57988f2ffab63356e8eaabb5d83a5",
+  "analysis_summary_sha256": "429b93f55518b0d178dee6988dd784cb9792f875d46cfdef58e1e28d2e7463b7"
+}

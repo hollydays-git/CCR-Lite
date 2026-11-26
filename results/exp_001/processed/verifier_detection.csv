@@ -1,0 +1,5 @@
+actual_baseline_state,verifier_prediction,count
+baseline_wrong,verifier_incorrect,23
+baseline_correct,verifier_incorrect,24
+baseline_wrong,verifier_correct,9
+baseline_correct,verifier_correct,44

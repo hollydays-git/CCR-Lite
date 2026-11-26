@@ -1,0 +1,19 @@
+{
+  "model": "qwen2.5:3b-instruct",
+  "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "prompt_family": "neutral",
+  "schema": "neutral",
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 256,
+    "num_gpu": 99
+  },
+  "layouts": [
+    "O"
+  ],
+  "fallback": "retain_candidate",
+  "require_coherent": true,
+  "decision": "single"
+}

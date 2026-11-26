@@ -1,0 +1,3 @@
+# Frozen selection among the original four arms
+
+The 22 November four-arm result selects legacy2, the legacy prompt with two fresh checks in O and S. Configuration: configs/legacy.yaml, original and swapped answer texts with the correctly remapped candidate. Retain the candidate on any invalid verdict, verdict/choice incoherence, disagreement or a tie. Otherwise adopt the common canonical meaning. Apply the decision without reference labels. Qwen2.5 3B Q4_K_M, fully resident GPU, num_gpu 99. The frozen request constructor and gate are in src/ccr_lite/method.py. The four-arm ranking and the trial-by-trial log are retained. Selecting a final method across five arms is conditional on the separate P(True) amendment and budget; do not open held-out questions.

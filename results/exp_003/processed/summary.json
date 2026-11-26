@@ -1,0 +1,19 @@
+{
+  "pairs": 100,
+  "successful_calls": 200,
+  "answer_disagreements": 3,
+  "verdict_disagreements": 3,
+  "any_disagreements": 4,
+  "exp002_semantic_disagreements": 47,
+  "answer_disagreement_percent": 3.0,
+  "repeat_1": {
+    "correct": 66,
+    "answer_differences_from_exp002": 6,
+    "verdict_differences_from_exp002": 3
+  },
+  "repeat_2": {
+    "correct": 67,
+    "answer_differences_from_exp002": 5,
+    "verdict_differences_from_exp002": 2
+  }
+}

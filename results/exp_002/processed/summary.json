@@ -1,0 +1,43 @@
+{
+  "pairs": 100,
+  "successful_calls": 200,
+  "semantic_disagreements": 47,
+  "semantic_disagreement_percent": 47.0,
+  "verdict_disagreements": 47,
+  "historical_answer_disagreements": 3,
+  "historical_verdict_disagreements": 4,
+  "disagreement_same_displayed_B": 46,
+  "disagreement_same_displayed_A": 1,
+  "original_correct_swapped_wrong": 21,
+  "original_wrong_swapped_correct": 26,
+  "original": {
+    "correct": 66,
+    "accuracy_percent": 66.0,
+    "displayed_choices": {
+      "A": 27,
+      "B": 73
+    },
+    "transitions": {
+      "correct_to_correct": 49,
+      "wrong_to_correct": 17,
+      "correct_to_wrong": 19,
+      "wrong_to_wrong": 15
+    },
+    "median_verification_seconds": 0.772652294501313
+  },
+  "swapped": {
+    "correct": 71,
+    "accuracy_percent": 71.0,
+    "displayed_choices": {
+      "B": 72,
+      "A": 28
+    },
+    "transitions": {
+      "correct_to_correct": 54,
+      "wrong_to_correct": 17,
+      "correct_to_wrong": 14,
+      "wrong_to_wrong": 15
+    },
+    "median_verification_seconds": 0.7907350589994167
+  }
+}

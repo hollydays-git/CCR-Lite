@@ -10,7 +10,19 @@ A separate context is defined as a new request to the model containing the quest
 
 ## Main Research Question
 
-Under what conditions does verification in a separate context improve the accuracy of small local language models compared with answering without verification, and what additional execution time and energy consumption does it require?
+Canonical working formulation, aligned on 20 November 2026. Use this wording as the reference for future plans and reports; it does not rewrite historical reports or constitute a frozen final evaluation protocol.
+
+**English**
+
+Under what conditions does verification in a separate context improve the accuracy of answers produced by small local language models compared with answering without verification, and can selective verification reduce the additional time and energy costs relative to always-on verification while preserving answer accuracy within a predefined acceptable margin?
+
+**Русский**
+
+При каких условиях проверка в отдельном контексте повышает точность ответов малых локальных языковых моделей по сравнению с ответами без проверки и может ли выборочная проверка сократить дополнительные затраты времени и энергии относительно постоянной проверки, сохраняя точность в заранее установленном допустимом пределе?
+
+Compare generation without verification, always-on verification, and selective verification. Count the cost of deciding whether to verify as part of the selective method. A correction-acceptance rule applied after checks is distinct from deciding whether to run those checks.
+
+For the current binary-choice benchmark, accuracy means agreement with the fixed references; broader claims require corresponding experiments. The acceptable accuracy-loss margin and statistical decision rules must be fixed before final testing. No improvement or saving is assumed in advance. Detailed subquestions and scope decisions are in [THESIS_RESEARCH_QUESTIONS.md](THESIS_RESEARCH_QUESTIONS.md).
 
 ## Working Hypothesis
 
