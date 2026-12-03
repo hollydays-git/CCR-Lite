@@ -9,3 +9,15 @@ demo_runs/
 results/.development_v1.lock
 data/truthfulqa_split_v1/held_out.json
 data/truthfulqa_split_v1/source.csv
+
+# Local research outputs are added to Git only after review.
+/results/
+venv/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*~
+*.swp
+*.swo
+.~lock.*#

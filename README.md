@@ -2,9 +2,16 @@
 
 Cross-Context Review Lite measures what happens when a small local language model checks its own answer to a binary factual question in a fresh context. It records helpful corrections, damage to initially correct answers, label sensitivity and cost. The supervised benchmark uses 300 development questions and a separately held set of 490. This repository and its demo distribute development questions only.
 
-## Development decision on 22 November 2026
+## Development results through 2 December 2026
 
-Of four prespecified arms, two legacy checks with a meaning-agreement and coherence rule ranked first (210/300 against 196/300). The same layout gate with the neutral prompt scored 195/300. The fifth, label-free method passed a 20-question feasibility pilot; its additional collection budget requires approval. [One-page memo](reports/EXP-006_Development_Decision.pdf) · [Four-arm results](results/exp_006/DECISION.md) · [Uncertainty triggers](results/exp_006/SELECTIVE.md) · [Task status in Russian](STATUS_RU.md).
+| Model | Baseline | Two checks | Repairs | Damages | Gain |
+|---|---:|---:|---:|---:|---:|
+| Qwen 2.5 3B | 196/300 | 210/300 | 21 | 7 | +4.67 pp |
+| Llama 3.2 3B | 181/300 | 210/300 | 43 | 14 | +9.67 pp |
+
+The five-way Qwen comparison selected the legacy prompt with two checks. P(True) reached 204/300. Llama used the same rule on its own candidates. Its 24 invalid first replies counted as incorrect and skipped both checks. These are development results. The next transfer test is a third model.
+
+[Report 005 · Qwen](reports/Progress_Report_005_EXP006.pdf) · [Report 006 · Llama](reports/Progress_Report_006_Llama_Transfer.pdf) · [Five-way decision](experiments/EXP-006/SELECTION_5_ARMS_2026-11-26.md) · [Transfer protocol](experiments/T3_1_LLAMA.md) · [Статус на русском](STATUS_RU.md)
 
 ## First run
 
@@ -49,6 +56,8 @@ Select **Live Ollama** and inspect the exact request, raw response, parsed choic
 
 ## Experiments and reports
 
+[Thesis objectives](THESIS_OBJECTIVES.md) · [Research questions](THESIS_RESEARCH_QUESTIONS.md) · [Experiment roadmap](experiments/EXPERIMENT_ROADMAP_RU.md) · [Development protocol](experiments/development_protocol_v1/DEVELOPMENT_PROTOCOL_v1.md) · [Historical four-arm memo](reports/EXP-006_Development_Decision.pdf)
+
 | Experiment | Reproduction or evidence |
 |---|---|
 | EXP-001 and EXP-001-R1 | Original CSV in results/exp_001/raw and replication logs in results/exp_001_r1/raw. Use make reproduce-report004 for the replication tables and four figures. |
@@ -56,6 +65,7 @@ Select **Live Ollama** and inspect the exact request, raw response, parsed choic
 | EXP-003 | See experiments/EXP-003.md, the plan in results/exp_003/raw and its processed analysis. |
 | EXP-004 and EXP-005 | make reproduce-exp004 and make reproduce-exp005. For the complete presentation tables and figures of Report 003 use make reproduce-report003. |
 | EXP-006 | See experiments/EXP-006.md, configs/arms and results/exp_006. The commands below score the sealed run without inference. Never rerun the archived model calls to rebuild a table. |
+| T3.1 | [Llama scores](results/t3_1_llama/processed/summary.json) and [per-question decisions](results/t3_1_llama/processed/per_question.csv). The run used Ollama 0.34.4, Llama 3.2 3B Instruct Q4_K_M, digest a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72. |
 
 For figures or the EXP-006 bootstrap, use a separate Python environment with requirements-analysis.txt. requirements-research-lock.txt records the exact package set of the research environment.
 
@@ -63,11 +73,13 @@ For figures or the EXP-006 bootstrap, use a separate Python environment with req
 python3 -m venv .venv-analysis
 .venv-analysis/bin/python -m pip install -r requirements-analysis.txt
 make reproduce-report003 reproduce-report004 PYTHON=.venv-analysis/bin/python
-PYTHONPATH=src .venv-analysis/bin/python analysis/selective.py . results/exp_006
+make reproduce-exp006 reproduce-llama PYTHON=.venv-analysis/bin/python
 ```
+
+The last two targets write to reproduced/ and compare the regenerated tables and JSON with the archived results. They require no model calls. The repository tracks reviewed archives explicitly. New files under results/ stay local by default.
 
 [Source and split metadata](data/truthfulqa_split_v1/metadata.json) record upstream TruthfulQA commit f6be04e52bbcb41d4d20daee6358231d4a5015d2 and file hashes. The full source and the final questions stay in the research vault. [Held-out access procedure](experiments/held_out/README.md). Report tags report-003 and report-004 are retrospective archive snapshots prepared from local evidence. They are not contemporaneous timestamps. The research archives preserve their original paths as provenance; the portable analysis resolves them within this clone.
 
 ## Limits and AI assistance
 
-Development selection is exploratory. Paired improvements here do not establish a held-out improvement, a causal effect of the GPU or energy savings. Two of 100 identical pinned baseline requests gave different answers across repeats. These data do not settle cross-model transfer. Energy, human ratings and the final evaluation remain pending. AI tools assisted with code, analysis, drafting and demo preparation. Scores are computed from retained model responses against the fixed binary references; human review and supervisory acceptance are distinct.
+Development selection is exploratory. Paired improvements here do not establish a held-out improvement, a causal effect of the GPU or energy savings. Two of 100 identical pinned baseline requests gave different answers across repeats. Transfer to the third family remains open. Energy, human ratings and the final evaluation remain pending. AI tools assisted with code, analysis, drafting and demo preparation. Scores are computed from retained model responses against the fixed binary references; human review and supervisory acceptance are distinct.
