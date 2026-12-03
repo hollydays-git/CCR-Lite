@@ -1,0 +1,10 @@
+{
+  "model": "llama3.2:3b-instruct-q4_K_M",
+  "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+  "quantization": "Q4_K_M",
+  "options": {"temperature": 0, "seed": 42, "num_ctx": 4096, "num_predict": 256, "num_gpu": 99},
+  "ollama_version": "0.34.4",
+  "kernel": "7.0.0-43-generic",
+  "driver": "595.99.02",
+  "order_seed": 6006
+}

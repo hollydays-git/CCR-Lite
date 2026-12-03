@@ -1,0 +1,81 @@
+{
+  "n": 300,
+  "baseline": 181,
+  "correct": 210,
+  "repairs": 43,
+  "damages": 14,
+  "net_pp": 9.666666666666666,
+  "precision": 0.7543859649122807,
+  "final_B_rate": 0.51,
+  "ci": [
+    4.9504950495049505,
+    14.473794967216017
+  ],
+  "model": "llama3.2:3b-instruct-q4_K_M",
+  "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+  "gpu": "NVIDIA GeForce GTX 1650 Ti, 595.99.02",
+  "groups": 292,
+  "baseline_valid": 276,
+  "invalid_punctuation_only": 21,
+  "baseline_B": 138,
+  "final_B": 153,
+  "calls": 852,
+  "warmup_s": 56.520493471005466,
+  "layout_counts": {
+    "O": {
+      "A": 161,
+      "B": 115
+    },
+    "S": {
+      "B": 92,
+      "A": 184
+    }
+  },
+  "displayed_pairs": {
+    "AB": 79,
+    "BB": 13,
+    "BA": 102,
+    "AA": 82
+  },
+  "decisions": {
+    "accepted": 57,
+    "unchanged": 108,
+    "incoherent": 29,
+    "invalid_baseline": 24,
+    "disagreement": 82
+  },
+  "time_s": {
+    "baseline_s": 85.39649443508824,
+    "O_s": 215.9089009919262,
+    "S_s": 190.06760203407612,
+    "verifier_s": 405.9765030260023,
+    "total_s": 491.37299746109056
+  },
+  "median_item_s": 1.7235102759877918,
+  "screen_pass": true,
+  "qwen": {
+    "name": "legacy2",
+    "k": 2,
+    "n": 300,
+    "baseline": 196,
+    "correct": 210,
+    "repairs": 21,
+    "damages": 7,
+    "net_pp": 4.666666666666667,
+    "precision": 0.75,
+    "final_B_rate": 0.48,
+    "ci": [
+      1.3245033112582782,
+      8.080808080808081
+    ],
+    "seconds": 400.7127325710353,
+    "b_displayed": {
+      "O": 0.7233333333333334,
+      "S": 0.6933333333333334
+    },
+    "invalid": 0,
+    "incoherent": 48,
+    "baseline_B": 138
+  },
+  "raw_sha256": "c3205a2ff5de8498c47269fd8babbd8346661477fba15c94823c67c2681d8ba6"
+}

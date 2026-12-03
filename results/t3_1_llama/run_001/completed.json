@@ -1,0 +1,65 @@
+{
+  "utc": "2026-12-02T19:49:13.253997+00:00",
+  "questions": 300,
+  "scored": 852,
+  "warmups": 1,
+  "runtime": {
+    "model": {
+      "name": "llama3.2:3b-instruct-q4_K_M",
+      "model": "llama3.2:3b-instruct-q4_K_M",
+      "modified_at": "2026-12-02T20:34:10.240375965+01:00",
+      "size": 2019393189,
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "llama",
+        "families": [
+          "llama"
+        ],
+        "parameter_size": "3.2B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 131072,
+        "embedding_length": 3072
+      },
+      "capabilities": [
+        "completion",
+        "tools"
+      ]
+    },
+    "server": "0.34.4",
+    "kernel": "7.0.0-43-generic",
+    "gpu": "NVIDIA GeForce GTX 1650 Ti, 595.99.02",
+    "power": "performance",
+    "mains": "1",
+    "placement": {
+      "models": [
+        {
+          "name": "llama3.2:3b-instruct-q4_K_M",
+          "model": "llama3.2:3b-instruct-q4_K_M",
+          "size": 2554708622,
+          "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "llama",
+            "families": [
+              "llama"
+            ],
+            "parameter_size": "3.2B",
+            "quantization_level": "Q4_K_M"
+          },
+          "expires_at": "2026-12-02T20:54:13.214178561+01:00",
+          "size_vram": 2554708622,
+          "context_length": 4096
+        }
+      ]
+    }
+  },
+  "hashes": {
+    "before.json": "53ddf93e07b89721bea1f209e0973fe8863fcee38ab86eccf4d04a8dce1ab6fe",
+    "after_warmup.json": "7c5cb425fdf70cbfe0df2c5571e4619570ccbec939132fd84db4f45475287cd3",
+    "calls.jsonl": "c3205a2ff5de8498c47269fd8babbd8346661477fba15c94823c67c2681d8ba6",
+    "placement.jsonl": "a76a931a5b6687b6fadb9286526c9c3024b6aa1653da4f9b654f3f9bb2e28aa1"
+  }
+}
