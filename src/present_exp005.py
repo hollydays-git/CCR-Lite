@@ -2,6 +2,7 @@
 import argparse
 import json
 from pathlib import Path
+from tempfile import TemporaryDirectory
 
 import matplotlib
 matplotlib.use('Agg')
@@ -37,7 +38,18 @@ def build(project):
     source = archive / 'analysis_v1'
     summary = run.read_json(source / 'summary.json')
     run.require(summary['stage'] == 'exp005', 'Wrong analysis stage')
-    run.require(summary['analysis_sha256'] == run.sha(analysis.__file__), 'Analysis source changed')
+    if summary['analysis_sha256'] != run.sha(analysis.__file__):
+        # The original archive predates portable paths. Verify its recorded inputs and
+        # reproduce the statistics with the reviewed portable version before rendering.
+        original = 'f15b353e147eab042a19d75db44beeda5bb543509c64afe2f31a77756cb9f068'
+        portable = '655cc04ac1e1be3f6bc8618c89045aa0c1d9ff3dc01208018fec94e6fc3ee125'
+        run.require(summary['analysis_sha256'] == original and run.sha(analysis.__file__) == portable,
+                    'Analysis source changed')
+        with TemporaryDirectory() as temp:
+            rebuilt = analysis.analyze(archive, 'exp005', Path(temp) / 'tables',
+                                       project / 'results/exp_004/dev_v1_002')
+            for key in ('cohorts', 'timing', 'across_stage_descriptive'):
+                run.require(rebuilt[key] == summary[key], 'Recomputed statistics differ: ' + key)
     for path, digest in summary['source_sha256'].items():
         path = archived_path(path, project / 'results')
         if not path.is_absolute():
