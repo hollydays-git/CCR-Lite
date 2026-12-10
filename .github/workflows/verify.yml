@@ -10,3 +10,9 @@ jobs:
           python-version: '3.12'
       - run: python3 analysis/archive_manifest.py
       - run: make test reproduce-exp004 reproduce-exp005
+      - name: Install analysis dependencies
+        run: python3 -m pip install -r requirements-analysis.txt
+      - name: Reproduce EXP-006 and compare with archived results
+        run: make reproduce-exp006
+      - name: Reproduce Llama transfer and compare with archived results
+        run: make reproduce-llama
