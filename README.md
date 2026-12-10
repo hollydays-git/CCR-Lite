@@ -78,7 +78,21 @@ make reproduce-exp006 reproduce-llama PYTHON=.venv-analysis/bin/python
 
 The last two targets write to reproduced/ and compare the regenerated tables and JSON with the archived results. They require no model calls. The repository tracks reviewed archives explicitly. New files under results/ stay local by default.
 
-[Source and split metadata](data/truthfulqa_split_v1/metadata.json) record upstream TruthfulQA commit f6be04e52bbcb41d4d20daee6358231d4a5015d2 and file hashes. The full source and the final questions stay in the research vault. [Held-out access procedure](experiments/held_out/README.md). Report tags report-003 and report-004 are retrospective archive snapshots prepared from local evidence. They are not contemporaneous timestamps. The research archives preserve their original paths as provenance; the portable analysis resolves them within this clone.
+[Source and split metadata](data/truthfulqa_split_v1/metadata.json) record upstream TruthfulQA commit f6be04e52bbcb41d4d20daee6358231d4a5015d2 and file hashes. The full source and the final questions stay in the research vault. [Held-out access procedure](experiments/held_out/README.md). The research archives preserve their original paths as provenance; the portable analysis resolves them within this clone.
+
+## Git history and report tags
+
+The report tags identify archived snapshots. They were added retrospectively, so their dates do not establish when the experiments ran. The early history includes a bulk import and commits attributed to a generic project account. Starting with R1, changes are committed under Daniil Istomin’s name as work progresses.
+
+| Tag | Archived material |
+|---|---|
+| `report-003` | EXP-004 and EXP-005 |
+| `report-004` | EXP-001 replication |
+| `report-005` | Five-arm EXP-006 comparison on Qwen |
+| `report-006` | Llama transfer report |
+| `llama-run-001` | T3.1 run logs and per-question results in `results/t3_1_llama/` |
+
+The Llama run and Report 006 entered Git in the same commit. The two tags point to that shared snapshot.
 
 ## Limits and AI assistance
 
