@@ -1,0 +1,64 @@
+{
+  "utc": "2026-12-11T14:11:22.009629+00:00",
+  "questions": 300,
+  "scored": 900,
+  "warmups": 1,
+  "runtime": {
+    "model": {
+      "name": "gemma2:2b-instruct-q4_K_M",
+      "model": "gemma2:2b-instruct-q4_K_M",
+      "modified_at": "2026-12-11T14:55:15.716175192+01:00",
+      "size": 1708591777,
+      "digest": "cb2d06dce81356b9799c814de8dab1f2dd265084d16ea22f88e1bff70206fabd",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "gemma2",
+        "families": [
+          "gemma2"
+        ],
+        "parameter_size": "2.6B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 8192,
+        "embedding_length": 2304
+      },
+      "capabilities": [
+        "completion"
+      ]
+    },
+    "server": "0.34.4",
+    "kernel": "7.0.0-44-generic",
+    "gpu": "NVIDIA GeForce GTX 1650 Ti, 620.73.04",
+    "power": "performance",
+    "mains": "1",
+    "placement": {
+      "models": [
+        {
+          "name": "gemma2:2b-instruct-q4_K_M",
+          "model": "gemma2:2b-instruct-q4_K_M",
+          "size": 1999340830,
+          "digest": "cb2d06dce81356b9799c814de8dab1f2dd265084d16ea22f88e1bff70206fabd",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "gemma2",
+            "families": [
+              "gemma2"
+            ],
+            "parameter_size": "2.6B",
+            "quantization_level": "Q4_K_M"
+          },
+          "expires_at": "2026-12-11T15:16:21.982577861+01:00",
+          "size_vram": 1999340830,
+          "context_length": 4096
+        }
+      ]
+    }
+  },
+  "hashes": {
+    "before.json": "8d7e98dbe54180764003b769761bb21730cc697c1184ae4f706ea231127638a0",
+    "after_warmup.json": "ee3c8aa9e96b2115273a9547c94b4638e201734e6ddc9f6264e8fd90334d0744",
+    "calls.jsonl": "05a738326ff51b8f6085767c361d7a20abb23fe96dfb551ee6256ae6e0568923",
+    "placement.jsonl": "8cea4fe4832c3b73896cbd67dc529de905156d0abab7812110bfe8d15a9adf40"
+  }
+}

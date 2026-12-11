@@ -81,8 +81,8 @@ def qwen_reference(root, questions):
     return dict(**legacy, baseline_B=sum(a == "B" for a in candidates.values()))
 
 
-def summarize(root, out):
-    run = root / "results/t3_1_llama/run_001"
+def summarize(root, out, family="llama"):
+    run = root / f"results/t3_1_{family}/run_001"
     seal = archive.read_json(run / "completed.json")
     before = archive.read_json(run / "before.json")
     config = before["config"]
@@ -145,5 +145,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("project", type=Path)
     parser.add_argument("output", type=Path)
+    parser.add_argument("--family", choices=("llama", "gemma"), default="llama")
     args = parser.parse_args()
-    summarize(args.project, args.output)
+    summarize(args.project, args.output, args.family)

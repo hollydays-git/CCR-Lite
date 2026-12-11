@@ -16,7 +16,8 @@ def questions(root):
 
 QWEN = "Qwen2.5 3B"
 LLAMA = "Llama 3.2 3B"
-ARCHIVES = {QWEN: "exp_006/verifiers_01", LLAMA: "t3_1_llama/run_001"}
+GEMMA = "Gemma 2 2B"
+ARCHIVES = {QWEN: "exp_006/verifiers_01", LLAMA: "t3_1_llama/run_001", GEMMA: "t3_1_gemma/run_001"}
 SELECTED = "Legacy · O/S (selected method)"
 GATE_REASONS = {
     "accepted": "Both checks support the alternative. The gate changed the answer.",
@@ -39,7 +40,7 @@ def qwen_baselines(root, cells):
             )
 
 
-@lru_cache(maxsize=2)
+@lru_cache(maxsize=3)
 def replay(root, name=QWEN):
     """Reconstruct the selected method from sealed development calls only."""
     root = Path(root)

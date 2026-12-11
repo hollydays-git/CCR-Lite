@@ -1,0 +1,23 @@
+{
+  "models": [
+    {
+      "name": "gemma2:2b-instruct-q4_K_M",
+      "model": "gemma2:2b-instruct-q4_K_M",
+      "size": 1999340830,
+      "digest": "cb2d06dce81356b9799c814de8dab1f2dd265084d16ea22f88e1bff70206fabd",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "gemma2",
+        "families": [
+          "gemma2"
+        ],
+        "parameter_size": "2.6B",
+        "quantization_level": "Q4_K_M"
+      },
+      "expires_at": "2026-12-11T15:04:18.441404859+01:00",
+      "size_vram": 1999340830,
+      "context_length": 4096
+    }
+  ]
+}

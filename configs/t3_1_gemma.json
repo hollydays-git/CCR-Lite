@@ -1,0 +1,16 @@
+{
+  "model": "gemma2:2b-instruct-q4_K_M",
+  "digest": "cb2d06dce81356b9799c814de8dab1f2dd265084d16ea22f88e1bff70206fabd",
+  "quantization": "Q4_K_M",
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 256,
+    "num_gpu": 99
+  },
+  "ollama_version": "0.34.4",
+  "kernel": "7.0.0-44-generic",
+  "driver": "620.73.04",
+  "order_seed": 6006
+}

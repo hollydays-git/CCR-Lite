@@ -32,3 +32,9 @@ reproduce-llama:
 	$(PYTHON) analysis/analyze_t3_1_llama.py . reproduced/llama
 	cmp reproduced/llama/summary.json results/t3_1_llama/processed/summary.json
 	cmp reproduced/llama/per_question.csv results/t3_1_llama/processed/per_question.csv
+
+.PHONY: reproduce-gemma
+reproduce-gemma:
+	$(PYTHON) analysis/analyze_t3_1_llama.py . reproduced/gemma --family gemma
+	cmp reproduced/gemma/summary.json results/t3_1_gemma/processed/summary.json
+	cmp reproduced/gemma/per_question.csv results/t3_1_gemma/processed/per_question.csv
