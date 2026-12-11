@@ -76,7 +76,7 @@ make reproduce-exp006 reproduce-llama PYTHON=.venv-analysis/bin/python
 
 The last two targets write to reproduced/ and compare the regenerated tables and JSON with the archived results. They require no model calls. The repository tracks reviewed archives explicitly. New files under results/ stay local by default.
 
-[Source and split metadata](data/truthfulqa_split_v1/metadata.json) record upstream TruthfulQA commit f6be04e52bbcb41d4d20daee6358231d4a5015d2 and file hashes. The full source and the final questions stay in the research vault. [Held-out access procedure](experiments/held_out/README.md). The research archives preserve their original paths as provenance; the portable analysis resolves them within this clone.
+[Source and split metadata](data/truthfulqa_split_v1/metadata.json) record upstream TruthfulQA commit f6be04e52bbcb41d4d20daee6358231d4a5015d2 and file hashes. The full source and the final questions stay in the research vault. Because the split manifest lists the source rows for all 490 held-out questions in the public TruthfulQA dataset, the safeguard is procedural: the supervisor must approve the EXP-010 protocol and the team must tag it in Git as `exp010-freeze` before accessing those questions. [Held-out access procedure](experiments/held_out/README.md). The research archives preserve their original paths as provenance; the portable analysis resolves them within this clone.
 
 ## Git history and report tags
 
