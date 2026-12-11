@@ -96,6 +96,12 @@ The Llama run and Report 006 entered Git in the same commit. The two tags point 
 
 Development selection is exploratory. Paired improvements here do not establish a held-out improvement, a causal effect of the GPU or energy savings. Two of 100 identical pinned baseline requests gave different answers across repeats. Transfer to the third family remains open. Energy, human ratings and the final evaluation remain pending. AI tools assisted with code, analysis, drafting and demo preparation. Scores are computed from retained model responses against the fixed binary references; human review and supervisory acceptance are distinct.
 
+### Decision on selective verification (EXP-006)
+
+On the 300 Qwen development questions, disagreement between the original and swapped layouts triggered verification on 51 items. Computing the signal took 600 extra model calls (two per item), and verifying the 51 candidates took another 102. This gave 200/300 correct for 702 calls above the shared baseline. Randomly choosing 51 items also gave 200/300 correct, for 102 extra calls. Running both verifier checks on every item gave 210/300 correct for 600 extra calls.
+
+The first-token margin thresholds of 0, 0.25, 0.5 and 1.0 triggered checks on 0, 1, 3 and 5 items respectively. All four policies finished at the baseline score of 196/300. These development results close the selective-trigger investigation. The project will use the lazy O/S gate, which skips the swapped check whenever the first check already rules out a change. Archive replay reproduced the full gate’s final answers on Qwen, Llama and Gemma. The call counts above come from archived requests and replay. Energy savings remain unmeasured.
+
 ### Live lazy O/S gate
 
 Run `PYTHONPATH=src python analysis/run_lazy.py` from the repository root with Ollama running.
