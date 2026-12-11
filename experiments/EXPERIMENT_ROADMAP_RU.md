@@ -1,219 +1,202 @@
-# План экспериментов CCR-Lite до завершения диплома
+# CCR-Lite experiment roadmap through thesis completion
 
-Дата создания: 15 ноября 2026 года. Статусы обновлены 20 ноября 2026 года.
-Статус: рабочий план дальнейшей работы. Новые бюджеты и критерии ниже — предложения, которые необходимо зафиксировать до соответствующих запусков. Это не протокол задним числом и не утверждение о согласовании изменений с научным руководителем.
+Created 15 November 2026. Status last updated 20 November 2026. This is the working plan as of that date. Proposed budgets and criteria require prospective documentation before each run. Supervisor approval of changes was still pending.
 
-Основа: [исследовательские вопросы](../THESIS_RESEARCH_QUESTIONS.md), [цели диплома](../THESIS_OBJECTIVES.md), [исходная заявка](../../Thesis%20title), [обзор литературы](../../Literature%20Review%20-%20Corrected.docx).
+Basis for the plan: [research questions](../THESIS_RESEARCH_QUESTIONS.md), [thesis objectives](../THESIS_OBJECTIVES.md), [original proposal](../../Thesis%20title) and [literature review](../../Literature%20Review%20-%20Corrected.docx).
 
-## 1. Что означает завершение исследования
+## 1. What constitutes a completed study?
 
-Нужно получить ответы на пять вопросов: помогает ли проверка; насколько она чувствительна к подаче вариантов; можно ли запускать её выборочно; сколько стоят методы по времени и энергии; повторяются ли выводы на разных малых моделях.
+Five questions guide the study. Does verification help? How sensitive is it to the presentation of the options? Can it run selectively? What do the methods cost in time and energy? Do findings transfer across small models?
 
-Ожидаемый результат каждого этапа — данные, сравнение и вывод, а не обязательное улучшение точности. Нулевой эффект, ухудшение или отсутствие экономии являются допустимыми результатами. Предполагаемые в старой заявке +5–15% точности и конкретные множители энергии не являются целевыми значениями или основанием для продолжения экспериментов.
+Each stage should produce data, a comparison and a conclusion. A null effect, lower accuracy or no savings are valid outcomes. The original proposal’s anticipated 5–15% accuracy gain and energy multipliers are neither targets nor reasons to extend collection.
 
-Оставшийся маршрут: EXP-006 → EXP-007 → EXP-008 → EXP-009 → фиксация финального протокола → EXP-010 → EXP-011 → итоговая глава.
+Planned sequence: EXP-006 → EXP-007 → EXP-008 → EXP-009 → final protocol freeze → EXP-010 → EXP-011 → results chapter.
 
-## Текущая точка на 20 ноября 2026 года
+### Position on 20 November 2026
 
-EXP-004, EXP-005 и документированный повтор EXP-001-R1 завершены. Следующий шаг — подготовить отдельный ограниченный протокол EXP-006; сам EXP-006 ещё не выполнен. Повторно запускать завершённые этапы без отдельной технической причины не требуется.
+EXP-004, EXP-005 and the documented EXP-001-R1 repeat were complete. The next step was a separate, bounded protocol for EXP-006. Collection for EXP-006 was pending. Repeating completed stages requires a specific technical reason.
 
-Отчёты [№003](../reports/Progress_Report_003_EXP004_EXP005.docx) и [№004](../reports/Progress_Report_004_EXP001_R1.docx) подготовлены и, по сообщению автора в чате, отправлены научруку. Ответ и согласование объёма пока не зафиксированы. Отправка отчётов не означает одобрение предложенного плана.
+The author reported sending [Report 003](../reports/Progress_Report_003_EXP004_EXP005.docx) and [Report 004](../reports/Progress_Report_004_EXP001_R1.docx) to the supervisor. There was no recorded response or scope approval at that date.
 
-## 2. Что уже выполнено
+## 2. Completed work
 
-| Работа | Статус | Использование в дипломе |
+| Work | Status at the time | Role in the thesis |
 |---|---|---|
-| EXP-001 | Выполнен | Первичная проверка пользы и вреда постоянной проверки |
-| EXP-001-R1 | Завершён 20 ноября: 100 пар, 200 основных запросов и 3 прогрева | Полное журналирование и модельный digest; 68% → 66%, 17 исправлений, 19 ухудшений; [отчёт](../results/exp_001_r1/processed/analysis.md) |
-| EXP-002, EXP-002-C1 | Выполнены | Чувствительность к перестановке вариантов и букв |
-| EXP-003 | Выполнен | Контроль повторяемости в исследованных условиях |
-| Офлайн-правило согласия | Выполнен исследовательский анализ старых 100 вопросов | Мотивация правила; не независимое подтверждение |
-| Разделение 300/490 | Подготовлено | 300 для разработки; 490 для финального теста |
-| BASE-DEV-v1 dev_v1_001 | Завершён | Историческая серия, ограничения описания условий; не база новой серии |
-| BASE-DEV-v1 dev_v1_002 | Завершён: 196/300 правильных | Исходные ответы текущей серии |
-| EXP-004 dev_v1_002 | Завершён | Влияние кандидата и инструкции; [отчёт](../results/exp_004/processed/analysis.md) |
-| EXP-005 dev_v1_002_kernel43 | Завершён 17 ноября 2026 года | Буквы и позиции; [отчёт](../results/exp_005/processed/analysis.md). Учтены поправка ядра и различие снимков размещения модели |
-| Энергия, адаптивный запуск, несколько моделей | Не завершены | Обязательная дальнейшая работа основного маршрута |
+| EXP-001 | Complete | Initial assessment of benefits and damage from always-on checks |
+| EXP-001-R1 | Completed 20 November, with 100 pairs, 200 main requests and 3 warm-ups | Full logs and model digest. Accuracy went from 68% to 66%, with 17 repairs and 19 damages. [Analysis](../results/exp_001_r1/processed/analysis.md) |
+| EXP-002, EXP-002-C1 | Complete | Sensitivity to option order and letter assignment |
+| EXP-003 | Complete | Repeatability under the conditions studied |
+| Offline agreement rule | Exploratory analysis of the historical 100 questions complete | Motivation for the rule. Independent confirmation remains necessary. |
+| 300/490 split | Prepared | 300 development questions and 490 for final testing |
+| BASE-DEV-v1 dev_v1_001 | Complete | Historical series with limited environment records. The newer series uses a separate baseline. |
+| BASE-DEV-v1 dev_v1_002 | Complete, 196/300 correct | Baseline answers for the current series |
+| EXP-004 dev_v1_002 | Complete | Candidate and instruction effects. [Analysis](../results/exp_004/processed/analysis.md) |
+| EXP-005 dev_v1_002_kernel43 | Completed 17 November 2026 | Letter and position effects. The analysis accounts for the kernel amendment and differing model-placement snapshots. [Analysis](../results/exp_005/processed/analysis.md) |
+| Energy, adaptive triggering and multiple models | Incomplete | Required work on the proposed main route |
 
-Старые данные сохраняем. Они не становятся финальным тестом после переименования или изменения анализа.
+Retain historical data under their original role. Renaming or reanalysing them cannot turn them into an independent test.
 
-## 3. Решения по объёму до финальных экспериментов
+## 3. Scope decisions before final evaluation
 
-Предлагаемый основной объём: бинарные вопросы о фактах, три локальные модели строго меньше 7 млрд параметров, фиксированное квантование, сравнение исходных ответов, постоянной и выборочной проверки. Три модели — целевой объём, а не уже выбранный список. Если доступны только две, это нужно отдельно зафиксировать и ограничить обобщение.
+The proposed core covers binary factual questions, three local models strictly below 7 billion parameters, fixed quantization, and baseline, always-on and selective verification. Three models are the target. If only two are available, document that and limit generalization accordingly.
 
-Исходная заявка также обещала свободные ответы, reasoning, code, сравнение квантования и сжатия промптов. Их исключение пока не согласовано. Для сохранения этих обещаний предусмотрены дополнительные ветки в разделе 12; они не считаются выполненными основным маршрутом. Согласование объёма нужно завершить до открытия финального набора.
+The original proposal also covered free-form answers, reasoning, code, quantization comparisons and prompt compression. Excluding them still requires agreement. Section 12 describes conditional work to retain them. The core route alone does not fulfil those commitments. Settle scope before opening the final set.
 
-Список моделей выбирается по размеру, возможности локального запуска, доступности одинакового интерфейса и измерений, а не по лучшей точности на финальном тесте. Зафиксировать точные версии, хеши весов, квантование, контекст, параметры генерации и условия CPU/GPU.
+Select models by size, local availability, a common interface and measurable execution conditions. Held-out accuracy must play no part in selection. Record exact versions, weight hashes, quantization, context, generation settings and CPU/GPU conditions.
 
-## 4. EXP-005 — буквы и порядок вариантов
+## 4. EXP-005 — option letters and positions
 
-**Фактический статус: завершён 17 ноября 2026 года.** Архив `dev_v1_002_kernel43`: 1200 валидных оцениваемых ответов, 0 невалидных, 3 прогрева. Использованы исходные кандидаты `dev_v1_002`; смена ядра и различие снимков размещения модели описаны в [отчёте](../results/exp_005/processed/analysis.md). Дизайн ниже сохранён как описание выполненного этапа, а не указание на новый запуск.
+Completed 17 November 2026. The `dev_v1_002_kernel43` archive contains 1,200 valid scored replies, 0 invalid replies and 3 warm-ups, using the original `dev_v1_002` candidates. The [analysis](../results/exp_005/processed/analysis.md) documents the kernel change and model-placement snapshots.
 
-**Обновление от 17 ноября:** этап выполнен, 1200/1200 ответов валидны. Контраст A−B: −31,50 п.п. [−36,07; −26,94]; первая−вторая позиция: −8,17 п.п. [−12,54; −3,83]. Исходный план ниже сохранён; подробности и ограничения — в [EXP-005](EXP-005.md). Следующий невыполненный этап — EXP-006. При планировании повторного использования EXP-004/005 учитывать различия ядра и снимков размещения модели; не считать серии неизменной средой.
+The 17 November update records 1,200/1,200 valid responses. The A−B contrast was −31.50 percentage points [−36.07, −26.94]. First minus second position was −8.17 points [−12.54, −3.83]. The design below describes the completed run. EXP-006 was next. Any reuse of EXP-004/005 must account for environment differences. [EXP-005 details and limitations](EXP-005.md)
 
-**Что исследуем.** Меняется ли смысл выбранного ответа из-за буквы A/B и положения варианта, и насколько согласуются проверки при разных представлениях вопроса. RQ2.
+**Question (RQ2).** Do letters A/B and option positions change which answer the verifier chooses by meaning? How often do checks agree across presentations?
 
-**Как.** Выполнить уже подготовленный протокол v1 на 300 вопросах разработки. Четыре представления O, S, C1, C2; 1200 оцениваемых запросов и три прогрева. Использовать кандидаты dev_v1_002 и завершённый EXP-004 этой серии. Проверить совместимость текущей конфигурации перед запуском. Протокол v1 не менять этим планом.
+**Design.** Apply the existing v1 protocol to 300 development questions in four layouts (O, S, C1, C2), with 1,200 scored requests and three warm-ups. Use dev_v1_002 candidates and its completed EXP-004. Verify compatibility before running and retain protocol v1.
 
-**Сравнения.** Контрасты буквы и позиции; шесть пар смысловых расхождений; точность, исправления, ухудшения, противоречия вердикта; описательное сравнение L+ из EXP-004 с O из EXP-005.
+**Comparisons.** Estimate letter and position contrasts, semantic disagreement for six layout pairs, accuracy, repairs, damages and verdict contradictions. Compare EXP-004 L+ with EXP-005 O descriptively.
 
-**Предположение.** Часть расхождений может быть связана с оформлением вариантов. Даже отсутствие заметных контрастов будет ответом на вопрос; оно не доказывает полной инвариантности.
+**Expectation.** Presentation may explain some disagreements. Small contrasts are informative but cannot establish full invariance.
 
-**Что получаем.** EXP-005.md, raw/processed/figures, таблицы контрастов с интервалами, графики выбора и переходов. Энергетических выводов из этого запуска не делаем.
+**Outputs and completion.** Deliver EXP-005.md, raw data, processed results, figures, interval estimates for the contrasts, and choice and transition plots. Account for all 1,200 requests and finish the specified analysis. This run supports no energy claims. Do not add wording variants to improve the score.
 
-**Когда закончено.** Все 1200 запросов учтены, выполнен предусмотренный анализ. Новые варианты формулировок не добавляются только ради лучшей точности.
+## 5. EXP-006 — verifier selection and acceptance of corrections
 
-## 5. EXP-006 — выбор проверяющего и правила принятия исправления
+The next stage at the roadmap date. A separate protocol and collection were pending.
 
-**Статус: следующий этап; отдельный протокол и запуск ещё предстоят.**
+**Question (RQ1–RQ2).** Can agreement reduce damage to initially correct answers, and which verifier should be carried forward?
 
-**Что исследуем.** Можно ли уменьшить число испорченных ответов с помощью согласия проверок и какой проверяющий пригоден для дальнейшей системы. RQ1–RQ2.
+**Design.** On 300 development questions compare at most four prespecified configurations: legacy or neutral instruction, each with a single check or a two-check agreement rule. Reuse EXP-004/005 only for identical requests, candidates and conditions. Collect missing calls separately and distinguish replay from new inference.
 
-**Как.** На 300 development-вопросах сравнить не более четырёх заранее описанных конфигураций: старая/нейтральная инструкция × одна проверка/две проверки с правилом согласия. Результаты EXP-004/005 использовать повторно только при полном совпадении запросов, кандидатов и условий. Недостающие вызовы собрать отдельным запуском; не выдавать пересчёт старых ответов за новый эксперимент.
+A single check returns its valid selection, falling back to the baseline on an invalid reply. Two checks use original and swapped layouts and change the candidate only on agreement by meaning. If a verdict is used, specify how contradictions between verdict and choice are handled. Record the rules before collecting new data.
 
-Одна проверка возвращает допустимый выбранный ответ; при невалидном ответе сохраняется исходный кандидат. Две проверки используют исходное и переставленное представления и принимают новый вариант только при согласии по смыслу; иначе сохраняют кандидата. Если используется вердикт, отдельно определить обработку его противоречия выбранному ответу. Точные правила записать до получения новых данных.
+**Budget.** At most 1,200 new verifier calls on the current model, plus documented warm-ups. A higher budget requires a justified revision.
 
-**Бюджет разработки.** Максимум 1200 новых проверочных запросов на текущей модели, плюс явно записанные прогревы. Превышение требует новой обоснованной версии плана, а не скрытого перебора.
+**Selection.** Rank by highest development accuracy, then fewest damages, then fewest verifier calls. Retain every configuration’s results. Selection on previously examined data gives an optimistic estimate and needs independent testing.
 
-**Выбор.** Предлагаемый порядок: максимальная точность на development; при равенстве — меньше испорченных ответов; далее — меньше проверочных вызовов. Это исследовательский выбор на уже изученных данных, поэтому его оценка оптимистична и требует финального теста. Сохранить результаты всех конфигураций.
+**Expectation.** Agreement may prevent damaging changes, miss useful repairs and increase costs. A single check may perform better.
 
-**Предположение.** Согласие может снизить вредные изменения, но пропустить полезные исправления и увеличить затраты. Оно не обязано победить одиночную проверку.
+**Outputs and completion.** Freeze one verifier V, its prompts, acceptance rule and number of calls k per verification. Tabulate accuracy, repairs, damages and calls. A two-call verifier (k=2) consumes both calls. Carry the selected V unchanged into final testing. If all options underperform the baseline, report that and evaluate the prespecified choice without extending the search.
 
-**Что получаем.** Зафиксированный модуль проверки V, точные промпты, правило принятия результата, число вызовов k на одну проверку, таблица точности/исправлений/ухудшений/вызовов. Если k=2, это не называть экономией двух проверок.
+## 6. EXP-007 — energy measurement and model feasibility pilot
 
-**Когда закончено.** Из ограниченного списка выбран один V; его больше не меняем после открытия финального теста. Если все варианты хуже базы, это фиксируем и всё равно оцениваем заранее выбранный вариант, не продолжая поиск до успеха.
+**Question (RQ4–RQ5).** Can the local system, including the Ollama process, be measured under comparable conditions across models?
 
-## 6. EXP-007 — пилот измерения энергии и пригодности моделей
+**Design.** Before inference, identify available counters and document coverage: whole-machine wall meter or specific CPU/GPU components. Distinguish estimates, component readings and wall measurements. Record access permissions and driver changes separately when implemented.
 
-**Что исследуем.** Можно ли измерить затраты реальной локальной системы, включая процесс Ollama, и обеспечить сопоставимые условия для выбранных моделей. RQ4–RQ5.
+Select 30 development questions deterministically by ID before seeing new results. Run baseline and baseline+V three times on each of three candidate models. Run one method at a time, use the same loading and warm-up policy and balance method order. Before each series record power source, profile, model placement, background load and available temperatures and clock speeds.
 
-**Как.** До модельных вызовов проверить доступные счётчики и документировать охват: весь компьютер через внешний измеритель либо доступные CPU/GPU-компоненты. Оценки, компонентные измерения и измерение из розетки не смешивать. Права доступа и изменения драйверов оформлять отдельно; не считать их уже выполненными.
+Prespecify the measurement window, sampling interval and allowable gaps. Integrate power over time or difference cumulative energy counters with wraparound handling. Elapsed time alone is insufficient to derive joules. Record idle measurements separately. Report total energy within the stated boundary as primary and idle-subtracted energy as supplementary.
 
-Выбрать 30 development-вопросов детерминированно по ID до новых результатов. Для каждой из трёх кандидатных моделей выполнить baseline и baseline+V по три повторения. Одновременно идёт только один метод. Применить одинаковую политику загрузки и прогрева; порядок методов сбалансировать. Перед каждой серией записать питание, режим, размещение модели, фоновую нагрузку и температуру/частоты, если доступны.
+**Budget.** For M models and k calls per V, allow 30 × 3 × M × (2+k) calls excluding warm-ups. M=3 and k=2 gives 1,080. Fix warm-up counts in the pilot protocol.
 
-Заранее задать измерительный интервал, шаг регистрации и допустимые пропуски. Для мощности интегрировать показания по времени; для накопительных счётчиков использовать разность с обработкой переполнения. Не выводить джоули только из времени. Измерение простоя сохранять отдельно; основную энергию отчётливо обозначить как полную в выбранных границах, а вычитание простоя — как дополнительную оценку.
+**Expectation.** The measurements may distinguish method costs. Incomplete or unstable sensors are legitimate pilot findings and limit claims about whole-system energy.
 
-**Бюджет.** Для M моделей: 30 × 3 × M × (2+k) модельных вызовов, если k — число вызовов V, без прогревов. При M=3 и k=2 это 1080 вызовов. Точное число прогревов фиксируется в протоколе пилота.
+**Outputs and completion.** Produce ENERGY_MEASUREMENT_PROTOCOL.md, instrument limitations, raw time series, unit and gap checks, variation across repeats and the final model list. Allow one prespecified repeat after correcting a measurement defect and retain both pilots. Use consistent measurement boundaries including the server, and select final repetition counts from pilot evidence. If measurement proves infeasible, the energy objective remains open pending another instrument, different hardware or an agreed change to the claim.
 
-**Предположение.** Измерения позволят различать стоимость методов. Датчики могут оказаться неполными или нестабильными; это технический результат пилота, а не повод выдумывать общую энергию системы.
+## 7. EXP-008 — uncertainty signals and selective verification
 
-**Что получаем.** ENERGY_MEASUREMENT_PROTOCOL.md, выбранный измеритель и его ограничения, сырые временные ряды, проверка пропусков/единиц, разброс повторений, итоговый список моделей. Допускается один заранее описанный повтор пилота после исправления измерительного дефекта; оба пилота сохраняются.
+**Question (RQ3–RQ4).** Before running V, can we identify answers likely to benefit and recover the cost of obtaining the signal?
 
-**Когда закончено.** Все методы измеряются в одинаковых границах, включая сервер, и бюджет повторений финала выбран по пилоту. Если измерение невозможно, энергетическая цель остаётся незавершённой: нужны другой измеритель/оборудование или явно согласованное изменение заявляемого результата.
+**Design.** Study at most two signals on 300 development questions. The first is answer probability or entropy if the server provides valid values. The second is agreement of two additional independent generations, including their full cost. If the first signal is unavailable, prespecify a named replacement or retain just one signal. Binary agreement is distinct from full semantic entropy for free text.
 
-## 7. EXP-008 — сигнал неуверенности и выборочный запуск
+Compute signals before V from the question and permitted generation outputs. Use reference answers only for offline evaluation. A verifier output cannot trigger the call that produced it. Obtain baseline and fixed-V outputs for three models, allowing reuse of strictly compatible development archives. Evaluate separately whether a signal predicts baseline error and whether it predicts a beneficial change.
 
-**Что исследуем.** Можно ли до запуска V выделить ответы, которым проверка полезнее, и окупается ли стоимость получения сигнала. RQ3–RQ4.
+**Bounded selection.** Use at most two signals and five thresholds per signal, targeting verification rates of 10%, 25%, 50%, 75% and 100% on development data. Ties may yield identical rates. Record the threshold comparison and observed rates. Freeze numeric thresholds before held-out testing.
 
-**Как.** На 300 development-вопросах изучить не более двух сигналов. Первый кандидат — вероятность/энтропия ответа, если используемый сервер действительно предоставляет корректные значения. Второй — согласованность двух дополнительных независимых генераций, с учётом их полной стоимости. Если первый сигнал недоступен, не имитировать вероятности: заранее заменить его одним явно обозначенным сигналом либо оставить один. Для бинарных ответов согласованность не называть полноценной семантической энтропией свободного текста.
+The proposed acceptable accuracy loss against always-on verification is 2 percentage points. Discuss and justify this tolerance before policy selection and held-out access. Among qualifying development configurations, minimize measured total cost with a predefined tie-breaker. Development selection alone cannot establish statistical preservation of accuracy.
 
-Сигнал рассчитывается только из вопроса и разрешённых выходов генерации, до V; эталонный ответ используется только для офлайн-оценки. Не применять результаты проверок для решения, запускать ли эти же проверки.
+**Budget.** At most two extra signal generations per item, up to 1,800 calls across three models. Allow up to 300 × M × (1+k) baseline and verifier calls, less compatible reuse. Measure the selected signal’s energy on the fixed 30 pilot questions with three repeats, accounting separately for warm-ups and all calls.
 
-Для трёх моделей получить исходные ответы и выходы фиксированного V, затем оценить сигналы. Допустимо повторно использовать строго совместимые development-архивы. Отдельно проверить, предсказывает ли сигнал ошибку базы и полезность изменения: это разные задачи.
+**Expectation.** Uncertainty may direct checks usefully, but extra generations may consume all savings. Finding no economical signal is an acceptable outcome.
 
-**Ограниченный подбор.** Не более двух сигналов и пяти порогов на сигнал, соответствующих целевым долям проверки 10%, 25%, 50%, 75%, 100% по development-распределению. При совпадающих значениях пороги могут давать одинаковые доли; записать фактическую долю и правило сравнения. Порог затем фиксируется числом, а не подгоняется к распределению финального теста.
+**Outputs and completion.** Record signal, per-model thresholds, actual rates, accuracy, signal cost and total policy cost. Plot verification rate, accuracy and energy. If all policies miss the constraint, use a predefined fallback to select the closest and report the missed target. Freeze one selection algorithm across models, allowing prespecified model-specific development calibration, and retain the full table of candidates.
 
-Предлагаемый допустимый проигрыш относительно always-on: 2 процентных пункта точности. Это практический допуск для обсуждения, а не обнаруженный факт; его обоснование и окончательное значение фиксируются до выбора политики и до held-out. Выбирать минимальную полную измеренную стоимость среди конфигураций, удовлетворяющих development-ограничению, по заранее заданному правилу равенства. Не утверждать статистически доказанное сохранение качества по development-подбору.
+## 8. EXP-009 — adaptive-policy control and full comparison rehearsal
 
-**Бюджет.** Не более двух дополнительных генераций сигнала на вопрос: до 1800 таких вызовов для трёх моделей. База и V: до 300 × M × (1+k) вызовов, минус допустимое повторное использование. Энергетическая проверка выбранного сигнала — на фиксированных 30 пилотных вопросах, три повторения, с отдельным учётом прогревов и всех вызовов.
+**Question (RQ3–RQ5).** Does the signal improve on assigning the same number of checks at random? Is the system ready for final evaluation?
 
-**Предположение.** Неуверенность может помогать направлять проверки, но дополнительные генерации могут съесть всю экономию. Отсутствие экономичного сигнала — допустимый вывод.
+**Methods.** B returns the baseline. A always runs V. S triggers V from uncertainty. R assigns V randomly at the frozen development rate of S. Freeze R’s generator and seed independently of answers and references. R skips signal computation and may cost less than S. Report the actual difference.
 
-**Что получаем.** Сигнал, пороги по моделям, фактическая частота проверки, точность, стоимость сигнала и полной политики; графики «доля проверки — точность — энергия». Если ни одна политика не проходит ограничение, выбрать по заранее заданному резервному правилу ближайшую к нему и явно пометить цель как не достигнутую; не расширять перебор до успеха.
+**Design.** Run the full cycle on 30 fixed development questions for every model. Check that prompts exclude references, triggering precedes V, all calls and measurements are counted, the analysis runs and invalid replies remain in the data. Use this rehearsal to check implementation. Accuracy on these 30 questions must not drive threshold changes.
 
-**Когда закончено.** Определён один алгоритм выбора сигнала/порога для всех моделей, допускающий заранее оговорённую development-калибровку по каждой модели. Таблица всех рассмотренных вариантов сохранена.
+**Budget.** One full pass per method and model, plus fixed warm-ups. Apply the section 10 formula with N=30 and r=1. Allow one corrected repeat only after identifying a technical defect and preserve the original.
 
-## 8. EXP-009 — контроль адаптивности и репетиция полного сравнения
+**Expectation.** The pipeline should perform the comparison correctly. If S fails to outperform R, the rehearsal provides no evidence of useful targeting. Follow the frozen plan for the final run.
 
-**Что исследуем.** Даёт ли выбранный сигнал пользу сверх случайного назначения того же количества проверок; готова ли система к финальной оценке. RQ3–RQ5.
+**Outputs and completion.** Deliver verified code, a sample full report, measured costs per method and a log of corrected defects. Resolve measurement, reference leakage and cost-accounting issues before final evaluation. Do not tune on final data.
 
-**Методы.** B — исходный ответ; A — всегда запускать V; S — запускать V по неуверенности; R — случайно назначать V с частотой, соответствующей зафиксированной development-доле S. Генератор и seed R фиксируются; ответы/эталоны не влияют на случайное назначение. R не вычисляет сигнал неуверенности, поэтому его реальная стоимость может быть ниже S — это нужно показать.
+## 9. Before EXP-010 — freeze the final protocol
 
-**Как.** На фиксированных 30 development-вопросах выполнить полный цикл для всех моделей. Проверить эталоны не попадают в запросы, выбор действительно сделан до V, учитываются все вызовы и измерения, запускается анализ, невалидные ответы не исчезают. Это инженерная репетиция; точность на этих 30 не служит новым основанием для настройки порогов.
+Create FINAL_EVALUATION_PROTOCOL.md and record its version in Git before reading held-out questions or answers. Specify:
 
-**Бюджет.** Одно полное прохождение каждого метода для каждой модели, плюс фиксированные прогревы. Вызовы считать по формуле раздела 10 с N=30 и r=1. Только после обнаруженного технического дефекта допускается один исправленный повтор с сохранением первого.
+- Agreed task scope and final model roster.
+- B/A/S/R, exact prompts, V, signals, thresholds, seeds and tie rules.
+- Metrics and one primary contrast, S−A, for accuracy and total energy. Prespecify A−B and S−R as secondary comparisons.
+- Practical accuracy-loss tolerance, paired interval method and criterion for concluding that accuracy is preserved.
+- Treatment of multiple model-level conclusions, such as simultaneous intervals or a correction chosen before collection.
+- Question groups in uncertainty estimates. Repeats of a question do not provide additional independent questions.
+- Hardware measurement boundaries, warm-up, loading, repeats, block order and background conditions.
+- Policies for invalid replies, failures, retries, missing readings and configuration changes.
+- Full request schedule and completion criteria.
 
-**Предположение.** Система выполнит сравнение корректно. S может не превосходить R: тогда сигнал не показал полезного распределения проверок в этой репетиции; финал всё равно идёт по зафиксированному плану.
+Three final repeats are proposed if the pilot supports them. Document any pilot-based change before opening the held-out set. Do not add repeats after seeing results to obtain significance.
 
-**Что получаем.** Проверенный код, пример полного отчёта, зафиксированная стоимость каждого метода, список исправленных технических ошибок.
+A nonsignificant difference cannot establish preserved accuracy. To claim an acceptable loss, the lower bound of the planned S−A interval must exceed −δ. A wide interval leaves the result inconclusive. The available 490 items may give inadequate power for δ=2 percentage points. Assess this limitation in advance.
 
-**Когда закончено.** Нет незакрытых дефектов измерения, утечки эталонов или подсчёта затрат. Дальнейшая настройка по финальным данным запрещена.
+## 10. EXP-010 — independent evaluation on 490 questions
 
-## 9. Перед EXP-010 — фиксация финального протокола
+**Question (RQ1, RQ3, RQ4, RQ5).** Evaluate accuracy, repairs, damages, verification rate, time and energy for B/A/S/R on the selected models.
 
-Создать FINAL_EVALUATION_PROTOCOL.md и сохранить его версию в Git до чтения вопросов/ответов held-out. Документ должен содержать:
+**Design.** Open all 490 questions only after the protocol freeze. The proposed three models × four methods × three repeats give 36 full passes. Measure the complete path from question to final answer, including the baseline and signal. Offline rescoring of shared answers serves a different purpose from these end-to-end energy runs.
 
-- согласованный объём задач и окончательный список моделей;
-- B/A/S/R, точные промпты, V, сигналы, пороги, seeds и правила равенства;
-- метрики, один основной контраст S−A по точности и полной энергии; A−B и S−R как заранее объявленные дополнительные сравнения;
-- практический допуск потери точности, способ построения парных интервалов и правило вывода о сохранении качества;
-- обработку множественных выводов по моделям: например, заранее заданные одновременные интервалы или корректировка; точный способ выбрать до запуска;
-- групповую структуру вопросов при оценке неопределённости; повторы одного вопроса не считаются новыми независимыми вопросами;
-- аппаратные границы измерения, прогрев, загрузку, повторы, порядок блоков, фоновые условия;
-- политику невалидных ответов, сбоев, повторов, пропущенных показаний и изменения конфигурации;
-- полный план запросов и критерии завершения.
+Balance model and method order across blocks and randomize it in advance. Log full replies, intermediate decisions and time series. Specify reproducible loading and cache behaviour. A fresh message list does not guarantee a physical KV-cache reset. Keep CPU and GPU conditions distinct.
 
-Предлагаемый финальный объём — 3 повторения, если пилот подтверждает пригодность измерений; при необходимости изменить это число только до открытия held-out, с объяснением по измерительному пилоту. Нельзя увеличивать повторы после просмотра результата ради значимости.
+Pair results by question ID. Report any differences between baseline generations in separate end-to-end methods. Count repairs and damages against each method’s own initial answer.
 
-Сохранение точности не доказывается отсутствием значимого различия. Для утверждения о допустимой потере нижняя граница предусмотренного интервала S−A должна быть выше −δ. При широком интервале вывод — неопределённый. Число 490 задано имеющимся набором и не гарантирует достаточной мощности для δ=2 п.п.; оценить эту ограниченность заранее, не обещать успешную проверку неухудшения.
-
-## 10. EXP-010 — окончательная проверка на 490 вопросах
-
-**Что исследуем.** Независимо оценить B/A/S/R на выбранных моделях: точность, исправления, ухудшения, частоту проверки, время и энергию. RQ1, RQ3, RQ4, RQ5.
-
-**Как.** Только после фиксации протокола использовать все 490 отложенных вопросов. Три модели × четыре метода × три повторения — предлагаемые 36 полных прохождений. Для каждого метода измерять полный путь от вопроса до окончательного ответа, включая базовую генерацию и сигнал. Диагностический офлайн-пересчёт по общим ответам не заменяет эти энергетические прогоны.
-
-Порядок методов/моделей сбалансировать по блокам и заранее рандомизировать. Записывать полные ответы, межэтапные решения и временные ряды. Гарантировать воспроизводимую политику загрузки и кэша; новый список сообщений сам по себе не означает физический сброс KV-cache. Не объединять данные CPU и GPU как одинаковые условия.
-
-Для логического парного анализа использовать одинаковые ID вопросов; базовые генерации отдельных end-to-end методов могут различаться, что нужно отдельно показывать. Исправления/ухудшения считать относительно исходного ответа внутри соответствующего метода. Не подменять его другой сохранённой базой.
-
-**Бюджет запросов.** Пусть N=490, M=3, r=3, k=число вызовов V, u=дополнительные вызовы сигнала на вопрос, qS и qR — реальные доли запуска V. Общее число без прогревов и восстановления:
+**Call budget.** Let N=490, M=3, r=3, k be V’s call count, u be extra signal calls per item, and qS and qR be the observed fractions triggering V. Excluding warm-ups and recovery, the total is:
 
 N × M × r × [4 + u + k × (1 + qS + qR)].
 
-Это включает B:1, A:1+k, S:1+u+kqS, R:1+kqR. При k=2, u≤2 верхняя граница — 52 920 вызовов. Это не 52 920 независимых вопросов. Если сигнал встроен в генерацию, u=0, но его влияние на генерацию и время всё равно учитывается. Реальное число будет уточнено после выбора V и сигнала. Прогревы, сбои и дополнительные расходы учитываются отдельно.
+The per-item costs are B=1, A=1+k, S=1+u+kqS and R=1+kqR. With k=2 and u≤2, the upper bound is 52,920 calls on the same question set. For a signal embedded in generation, u=0, but its effect on generation and timing still counts. Refine the estimate after selecting V and the signal. Account for warm-ups, failures and overhead separately.
 
-**Предположения.** A может улучшать или ухудшать точность; S может уменьшать частоту проверки, но не обязательно общую энергию; эффект может различаться между моделями. Проверяем эти возможности, а не требуем положительного ответа.
+**Expectations.** A may raise or lower accuracy. S may reduce verification frequency without saving total energy. Effects may vary across models. Every outcome is informative.
 
-**Что получаем.** Для каждой модели: таблица методов, парные изменения и интервалы, исправления/ухудшения, invalid rate, частота проверки, Дж/вопрос, время/вопрос, полные затраты, графики «точность — энергия» и «точность — время». По сигналу — сравнение S и R. Все варианты и повторы включаются согласно протоколу, а не только удачные.
+**Outputs and completion.** For each model report a method table, paired changes and intervals, repairs, damages, invalid rate, verification rate, joules and time per question, total costs, and accuracy versus energy and time plots. Compare S with R. Include all planned variants and repeats. Complete every pass or identify technical failures and apply the prespecified policy. Do not retune and claim success on the same 490 questions.
 
-**Когда закончено.** Все запланированные прохождения выполнены либо технически незавершённые явно отмечены и обработаны по заранее установленной политике. После просмотра результатов метод не перенастраиваем для нового заявления об успехе на тех же 490 вопросах.
+## 11. EXP-011 — CO2e and final analysis
 
-## 11. EXP-011 — CO2e и итоговый анализ
+**Question.** What electricity-related emissions follow from the measurements, and what recommendations do the data support?
 
-**Что исследуем.** Как измеренные затраты переводятся в оценку выбросов от электричества и какие рекомендации поддерживаются данными.
+**Design.** Document the electricity carbon-intensity factor for the experiment’s place and period, with source and date. For E joules, kWh = E / 3,600,000. Grams CO2e = kWh × intensity in g CO2e/kWh. If measurement covers selected components, restrict the estimate to those components. A device life-cycle estimate requires different evidence.
 
-**Как.** Выбрать документированный коэффициент углеродоёмкости электричества для места и периода эксперимента, указать источник и дату. При энергии E в джоулях: кВт·ч = E / 3 600 000; CO2e в граммах = кВт·ч × коэффициент в г CO2e/кВт·ч. Если измерена только часть оборудования, оценка относится только к ней. Не выдавать её за полный жизненный цикл устройства.
+Synthesize results and limitations across the five research questions. Report energy advantages alongside accuracy. If the gain in correct answers is zero or negative, energy per additional correct answer cannot establish a benefit. Treat comparisons with publications using other tasks as discussion.
 
-Свести результаты и ограничения по пяти RQ. Энергетическое преимущество показывать вместе с точностью. При нулевом/отрицательном приросте правильных ответов не интерпретировать «энергию на дополнительный правильный ответ» как выигрыш. Сравнения с публикациями на других задачах — обсуждение, а не прямое экспериментальное превосходство.
+**Outputs and completion.** Deliver CO2e tables, final figures, answers to RQ1–RQ5, limitations, practical advice on when verification is justified and the results chapter. No further model calls are required. Trace each conclusion to a table or experiment, include negative and inconclusive findings and document methods and measurements sufficiently for reproduction.
 
-**Ожидаемый материал.** Таблицы CO2e, итоговые рисунки, ответы на RQ1–RQ5, ограничения, практические рекомендации «когда проверка оправдана» и глава результатов. Дополнительных модельных вызовов не требуется.
+## 12. Conditional extensions from the original proposal
 
-**Когда закончено.** Каждый вывод связан с конкретной таблицей/экспериментом, все отрицательные и неопределённые результаты отражены, сведения о методах и измерениях достаточны для воспроизведения.
+Add these branches before the final freeze if their commitments remain in the agreed scope. Each requires a separate decision to run.
 
-## 12. Условные ветки для сохранения исходных обещаний
-
-Эти ветки добавляются до финальной фиксации, если соответствующие обещания остаются в согласованной теме. Они не запускаются автоматически этим документом.
-
-| Ветка | Что и как исследовать | Предлагаемый ограниченный объём | Что получить |
+| Branch | Design | Proposed bounded scope | Outputs |
 |---|---|---|---|
-| EXT-Q: квантование | Одна и та же модель при двух уровнях квантования; одинаковые вопросы, промпты и методы B/A; записать offload и память | 100 фиксированных development-вопросов × 2 квантования × 2 метода × 3 повтора | Точность, энергия, время, память; различия без смешения с заменой модели |
-| EXT-P: сжатие промпта | Полная и одна заранее созданная сокращённая инструкция с тем же смыслом; стоимость генерации сокращения учесть, если оно выполняется онлайн | 100 development-вопросов × 2 инструкции × метод A × 3 повтора | Длина в токенах, точность, энергия, время; возможная потеря качества |
-| EXT-T: свободные ответы, reasoning и code | Отдельные фиксированные наборы; для фактов — рубрика и независимая оценка, для reasoning — заранее заданная проверка, для code — тесты в изолированной среде | Для каждого сохранённого типа задач: 50 development и 100 отдельных test-примеров, 3 модели, B/A/S, 3 повтора; источники и рубрики определить до сбора | Отдельные выводы по типам задач; A/B-результаты не подменяют эти измерения |
-| EXT-C: эффект самого разделения контекста | Сравнить review с сохранённой историей и review без неё, сохранив кандидата и прочие условия | 100 development-вопросов, два условия; финальное подтверждение отдельным заранее включённым контрастом | Оценка роли доступной истории; без неё не утверждать причинный эффект сброса контекста |
+| EXT-Q, quantization | Compare the same model at two quantization levels with identical questions, prompts and methods B/A. Record offload and memory. | 100 fixed development questions × 2 quantizations × 2 methods × 3 repeats | Accuracy, energy, time and memory, isolating quantization from model replacement |
+| EXT-P, prompt compression | Compare the full instruction with one prespecified shorter equivalent. Include compression cost if performed online. | 100 development questions × 2 instructions × method A × 3 repeats | Token length, accuracy, energy, time and possible quality loss |
+| EXT-T, free-form answers, reasoning and code | Use separate fixed sets. Use a rubric and independent assessment for factual answers, a prespecified check for reasoning and isolated tests for code. | Per retained task type: 50 development and 100 separate test examples, 3 models, B/A/S and 3 repeats. Choose sources and rubrics before collection. | Task-specific findings requiring measurements beyond binary A/B results |
+| EXT-C, context separation | Compare verification with and without conversation history, keeping candidate and other conditions fixed. | 100 development questions under two conditions, with independent confirmation through a separately prespecified final contrast | Estimate the role of available history before making causal claims about context reset |
 
-Разведочные EXT-Q/EXT-P на development не являются независимым подтверждением. Если их результаты становятся основными утверждениями диплома, соответствующие контрасты нужно включить в финальный протокол заранее и увеличить опубликованный бюджет. Ни один бюджет дополнительных веток не входит автоматически в основной расчёт 52 920.
+EXT-Q/EXT-P development work is exploratory. If it supports primary thesis claims, include the relevant contrasts prospectively in the final protocol and increase the published budget. The main 52,920-call budget excludes all extensions.
 
-## 13. Общие правила и формат результатов
+## 13. Common rules and result format
 
-Для каждого нового этапа сначала создать отдельный EXP-XXX.md: вопрос, сравнения, данные, конфигурация, бюджет, анализ и остановка. Затем raw/, processed/, figures/ и краткий README. Исходные архивы не перезаписывать. Программы и протоколы хранить в Git; results/ сейчас исключён из Git, поэтому отдельно обеспечить резервную копию результатов.
+Before each stage, create a separate EXP-XXX.md specifying question, comparisons, data, configuration, budget, analysis and stopping rule. Then provide raw/, processed/, figures/ and a short README. Preserve original archives. Track programs and protocols in Git. At the roadmap date results/ was excluded from Git, so results required separate backups.
 
-Повторять успешный запрос ради более удобного ответа нельзя. Невалидный результат сохраняется. При ошибке связи останавливать этап и применять заранее описанную политику восстановления; учитывать потраченные ресурсы. При дефекте кода сохранять исходный запуск, документировать поправку и явно обозначать исправленный запуск. Прогревы не превращаются в скрытые дополнительные эксперименты.
+Retain invalid responses. Never repeat a successful request to obtain a more convenient answer. On communication failure, pause the stage, follow the prespecified recovery policy and count resources consumed. For a code defect, retain the original run, document the correction and label the corrected run. Keep warm-ups separate from experiments.
 
-После EXP-005 код v1 не менять так, чтобы сломать сравнимость его архивов: для последующих возможностей использовать новую версию с явными зависимостями. План не требует переписывать уже завершённые эксперименты.
+Preserve compatibility with v1 archives after EXP-005. Implement later capabilities in a new version with explicit dependencies. Completed experiments do not require rewriting.
 
-## 14. Конечная точка
+## 14. Completion criteria
 
-Экспериментальная часть завершена, когда выполнены EXP-005–011 в согласованном объёме, рассмотрены все запланированные модели и методы, получены пригодные измерения ресурсов, завершена независимая оценка и написаны ответы на RQ. Если измерения или адаптивная политика не дали ожидаемого эффекта, это отражается в выводах; не открывается бесконечная серия новых попыток.
+Experimental work is complete when EXP-005 through EXP-011 cover the agreed scope, all planned models and methods have been considered, usable resource measurements and independent evaluation are complete, and the research questions have written answers. Report unsuccessful measurement or adaptive-policy outcomes without starting an open-ended series of retries.
 
-Завершение диплома после этого: согласовать обновлённые формулировки с исходной заявкой и Literature Review, оформить методы/результаты/ограничения, проверить таблицы и ссылки, подготовить итоговый отчёт научруку и материалы защиты. Это документальная работа, а не основание добавлять модельные прогоны.
+To complete the thesis, reconcile the revised wording with the original proposal and literature review, write up methods, results and limitations, check tables and references, and prepare the final supervisor report and defence materials. These are writing tasks and require no additional model runs.

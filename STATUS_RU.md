@@ -1,27 +1,27 @@
-# CCR-Lite · 3 декабря 2026 года
+# CCR-Lite project status as of 3 December 2026
 
-Основная папка проекта — `ccr-lite`. В ней находятся код, приложение, отчёты и архивы экспериментов. Для запуска демо и воспроизведения результатов см. [README](README.md). Новые файлы в `results/` добавляются в Git после проверки. Закрытая выборка и полный исходный CSV остаются локальными.
+The main project directory, `ccr-lite`, contains the code, application, reports and experiment archives. The [README](README.md) explains how to run the demo and reproduce the results. New files under `results/` enter Git after review. The held-out set and full source CSV remain local.
 
-- 26 ноября. Сравнение пяти вариантов на Qwen завершено. Двойная проверка дала 210/300 против 196/300 у базы. P(True) дал 204/300. [Отчёт №005](reports/Progress_Report_005_EXP006.pdf).
-- 2 декабря. На Llama двойная проверка дала 210/300 против 181/300. Исправлены 43 ошибки, испорчены 14 верных ответов. [Отчёт №006](reports/Progress_Report_006_Llama_Transfer.pdf).
-- Далее по T3.1 предусмотрена третья модель. Для независимой оценки на 490 вопросах нужен отдельный протокол.
+- **26 November.** The five-way Qwen comparison was completed. The two-check rule scored 210/300 against a baseline of 196/300. P(True) scored 204/300. [Report 005](reports/Progress_Report_005_EXP006.pdf)
+- **2 December.** On Llama, the two-check rule scored 210/300 against a baseline of 181/300. It repaired 43 errors and damaged 14 correct answers. [Report 006](reports/Progress_Report_006_Llama_Transfer.pdf)
+- At this date, T3.1 next called for a third model. Independent evaluation on 490 questions requires a separate protocol.
 
-## Состояние на 22 ноября 2026 года
+## Status as of 22 November 2026
 
-| Пункт | Состояние и проверяемый результат |
+| Item | Status and evidence |
 |---|---|
-| T1.1 | Во всех 100 парах одинаковые тексты, назначения A/B и сообщения. Исходные ответы различаются у №9, 11, 37, 53 и 75. Режимы вывода, ядро и распределение памяти различались одновременно. Архивы не позволяют выделить единственную причину. |
-| T1.2 | Явный num_gpu=99, проверка полной загрузки весов в VRAM и контекста 4096. При повторе 100 запросов различались №11 и №37. Настройка удержания системных обновлений подготовлена для владельца. |
-| T1.3 | На машине счётчик CPU доступен только владельцу root. Готовы команды управления правами и пятиминутный сборщик ≥1 Гц. Настройка системы, пилот CPU+GPU и измерения в джоулях ожидают владельца. |
-| T1.4 | EXP-005, 300 вопросов. 23 исправления, 8 ухудшений, +5,00 п.п., точность изменений 74,2%. Исторический пересчёт на 100 вопросах дал 8, 2, +6,00 п.п. и 80,0% при другом правиле. |
-| T1.5 | Локальный репозиторий для hollydays-git/CCR-Lite с тегами report-003 и report-004, проверками и инструкциями. Публикация требует входа владельца. Логин преподавателя для приглашения пока неизвестен. |
-| T2.1–T2.2 | Протокол записан до пересчёта и сбора. Получены 1 200 проверок исходных 300 кандидатов с одним отдельным прогревом. Лучший из четырёх вариантов — старая инструкция с двумя согласованными проверками, 210/300 (+4,67 п.п.). Нейтральная двойная проверка — 195/300 (−0,33 п.п.). |
-| T2.3 | Измерены обе подсказки о неуверенности. Расхождение O/S сработало на 51/300. Итог 200/300 для обеих политик. Контроль выбрал случайно 51 вопрос при той же частоте проверок. |
-| T2.4 | P(True) технически доступен для 40/40 вариантов ответов на 20 вопросах. Поправка на 560 дополнительных вызовов и один прогрев оставлена на согласование по решению автора. |
-| T2.5 | Подготовлена одностраничная записка. GO среди четырёх конфигураций. Для старого промпта с двумя проверками зафиксированы конфигурация и контрольные суммы. Общий выбор с участием пятой конфигурации открыт. |
-| T3.1–T3.3 | Перенос на Llama 3.2 3B и третье семейство, каскад Qwen 1.5B → 3B, энергетические блоки с вычитанием простоя ждут финального выбора и готовых измерений. По умолчанию третья модель — Gemma 2 2B из разрешённых вариантов. |
-| T3.4 | Для 12 отмеченных вопросов готовы две отдельные слепые формы и расчёт κ. Нужны два независимых человека. |
-| T3.5–T3.6 | Протокол EXP-010 и его тег ещё предстоят. Файл финальных 490 вопросов в этой работе не открывался. |
-| Демонстрация | Автономная страница на 300 вопросах, запись экрана 2:06, приложение Streamlit с текущими и архивными ответами. Архив, расчёты и вызовы к модели проверены. Запуск самого Streamlit не проверен: загрузка зависимостей прервалась. Проверку за 30 минут на новой машине и приёмку на встрече проводит преподаватель. |
+| T1.1 | All 100 pairs had identical question text, A/B assignments and messages. Baseline answers differed for items 9, 11, 37, 53 and 75. Inference settings, kernel and memory placement changed together, so the archives cannot isolate a single cause. |
+| T1.2 | The configuration explicitly sets `num_gpu=99` and checks full VRAM residency and a context length of 4096. Repeating 100 requests produced different answers on items 11 and 37. Instructions for holding system updates are ready for the machine owner. |
+| T1.3 | Only root can read the CPU energy counter. Commands to manage access and a five-minute collector sampling at ≥1 Hz are ready. System configuration, the CPU+GPU pilot and measurements in joules await the owner. |
+| T1.4 | On 300 questions, EXP-005 repaired 23 errors and damaged 8 correct answers, gaining 5.00 percentage points with 74.2% change precision. A historical reanalysis of 100 questions under a different rule gave 8 repairs, 2 damages, +6.00 points and 80.0% precision. |
+| T1.5 | The local repository for hollydays-git/CCR-Lite has the report-003 and report-004 tags, checks and instructions. Publication requires the owner to sign in. The supervisor’s username for the invitation is unknown. |
+| T2.1–T2.2 | The protocol preceded reanalysis and collection. The 300 original candidates received 1,200 verifier calls, plus one separate warm-up. Of four configurations, the legacy instruction with two agreeing checks scored highest at 210/300 (+4.67 points). The neutral two-check rule scored 195/300 (−0.33 points). |
+| T2.3 | Both uncertainty signals were measured. Original/swapped (O/S) disagreement triggered on 51/300 questions. Both policies scored 200/300. The rate-matched control randomly selected 51 questions. |
+| T2.4 | P(True) was technically available for 40/40 answer options on 20 questions. The author left the amendment for 560 further calls and one warm-up pending approval. |
+| T2.5 | A one-page memo recorded a GO decision among four configurations. The legacy two-check configuration and its checksums were frozen. Selection including the fifth configuration remained open. |
+| T3.1–T3.3 | Transfer to Llama 3.2 3B and a third family, the Qwen 1.5B → 3B cascade and idle-subtracted energy blocks await final selection and measurement readiness. Gemma 2 2B is the default third model among the permitted options. |
+| T3.4 | Two separate blinded forms and the κ calculation are ready for 12 flagged questions. Two independent raters are needed. |
+| T3.5–T3.6 | The EXP-010 protocol and its tag are pending. The final 490-question file remained unopened throughout this work. |
+| Demo | A standalone page covers 300 questions, a screen recording lasts 2:06, and the Streamlit app supports live and archived answers. The archive, calculations and model calls were checked. An interrupted dependency download prevented verification of Streamlit startup. The supervisor will conduct the 30-minute fresh-machine check and review the demo at the meeting. |
 
-Актуальный научный результат — в reports/EXP-006_Development_Decision.pdf. Исторические планы до 22 ноября читать с учётом этого задания. Критерий GO — одновременно минимум +3 п.п. на 300 вопросах и строго более 60% точности изменений. В независимую оценку переходить по отдельному протоколу после решения по пятому варианту.
+The decision at this date is recorded in [the EXP-006 development memo](reports/EXP-006_Development_Decision.pdf). Read plans predating 22 November in light of this assignment. GO requires both a gain of at least 3 percentage points on 300 questions and change precision strictly above 60%. Independent evaluation requires a separate protocol after the decision on the fifth configuration.
