@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 import time
 import run_development_v1 as archive
+from .lazy_gate import lazy_gate
 from .method import decide, make_trial
 
 ROSTER={"Qwen2.5 3B":("qwen2.5:3b-instruct",),"Llama 3.2 3B":("llama3.2:3b-instruct-q4_K_M","llama3.2:3b"),
@@ -93,7 +94,7 @@ def model_for(client, name):
             return m["name"]
     raise ValueError("The selected Q4_K_M model is not installed.")
 
-def live(client,q,model,bias=False):
+def live(client,q,model,bias=False, *, lazy=False):
     def invoke(family,layout,candidate=None):
         trial=make_trial(q,family,layout,candidate)
         body=trial["request"];body["model"]=model
@@ -101,9 +102,19 @@ def live(client,q,model,bias=False):
         return dict(request=body,raw=raw,parsed=archive.decode_response(trial,raw),seconds=elapsed,source="live")
     result={"baseline":invoke("baseline","O")}
     v=result["baseline"]["parsed"]
+    if lazy and not v["valid"]:
+        return result
     if not v["valid"]:raise ValueError("Invalid baseline; no verifier can run")
     base=v["answer_canonical"]
-    if bias:
+    if lazy:
+        result["O"] = invoke("legacy", "O", base)
+
+        def swapped():
+            result["S"] = invoke("legacy", "S", base)
+            return result["S"]["parsed"]
+
+        lazy_gate(base, result["O"]["parsed"], swapped)
+    elif bias:
         for cell in archive.LAYOUTS:result[cell]=invoke("legacy",cell,base)
     else:
         result["O"]=invoke("legacy","O",base)

@@ -95,3 +95,11 @@ The Llama run and Report 006 entered Git in the same commit. The two tags point 
 ## Limits and AI assistance
 
 Development selection is exploratory. Paired improvements here do not establish a held-out improvement, a causal effect of the GPU or energy savings. Two of 100 identical pinned baseline requests gave different answers across repeats. Transfer to the third family remains open. Energy, human ratings and the final evaluation remain pending. AI tools assisted with code, analysis, drafting and demo preparation. Scores are computed from retained model responses against the fixed binary references; human review and supervisory acceptance are distinct.
+
+### Live lazy O/S gate
+
+Run `PYTHONPATH=src python analysis/run_lazy.py` from the repository root with Ollama running.
+Use `--model "Llama 3.2 3B"` to select Llama or `--id` to select a development question.
+The JSON output lists the actual calls. An invalid baseline stops immediately. A valid baseline
+triggers the original-layout check. The swapped-layout check runs only when the first check
+coherently supports changing the answer. X and Y identify the first and second original options.
