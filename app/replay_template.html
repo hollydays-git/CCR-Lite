@@ -3,24 +3,193 @@
 *{box-sizing:border-box}body{margin:0;color:#192c30;background:#f5f5ef;font:16px/1.5 "Inter",Arial,sans-serif}
 main{max-width:1120px;margin:auto;padding:28px 40px 60px}header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #c8d1c9;padding-bottom:16px}strong{font-weight:650}
 header b{font-size:21px}small,.muted{color:#4c6261}.material{color:#125d57;font-weight:bold}.row{display:flex;flex-wrap:wrap;gap:14px;align-items:end}.row label{display:grid;gap:4px;font-size:13px;font-weight:bold}select,button{font:inherit;border-radius:5px;border:1px solid #8da5a1;background:white;color:#192c30;padding:8px 11px}button{cursor:pointer}button.active{background:#17665a;color:white}h1{font:normal clamp(25px,3.2vw,40px)/1.1 Georgia,serif;margin:22px 0 14px}h2{font:normal 24px Georgia,serif;margin:20px 0 12px}.option,.stat{background:white;border:1px solid #d2dbd5;border-radius:6px;padding:12px 15px;flex:1;min-width:190px}.option b{color:#17665a;margin-right:10px}.stat strong{font-size:24px;display:block}.stat small{font-size:13px}nav{display:flex;gap:8px;margin:20px 0 8px}.row.controls{margin-top:18px}table{width:100%;border-collapse:collapse;background:white}td,th{padding:9px 12px;border-bottom:1px solid #d9dfda;text-align:left}th{color:#49615b;font-size:13px}details{border:1px solid #d1dcd4;background:white;border-radius:5px;padding:9px 12px;margin:6px 0}summary{cursor:pointer}pre{font:13px/1.4 monospace;white-space:pre-wrap;overflow-wrap:anywhere}footer{margin-top:18px;font-size:13px;color:#4c6261}.only{display:none}@media(max-width:650px){main{padding:17px}.option,.stat{min-width:130px}.row{gap:6px}td,th{padding:5px}}
-</style><main><header><b>CCR-Lite</b><div class="material">Offline replay · Qwen2.5 3B</div></header>
-<div class="row controls"><label>Demonstration case<select id="example"></select></label><label>Development question<select id="question"></select></label></div>
-<h1 id="stem"></h1><div class="row"><div class="option"><b>A</b><span id="x"></span></div><div class="option"><b>B</b><span id="y"></span></div></div>
-<h2>Gate decision</h2><div class="row" id="metrics"></div><p id="caption" class="muted"></p>
-<nav><button data-view="trace">Decision trace</button><button data-view="bias">Label and position bias</button><button data-view="batch">Batch comparison</button></nav><section id="panel"></section>
-<footer>300 development questions · EXP-004 neutral O and EXP-005 legacy layouts · Historical final-choice agreement rule · Energy unmeasured</footer></main>
+nav{flex-wrap:wrap}#panel{overflow-x:auto}.row label{min-width:0}select{max-width:100%}td,th{vertical-align:top}input{font:inherit;width:5em;padding:5px}#panel table{margin-top:12px}
+@media(max-width:650px){.controls label{width:100%}nav button{font-size:14px}table{font-size:14px}header{gap:10px}header .material{text-align:right;font-size:13px}}
+</style>
+<main>
+<header><b>CCR-Lite</b><div class="material" id="source"></div></header>
+<div class="row controls">
+  <label>Model<select id="model"></select></label>
+  <label>Demonstration case<select id="example"></select></label>
+  <label>Development question<select id="question"></select></label>
+</div>
+<h1 id="stem"></h1>
+<div class="row">
+  <div class="option"><b>A</b><span id="x"></span></div>
+  <div class="option"><b>B</b><span id="y"></span></div>
+</div>
+<h2>Gate decision</h2>
+<div class="row" id="metrics"></div>
+<p id="caption" class="muted"></p>
+<nav>
+  <button data-view="trace">Decision trace</button>
+  <button data-view="bias">Label and position bias</button>
+  <button data-view="batch">Batch comparison</button>
+</nav>
+<section id="panel"></section>
+<footer>300 development questions per model · Legacy O/S checks with verdict coherence · Energy unmeasured</footer>
+</main>
 <script>
-const db=/*__ARCHIVE__*/;const el=id=>document.getElementById(id);const append=(p,t,v)=>{const n=document.createElement(t);n.textContent=v;p.append(n);return n};
-const opt=(p,text,id)=>{const o=append(p,"option",text);o.value=id};const all=Object.keys(db.cases);let view="trace";
-Object.entries(db.examples).forEach(([k,v])=>opt(el("example"),k,v));opt(el("example"),"Browse all questions","");all.forEach(id=>opt(el("question"),id,id));
-function table(p,heads,rows){const t=append(p,"table","");let r=append(t,"tr","");heads.forEach(h=>append(r,"th",h));rows.forEach(row=>{r=append(t,"tr","");row.forEach(v=>append(r,"td",v))})}
-function draw(){const q=db.cases[el("question").value];el("stem").textContent=q.stem;el("x").textContent=q.opts.X;el("y").textContent=q.opts.Y;
-const ds=Object.entries(q.decisions);const [method,[answer,why]]=ds[ds.length-1];const lbl=answer==="X"?"A":"B";const trace=["baseline","O","N+","S"];
-const stats=el("metrics");stats.replaceChildren();[["Final choice",lbl],["Gate decision",why],["Reference",q.ref+" · "+(lbl===q.ref?"correct":"incorrect")],["Recorded call time",trace.reduce((s,k)=>s+q.records[k].seconds,0).toFixed(2)+" s"]].forEach(([k,v])=>{let d=append(stats,"div","");d.className="stat";append(d,"small",k);append(d,"strong",v)});
-el("caption").textContent="Selected answer: "+q.opts[answer]+". The gate compares the meanings selected in O and S.";
-document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("active",b.dataset.view===view));const p=el("panel");p.replaceChildren();
-if(view==="trace"){for(const [k,name] of [["baseline","Baseline"],["O","Legacy verifier · original"],["N+","Neutral verifier · original"],["S","Legacy verifier · swapped"]]){const r=q.records[k],v=r.parsed;const d=append(p,"details","");append(d,"summary",name+"  ·  "+v.answer_displayed+"  ·  "+r.seconds.toFixed(3)+" s");append(d,"small",r.source);for(const [h,z] of [["Exact request",r.request],["Raw response",r.content],["Parsed choice",v]]){append(d,"h3",h);append(d,"pre",JSON.stringify(z,null,2))}}}
-if(view==="bias"){table(p,["Layout","First option","Second option","Chosen label","Chosen text"],Object.entries(db.layouts).map(([l,seq])=>[l,...seq.map(([label,m])=>label+") "+q.opts[m]),q.records[l].parsed.answer_displayed,q.opts[q.records[l].parsed.answer_canonical]]))}
-if(view==="batch"){const wrap=append(p,"label","Development questions  ");const n=append(wrap,"input","");n.type="number";n.min=1;n.max=300;n.value=20;const output=append(p,"div","");function batch(){let count=Math.max(1,Math.min(300,Number(n.value)||1));const tally={};for(const i of all.slice(0,count)){const c=db.cases[i],ref=c.ref==="A"?"X":"Y",base=c.decisions.Baseline[0];Object.entries(c.decisions).forEach(([name,[a]])=>{const r=tally[name]||[0,0,0,0];r[0]+=a===ref;r[1]+=base!==ref&&a===ref;r[2]+=base===ref&&a!==ref;r[3]+=a==="Y";tally[name]=r})}output.replaceChildren();table(output,["Method","Accuracy","Repairs","Damages","Final B"],Object.entries(tally).map(([k,r])=>[k,(100*r[0]/count).toFixed(1)+"%",r[1],r[2],(100*r[3]/count).toFixed(1)+"%"]))}n.oninput=batch;batch()}}
-el("example").onchange=()=>{if(el("example").value)el("question").value=el("example").value;draw()};el("question").onchange=()=>{el("example").value="";draw()};document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{view=b.dataset.view;draw()});el("question").value=el("example").value;draw();
-</script></html>
+const db = /*__ARCHIVE__*/;
+const el = id => document.getElementById(id);
+const ids = Object.keys(db.questions);
+const buttons = document.querySelectorAll("nav button");
+const model = el("model"), example = el("example"), question = el("question");
+const panel = el("panel");
+let view = "trace";
+let count = ids.length;
+
+function append(parent, tag, text = "") {
+  const node = document.createElement(tag);
+  node.textContent = text;
+  parent.append(node);
+  return node;
+}
+
+function table(parent, headers, rows) {
+  const grid = append(parent, "table");
+  const head = append(grid, "tr");
+  for (const title of headers) append(head, "th", title);
+  for (const values of rows) {
+    const row = append(grid, "tr");
+    for (const value of values) append(row, "td", value);
+  }
+}
+
+function label(key) {
+  return {X: "A", Y: "B"}[key] ?? "Invalid";
+}
+
+function trace(item, records) {
+  const titles = {baseline: "Baseline", O: "Original order", S: "Swapped order"};
+  for (const [key, call] of Object.entries(records)) {
+    const parsed = call.parsed;
+    const details = append(panel, "details");
+    const chosen = parsed.answer_displayed ?? "Invalid";
+    const text = item.opts[parsed.answer_canonical] ?? call.content.message.content;
+    append(details, "summary", titles[key] + " · " + chosen + " · " + text + " · " + call.seconds.toFixed(3) + " s");
+    append(details, "small", call.source);
+    for (const [title, data] of [["Exact request", call.request], ["Raw response", call.content], ["Parsed choice", parsed]]) {
+      append(details, "h3", title);
+      append(details, "pre", JSON.stringify(data, null, 2));
+    }
+  }
+}
+
+function layouts(item, records) {
+  if (!records.O) {
+    append(panel, "p", db.reasons.invalid_baseline);
+    return;
+  }
+  const rows = Object.entries(db.layouts).map(([key, layout]) => {
+    const parsed = records[key].parsed;
+    const options = layout.map(([letter, answer]) => letter + ") " + item.opts[answer]);
+    return [key, ...options, parsed.answer_displayed ?? "Invalid", item.opts[parsed.answer_canonical] ?? "Invalid"];
+  });
+  table(panel, ["Layout", "First option", "Second option", "Chosen label", "Chosen text"], rows);
+}
+
+function comparison() {
+  const wrapper = append(panel, "label", "Development questions  ");
+  const input = append(wrapper, "input");
+  input.type = "number";
+  input.min = 1;
+  input.max = ids.length;
+  input.value = count;
+  append(panel, "p", "Both models use the same questions in ID order. Invalid baselines count as incorrect. Final B uses all questions.");
+  const output = append(panel, "div");
+  function update() {
+    output.replaceChildren();
+    if (!input.value || !input.validity.valid) {
+      append(output, "p", "Choose a whole number from 1 to " + ids.length + ".");
+      return;
+    }
+    count = input.valueAsNumber;
+    const rows = [];
+    for (const [name, archive] of Object.entries(db.models)) {
+      const tally = new Map();
+      for (const id of ids.slice(0, count)) {
+        const answers = archive.cases[id].decisions;
+        const ref = db.questions[id].ref;
+        const before = label(answers.Baseline[0]) === ref;
+        for (const [method, [choice]] of Object.entries(answers)) {
+          const totals = tally.get(method) ?? {correct: 0, repairs: 0, damages: 0, b: 0};
+          const after = label(choice) === ref;
+          totals.correct += Number(after);
+          totals.repairs += Number(!before && after);
+          totals.damages += Number(before && !after);
+          totals.b += Number(choice === "Y");
+          tally.set(method, totals);
+        }
+      }
+      for (const [method, totals] of tally) {
+        const gain = 100 * (totals.repairs - totals.damages) / count;
+        rows.push([name, method, totals.correct + "/" + count, (100 * totals.correct / count).toFixed(1) + "%",
+                   (gain > 0 ? "+" : "") + gain.toFixed(2), totals.repairs, totals.damages, (100 * totals.b / count).toFixed(1) + "%"]);
+      }
+    }
+    table(output, ["Model", "Method", "Correct", "Accuracy", "Gain (pp)", "Repairs", "Damages", "Final B"], rows);
+  }
+  input.oninput = update;
+  update();
+}
+
+function draw() {
+  const archive = db.models[model.value];
+  const item = db.questions[question.value];
+  const {decisions, records} = archive.cases[question.value];
+  const [answer, reason] = decisions[db.selected];
+  el("source").textContent = "Offline replay · " + archive.source;
+  el("stem").textContent = item.stem;
+  el("x").textContent = item.opts.X;
+  el("y").textContent = item.opts.Y;
+  const calls = Object.values(records);
+  const seconds = calls.reduce((sum, call) => sum + call.seconds, 0);
+  const result = label(answer) === item.ref ? "correct" : "incorrect";
+  const stats = el("metrics");
+  stats.replaceChildren();
+  for (const [title, value] of [
+    ["Baseline", label(decisions.Baseline[0])], ["Final choice", label(answer)],
+    ["Reference", item.ref + " · " + result], [calls.length + " recorded calls", seconds.toFixed(2) + " s"]
+  ]) {
+    const block = append(stats, "div");
+    block.className = "stat";
+    append(block, "small", title);
+    append(block, "strong", value);
+  }
+  el("caption").textContent = db.reasons[reason] + " " + (item.opts[answer] ?? "");
+  for (const button of buttons) {
+    button.classList.toggle("active", button.dataset.view === view);
+    button.setAttribute("aria-pressed", String(button.dataset.view === view));
+  }
+  panel.replaceChildren();
+  if (view === "trace") trace(item, records);
+  if (view === "bias") layouts(item, records);
+  if (view === "batch") comparison();
+}
+
+function switchModel() {
+  const current = question.value;
+  example.replaceChildren();
+  for (const [title, id] of Object.entries(db.models[model.value].examples)) {
+    example.add(new Option(title, id));
+  }
+  example.add(new Option("Browse all questions", ""));
+  if (current) example.value = "";
+  else question.value = example.value;
+  draw();
+}
+
+for (const name of Object.keys(db.models)) model.add(new Option(name, name));
+for (const id of ids) question.add(new Option(id, id));
+question.selectedIndex = -1;
+model.onchange = switchModel;
+example.onchange = () => {
+  if (example.value) question.value = example.value;
+  draw();
+};
+question.onchange = () => { example.value = ""; draw(); };
+for (const button of buttons) button.onclick = () => { view = button.dataset.view; draw(); };
+switchModel();
+</script>
+</html>

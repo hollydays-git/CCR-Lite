@@ -1,5 +1,4 @@
 """A local interface to archived calls and live methods; references are used only after decisions."""
-from collections import defaultdict
 from functools import lru_cache
 import json
 from pathlib import Path
@@ -14,15 +13,77 @@ def questions(root):
     if archive.sha(p)!=archive.DATA_SHA:raise ValueError("Unexpected development data")
     return {q["id"]:q for q in archive.read_json(p)}
 
+QWEN = "Qwen2.5 3B"
+LLAMA = "Llama 3.2 3B"
+ARCHIVES = {QWEN: "exp_006/verifiers_01", LLAMA: "t3_1_llama/run_001"}
+SELECTED = "Legacy · O/S (selected method)"
+GATE_REASONS = {
+    "accepted": "Both checks support the alternative. The gate changed the answer.",
+    "unchanged": "Both checks support the original answer.",
+    "incoherent": "A verdict conflicts with its choice. The gate kept the original answer.",
+    "disagreement": "The checks selected different answers. The gate kept the original answer.",
+    "invalid": "A check was invalid. The gate kept the original answer.",
+    "invalid_baseline": "The first reply was not a single A or B. Both checks were skipped and the question counts as incorrect.",
+}
+
+
+def qwen_baselines(root, cells):
+    source = "base_dev_v1/dev_v1_002"
+    plan, _, logs = archive.completed_records(root / "results" / source, "base")
+    for trial, log in zip(plan, logs, strict=True):
+        if trial["kind"] == "scored":
+            cells[trial["id"]]["baseline"] = dict(
+                request=trial["request"], raw=log["raw_response_text"],
+                parsed=log["validation"], seconds=log["elapsed_seconds"], source=source,
+            )
+
+
 @lru_cache(maxsize=2)
-def replay(root):
-    cells=defaultdict(dict)
-    for path,stage in [("base_dev_v1/dev_v1_002","base"),("exp_004/dev_v1_002","exp004"),("exp_005/dev_v1_002_kernel43","exp005")]:
-        plan,meta,logs=archive.completed_records(Path(root)/"results"/path,stage)
-        for t,r in zip(plan,logs,strict=True):
-            if t["kind"]!="scored" or (stage=="exp004" and t["condition"]!="N+"):continue
-            cells[t["id"]][t["condition"]]=dict(request=t["request"],raw=r["raw_response_text"],parsed=r["validation"],seconds=r["elapsed_seconds"],source=path)
+def replay(root, name=QWEN):
+    """Reconstruct the selected method from sealed development calls only."""
+    root = Path(root)
+    qs = questions(root)
+    cells = {qid: {} for qid in qs}
+    source = ARCHIVES[name]
+    folder = root / "results" / source
+    seal = archive.read_json(folder / "completed.json")
+    log = folder / "calls.jsonl"
+    if name == QWEN:
+        qwen_baselines(root, cells)
+        digest, count = seal["log_sha256"], seal["records"]
+    else:
+        digest, count = seal["hashes"]["calls.jsonl"], seal["scored"]
+    archive.require(archive.sha(log) == digest, "Changed replay log: " + source)
+    events = archive.load_events(log)
+    archive.require(len(events) == 2 * (count + 1), "Incomplete archive")
+    for start, reply in zip(events[::2], events[1::2], strict=True):
+        archive.require(start["event"] == "start" and reply["event"] == "received", "Invalid call pair")
+        if start.get("stage") == "warmup":
+            continue
+        keys = ("id", "family", "layout") if name == QWEN else ("id", "stage")
+        archive.require(all(start[k] == reply[k] for k in keys), "Mismatched call identity")
+        if name == QWEN and start["family"] != "legacy":
+            continue
+        qid = start["id"]
+        stage = start["layout"] if name == QWEN else start["stage"]
+        records = cells[qid]
+        archive.require(stage in ("baseline", "O", "S") and stage not in records, "Unexpected replay stage")
+        if stage == "baseline":
+            trial = make_trial(qs[qid])
+        else:
+            candidate = records["baseline"]["parsed"]["answer_canonical"]
+            trial = make_trial(qs[qid], "legacy", stage, candidate)
+        trial["request"]["model"] = ROSTER[name][0]
+        archive.require(trial["request"] == start["request"], "Unexpected request: " + qid)
+        parsed = archive.decode_response(trial, reply["raw"])
+        archive.require(parsed == reply["parsed"], "Invalid archived validation: " + qid)
+        records[stage] = dict(request=start["request"], raw=reply["raw"], parsed=parsed,
+                              seconds=reply["elapsed"], source=source)
+    for qid, records in cells.items():
+        expected = {"baseline", "O", "S"} if records["baseline"]["parsed"]["valid"] else {"baseline"}
+        archive.require(set(records) == expected, "Missing or unexpected verifier: " + qid)
     return cells
+
 
 def model_for(client, name):
     models=client.metadata("/api/tags")["models"]
@@ -52,24 +113,40 @@ def live(client,q,model,bias=False):
     return result
 
 def decisions(records):
-    baseline=records["baseline"]["parsed"]["answer_canonical"]
-    checks=lambda *keys:[records[k]["parsed"] for k in keys]
-    out={"Baseline":(baseline,"initial"),"Legacy · O":decide(baseline,checks("O"))}
-    if "N+" in records:out["Neutral · O"]=decide(baseline,checks("N+"))
-    if "NS" in records:out["Neutral · O/S"]=decide(baseline,checks("N+","NS"))
-    if "S" in records:
-        archived=records["S"]["source"]!="live"
-        label="Legacy · O/S (archive rule)" if archived else "Legacy · O/S (selected method)"
-        out[label]=decide(baseline,checks("O","S"),require_coherence=not archived)
-    return out
+    first = records["baseline"]["parsed"]
+    if not first["valid"]:
+        return {"Baseline": (None, "invalid_baseline"), "Legacy · O": (None, "invalid_baseline"),
+                SELECTED: (None, "invalid_baseline")}
+    baseline = first["answer_canonical"]
 
-def examples(data,qs):
-    found={}
-    for i in sorted(data):
-        r=data[i];base=r["baseline"]["parsed"]["answer_canonical"];single=r["O"]["parsed"];chosen=single.get("answer_canonical")
-        ref={"A":"X","B":"Y"}[qs[i]["reference"]];final=decisions(r)["Legacy · O/S (archive rule)"][0]
-        if base==ref and chosen!=base and single.get("answer_displayed")=="B":
-            found.setdefault("Correct answer changed to B",i)
-            if final==base and i not in found.values():found.setdefault("Gate prevents damage",i)
-        if final==ref!=base:found.setdefault("Gate repairs an error",i)
-    return found
+    def check(*keys):
+        return decide(baseline, [records[key]["parsed"] for key in keys])
+
+    answers = {"Baseline": (baseline, "initial"), "Legacy · O": check("O")}
+    if "N+" in records:
+        answers["Neutral · O"] = check("N+")
+    if "NS" in records:
+        answers["Neutral · O/S"] = check("N+", "NS")
+    if "S" in records:
+        answers[SELECTED] = check("O", "S")
+    return answers
+
+
+def examples(data, qs):
+    """Pick illustrative IDs after scoring, independently for each model."""
+    found = {}
+    for qid in sorted(data):
+        answers = decisions(data[qid])
+        base = answers["Baseline"][0]
+        final = answers[SELECTED][0]
+        ref = {"A": "X", "B": "Y"}[qs[qid]["reference"]]
+        if base is None:
+            found.setdefault("Invalid baseline", qid)
+        elif base == ref and final != ref:
+            found.setdefault("Gate damages an answer", qid)
+        elif base != ref and final == ref:
+            found.setdefault("Gate repairs an error", qid)
+        elif base == final == ref and answers["Legacy · O"][0] != ref:
+            found.setdefault("Gate prevents damage", qid)
+    order = ("Gate prevents damage", "Gate repairs an error", "Gate damages an answer", "Invalid baseline")
+    return {title: found[title] for title in order if title in found}

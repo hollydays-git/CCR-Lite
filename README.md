@@ -24,7 +24,7 @@ make reproduce-exp004 reproduce-exp005
 make demo
 ```
 
-Open http://127.0.0.1:8501. You can also open [the self-contained replay](app/offline/index.html) in a browser straight from the downloaded repository. It contains 300 archived cases. The reproduction targets revalidate sealed raw responses, rebuild all 1,200 rows per experiment and check both tables and numeric summaries against their archived versions. Output goes into reproduced/. CI runs these checks offline on push and pull requests.
+Open http://127.0.0.1:8501. You can also open [the self-contained replay](app/offline/index.html) in a browser straight from the downloaded repository. Choose Qwen or Llama to inspect all 300 development questions for each model. The reproduction targets revalidate sealed raw responses, rebuild all 1,200 rows per experiment and check both tables and numeric summaries against their archived versions. Output goes into reproduced/. CI runs these checks offline on push and pull requests.
 
 ### Local model
 
@@ -48,11 +48,9 @@ python3 -m venv .venv-demo
 make demo PYTHON=.venv-demo/bin/python
 ```
 
-Select **Live Ollama** and inspect the exact request, raw response, parsed choice and latency. The five real calls produce a baseline and both prompt families in O and S. In the archive, the neutral O comes from EXP-004; the four legacy layouts come from EXP-005. The historical replay's gate uses final-choice agreement; the selected prospective method also retains the baseline on an incoherent required verdict. Select **Label and position bias** to compare four layouts. The batch view gives running accuracy, repairs, damages and the final original-layout B-choice rate. Only development questions have a reference. A live model must be installed locally with Q4_K_M quantisation. Demo logs stay separate from experiment archives.
+Select **Live Ollama** and inspect the exact request, raw response, parsed choice and latency. The five real calls produce a baseline and both prompt families in O and S. Archived replay uses the EXP-006 Qwen and T3.1 Llama calls. Both use the selected legacy O/S rule with verdict coherence. Under **Batch comparison**, the 300-question default gives Qwen 196 → 210 correct (21 repairs, 7 damages) and Llama 181 → 210 (43 repairs, 14 damages). All 24 invalid Llama baselines count as incorrect and have no verifier calls. Select **Label and position bias** to see how the two option texts map to the displayed letters. Rebuild the standalone page with `PYTHONPATH=src python3 app/export_replay.py`. Only development questions have a reference. A live model must be installed locally with Q4_K_M quantisation. Demo logs stay separate from experiment archives.
 
-![Archive view showing a damaged baseline answer preserved by the O/S gate](app/media/offline-replay.png)
-
-[Watch the 2 min 6 s offline walkthrough](app/media/offline-walkthrough.webm). Three development examples for rehearsal: tqa-0768aea047bb0edb (legacy changes a correct answer to B), tqa-0a71038a623e5583 (gate prevents damage), tqa-131600553b69f574 (genuine repair). All three were exercised against local Ollama as well as the archive. Model outputs may vary on another run.
+The [original walkthrough](app/media/offline-walkthrough.webm) and [screenshot](app/media/offline-replay.png) document the historical EXP-005 demo. The current replay offers model-specific examples of repairs, damage and prevented damage.
 
 ## Experiments and reports
 
